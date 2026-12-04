@@ -12,7 +12,6 @@
   ],
 
   "membersOnly": [
-    { "id": "Specimen_FB_11_cyberweek", "name": "Pesadilla" },
     { "id": "Specimen_FE_13_seasons", "name": "vivaldi" },
     { "id": "Specimen_AF_10_purgatory", "name": "veneno" },
     { "id": "Specimen_DD_04_winter", "name": "cernunos" }
@@ -32,11 +31,9 @@
     { "id": "xmas23_2", "name": "Navidad 2023-2" },
     { "id": "xmas24_2", "name": "Navidad 2024-2" },
     { "id": "xmas25_2", "name": "Navidad 2025-2" },
-    { "id": "boneyard", "name": "boneyard" }
   ],
 
   "newMutants": [
-    { "id": "Specimen_BD_15", "name": "Elefante" },
     { "id": "Specimen_CB_15", "name": "Samurai" }
   ],
 
@@ -45,6 +42,5 @@
   ],
   
   "newBackgrounds": [
-    { "id": "boneyard", "name": "boneyard" }
   ]
 }

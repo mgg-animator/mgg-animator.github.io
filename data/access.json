@@ -10,10 +10,10 @@
 
   "blockedForEveryone": [
     { "id": "Specimen_EB_14", "name": "Botanica" },
-    { "id": "Specimen_FD_11", "name": "Espacial" },
-    { "id": "Specimen_FD_12", "name": "Espacial" },
-    { "id": "Specimen_DA_06", "name": "Espacial" },
-    { "id": "Specimen_AD_10", "name": "Espacial" }
+    { "id": "Specimen_FD_11_xmas26", "name": "ishi" },
+    { "id": "Specimen_FD_12_xmas26", "name": "simug" },
+    { "id": "Specimen_DA_06_xmas26", "name": "triceratanque" },
+    { "id": "Specimen_AD_10_xmas26", "name": "hipopo" }
   ],
 
   "membersOnly": [

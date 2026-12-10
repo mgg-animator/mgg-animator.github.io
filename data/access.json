@@ -47,9 +47,14 @@
   ],
 
   "newSkins": [
+    { "id": "Specimen_FD_11_xmas26", "name": "ishi" },
+    { "id": "Specimen_FD_12_xmas26", "name": "simug" },
+    { "id": "Specimen_DA_06_xmas26", "name": "triceratanque" },
+    { "id": "Specimen_AD_10_winter", "name": "hipopo" },
     { "id": "Specimen_FB_11_cyberweek", "name": "Pesadilla" }
   ],
   
   "newBackgrounds": [
+    { "id": "xmas26_1", "name": "Navidad 2026" }
   ]
 }

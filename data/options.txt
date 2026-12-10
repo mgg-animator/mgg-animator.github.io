@@ -156,3 +156,4 @@ bg_xms;Sunset Christmas;&&/images/ui/icons/arenas/icon_xmas24_1.png;xmas24_1
 bg_xms;Twilight Christmas;&&/images/ui/icons/arenas/icon_xmas24_2.png;xmas24_2
 bg_xms;Under a Starry Sky 1;&&/images/ui/icons/arenas/icon_xmas25_1.png;xmas25_1
 bg_xms;Under a Starry Sky 2;&&/images/ui/icons/arenas/icon_xmas25_2.png;xmas25_2
+bg_xms;The Northern Circle 1;&&/images/ui/icons/arenas/icon_xmas26_1.png;xmas26_1

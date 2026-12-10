@@ -21507,8 +21507,8 @@ bank_cyberweek26_t5;Cyberweek Yeni Başlayan teklifi
 bank_cyberweek26_t1_payment_text;Bu paket şunları içerir: - 15 000 Altın - 120 Jackpot Jetonu - A00-C0R3-C0NTR0L
 bank_cyberweek26_t2_payment_text;Bu paket şunları içerir: - 6 500 Altın - 55 Jackpot Jetonu - Hakemator
 bank_cyberweek26_t3_payment_text;Bu paket şunları içerir: - 2 800 Altın - 25 Jackpot Jetonu - Otomat
-bank_cyberweek26_t4_payment_text;Bu paket şunları içerir: - 1 050 Altın - 10 Jackpot Jetonu - TriAD
-bank_cyberweek26_t5_payment_text;Bu paket şunları içerir: - 480 Altın - 5 Jackpot Jetonu - Goliath
+bank_cyberweek26_t4_payment_text;Bu paket şunları içerir: - 1 050 Altın - 10 Jackpot Jetonu - Goliath
+bank_cyberweek26_t5_payment_text;Bu paket şunları içerir: - 480 Altın - 5 Jackpot Jetonu - TriAD
 ootd_advent26_description;Bu sürpriz Advent Takvimi fırsatı çeşitli ürünler içeriyor. Her gün yeni bir fırsat!
 Advent26_Box_01;Advent Takvimi Fırsatı
 Advent26_Box_02;Advent Takvimi Fırsatı
@@ -21543,3 +21543,58 @@ pack_daily_3_platinum_32_payment_text;Bu benzersiz fırsat şunu içerir:\n - 3 
 bundle_orbs_experimental_debuffer_11;Nötralize Küresi Paketi
 Specimen_AB_04_Bronze_sc;Bronz Commander Ender
 Bundle_orbs_shield_5_26;Kalkan Paketi
+Specimen_CB_08_Bronze;Bronz Wrath
+Specimen_DE_08_Silver_sc;Gümüş Kozmopandalar
+Specimen_EE_14;Astero, Uzay Efendisi
+caption_specimen_ee_14;Bu uzay komutanı, uzaydaki kaya kümelerini tespit edip kontrol etmesini sağlayan etkileyici telekinetik güçler geliştirmiştir. Bu gücü tekrar tekrar kullanarak, bir çatışma sırasında yörüngesinden saptırılan dev bir göktaşının imparatorluğunu yok etmesinden önce, galaksinin kadrantının tamamı üzerinde kontrolü ele geçirmeyi başarmıştır. O günden beri, galaksinin arenalarında zaferler kazanarak, gün boyu rakiplerinin üzerine göktaşları yağdırarak kendini avutmaktadır.
+Specimen_EE_14_attack_1;Göktaşı Yağmuru
+Specimen_EE_14_attack_1p;Göktaşı Yağmuru
+Specimen_EE_14_attack_2;Göktaşı Kıyameti
+Specimen_EE_14_attack_2p;Göktaşı Kıyameti
+Specimen_EB_14;Botanikçi
+caption_specimen_eb_14;Türü bilinmeyen bir uzaylı yaratık. Bitki yaşamı ve çürüme üzerinde güce sahip gibi görünüyor; bitkileri, mantarları, yosunları, likenleri ve küfleri aynı şekilde manipüle edebiliyor. Hem hızlı büyümeyi hem de çürümeyi etkileme yeteneği, diğer bitki türleri için bir tehdit oluşturduğu endişesini doğuruyor.
+Specimen_EB_14_attack_1;Yaşam Çiçeklenmesi
+Specimen_EB_14_attack_1p;Yaşam Çiçeklenmesi
+Specimen_EB_14_attack_2;Mantar Çürümesi
+Specimen_EB_14_attack_2p;Mantar Çürümesi
+Specimen_EB_14_rc;Botanikçi
+Specimen_EB_14_Gold;Altın Botanikçi
+Specimen_EB_14_rc_payment_text;Botanikçi
+Material_Xmas26_Token;Arktik Jetonu
+Xmas26_token_pack_1;Arktik Jetonu Paketi
+Xmas26_token_pack_2;Arktik Jetonu Paketi
+Xmas26_token_pack_3;Arktik Jetonu Paketi
+Xmas26_token_pack_4;Arktik Jetonu Paketi
+Xmas26_token_pack_5;Arktik Jetonu Paketi
+Xmas26_token_pack_description;Bu paket şunları içerir: \n - Arktik Jetonu x150 
+bundle_bank_xmas26_tokens_t1;Noel Prestij Paketi
+bundle_bank_xmas26_tokens_t2;Noel Paketi
+bundle_bank_xmas26_tokens_t3;Noel Paketi
+bundle_bank_xmas26_tokens_t4;Noel Paketi
+bundle_bank_xmas26_tokens_t5;Noel Paketi
+bundle_bank_xmas26_tokens_t1_payment_text;Bu paket şunları içerir: - 16 000 Altın - Arktik Jetonu x3500
+bundle_bank_xmas26_tokens_t2_payment_text;Bu paket şunları içerir: - 7 000 Altın - Arktik Jetonu x1600
+bundle_bank_xmas26_tokens_t3_payment_text;Bu paket şunları içerir: - 3 400 Altın - Arktik Jetonu x800
+bundle_bank_xmas26_tokens_t4_payment_text;Bu paket şunları içerir: - 1 300 Altın - Arktik Jetonu x300
+bundle_bank_xmas26_tokens_t5_payment_text;Bu paket şunları içerir: - 600 Altın - Arktik Jetonu x150
+bundle_orbs_experimental_hyper_06;Enerji Küresi Paketi
+pack_daily_3_gold_71;Yıldız Fırsatı
+pack_daily_3_gold_72;Yıldız Fırsatı
+pack_daily_3_gold_73;Yıldız Fırsatı
+pack_daily_3_gold_74;Yıldız Fırsatı
+pack_daily_3_gold_75;Yıldız Fırsatı
+pack_daily_3_gold_76;Yıldız Fırsatı
+pack_daily_3_gold_77;Yıldız Fırsatı
+pack_daily_3_gold_78;Yıldız Fırsatı
+pack_daily_3_gold_79;Yıldız Fırsatı
+pack_daily_3_gold_80;Yıldız Fırsatı
+bundle_orbs_experimental_growth_12;Büyüme Küresi Paketi
+shop_stars_road_plat_10;Mega Yıldız Fırsatı
+shop_stars_road_gold_10;Süper Yıldız Fırsatı
+shop_stars_road_silver_10;Yıldız Fırsatı
+pack_conversion_dec_2026_1;Altın Kazan
+pack_conversion_dec_2026_1_payment_text;Bu benzersiz fırsat şunu içerir:\n - 5000 Altın
+pack_conversion_dec_2026_2;Büyük Altın Kazan
+pack_conversion_dec_2026_2_payment_text;Bu benzersiz fırsat şunu içerir:\n - 15 000 Altın
+Mystery_Winter_2026;Kış Gizemli Kutusu
+Mystery_Winter_2026_tooltip;Bu sınırlı süreli gizemli kutu ile kış gündönümünü kutlayın. Altı şanstan biriyle Hippopotank'u yazlık görünümüyle elde etme şansı! (2025 görünüm bingo tablosunda mevcuttur. Diğer tüm sonuçlarda bonus gizemli jeton)

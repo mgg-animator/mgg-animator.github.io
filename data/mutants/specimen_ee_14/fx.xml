@@ -1,0 +1,38 @@
+<AttackFX specimen="Specimen_EE_14" attack="1">
+	<FX type="move" name="shake" applyOn="background" moment="arrived" amplitude="10" frequency="10" duration="0.3" />
+	<FX type="fade" name="512008" applyOn="allclip+background-target-self" moment="start" duration="0.5" />
+	<FX type="flash" name="c5430f" duration="0.2" applyOn="target" moment="impact" />
+	<FX type="flash" name="f8d474" duration="0.2" applyOn="allclip+background-target-self" moment="impact" />
+	<FX type="move" name="shake" applyOn="target" moment="impact" amplitude="6" frequency="15" duration="0.1" />
+	<FX type="move" name="shake" applyOn="background" moment="impact" amplitude="10" frequency="15" duration="0.2" />
+</AttackFX>
+
+<AttackFX specimen="Specimen_EE_14" attack="1p">
+	<FX type="move" name="shake" applyOn="background" moment="arrived" amplitude="10" frequency="10" duration="0.3" />
+	<FX type="fade" name="2b1008" applyOn="allclip+background-target-self" moment="start" duration="0.5" />
+	<FX type="fade" name="normal" applyOn="allclip+background-target-self" moment="return" duration="0.5" />
+	<FX type="flash" name="c5430f" duration="0.2" applyOn="target" moment="impact" />
+	<FX type="flash" name="f8d474" duration="0.2" applyOn="allclip+background-target-self" moment="impact" />
+	<FX type="move" name="shake" applyOn="background" moment="impact" amplitude="10" frequency="15" duration="0.2" />
+	<FX type="move" name="shake" applyOn="target" moment="impact" amplitude="6" frequency="15" duration="0.1" />
+</AttackFX>
+
+<AttackFX specimen="Specimen_EE_14" attack="2">
+	<FX type="move" name="shake" applyOn="background" moment="arrived" amplitude="10" frequency="10" duration="0.3" />
+	<FX type="fade" name="462009" applyOn="allclip+background-target-self" moment="start" duration="1.0" />
+	<FX type="flash" name="ecdb7f" duration="0.4" applyOn="target" moment="impact" />
+	<FX type="flash" name="f2d5ac" duration="0.3" applyOn="allclip+background-target-self" moment="impact" />
+	<FX type="move" name="shake" applyOn="background" moment="impact" amplitude="10" frequency="15" duration="1" />
+	<FX type="move" name="shake" applyOn="target" moment="impact" amplitude="6" frequency="10" duration="0.1" />
+</AttackFX>
+
+<AttackFX specimen="Specimen_EE_14" attack="2p">
+	<FX type="move" name="shake" applyOn="background" moment="arrived" amplitude="10" frequency="10" duration="0.3" />
+	<FX type="fade" name="ffffff" applyOn="allclip+background-target-self" moment="impact" duration="2" />
+	<FX type="fade" name="000000" applyOn="allclip+background-target-self" moment="start" duration="0.8" />
+	<FX type="fade" name="normal" applyOn="allclip+background-target-self" moment="back" duration="0.5" />
+	<FX type="flash" name="ffffff" duration="0.4" applyOn="target" moment="impact" />
+	<FX type="flash" name="ffffff" duration="2" applyOn="allclip+background-target-self" moment="impact" />
+	<FX type="move" name="shake" applyOn="background" moment="impact" amplitude="10" frequency="15" duration="2" />
+	<FX type="move" name="shake" applyOn="target" moment="impact" amplitude="6" frequency="10" duration="0.1" />
+</AttackFX>

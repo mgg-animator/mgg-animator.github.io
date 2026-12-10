@@ -21523,8 +21523,8 @@ bank_cyberweek26_t5;Offerta Rookie della Cyberweek
 bank_cyberweek26_t1_payment_text;Questo pacchetto contiene: - 15.000 Oro - 120 Gettoni Jackpot - A00-C0R3-C0NTR0L
 bank_cyberweek26_t2_payment_text;Questo pacchetto contiene: - 6.500 Oro - 55 Gettoni Jackpot - Arbitraro
 bank_cyberweek26_t3_payment_text;Questo pacchetto contiene: - 2.800 Oro - 25 Gettoni Jackpot - Automa
-bank_cyberweek26_t4_payment_text;Questo pacchetto contiene: - 1.050 Oro - 10 Gettoni Jackpot - TriAD
-bank_cyberweek26_t5_payment_text;Questo pacchetto contiene: - 480 Oro - 5 Gettoni Jackpot - Goliath
+bank_cyberweek26_t4_payment_text;Questo pacchetto contiene: - 1.050 Oro - 10 Gettoni Jackpot - Goliath
+bank_cyberweek26_t5_payment_text;Questo pacchetto contiene: - 480 Oro - 5 Gettoni Jackpot - TriAD
 ootd_advent26_description;Questo Calendario dell'Avvento a sorpresa contiene diversi articoli. Ogni giorno una nuova offerta!
 Advent26_Box_01;Offerta Calendario dell'Avvento
 Advent26_Box_02;Offerta Calendario dell'Avvento
@@ -21559,3 +21559,58 @@ pack_daily_3_platinum_32_payment_text;Questa offerta esclusiva contiene:\n- 3 St
 bundle_orbs_experimental_debuffer_11;Pacchetto di globi neutralizzatori
 Specimen_AB_04_Bronze_sc;Commander Ender Bronzo
 Bundle_orbs_shield_5_26;Pacchetto Scudo
+Specimen_CB_08_Bronze;Wrath Bronzo
+Specimen_DE_08_Silver_sc;Cosmopanda Argento
+Specimen_EE_14;Astero, Signore dello Spazio
+caption_specimen_ee_14;Questo comandante spaziale ha sviluppato straordinari poteri telecinetici che gli consentono di individuare e controllare ammassi di rocce nello spazio. L'uso ripetuto di questo potere gli ha permesso di ottenere il controllo su un intero quadrante della galassia, prima che il suo impero crollasse, distrutto da un meteorite gigante deviato dalla sua orbita durante un conflitto. Da allora, si è accontentato della gloria nelle arene della galassia, scagliando meteoriti sui suoi avversari per tutto il giorno.
+Specimen_EE_14_attack_1;Pioggia di meteoriti
+Specimen_EE_14_attack_1p;Pioggia di meteoriti
+Specimen_EE_14_attack_2;Armagheddon meteorico
+Specimen_EE_14_attack_2p;Armagheddon meteorico
+Specimen_EB_14;La Botanica
+caption_specimen_eb_14;Una creatura aliena di specie sconosciuta. Sembra possedere potere sulla vita vegetale e sulla decomposizione, manipolando piante, funghi, muschi, licheni e muffe allo stesso modo. La sua capacità di influenzare sia la crescita rapida che la decomposizione solleva preoccupazioni riguardo a una potenziale minaccia per altre forme di vita vegetale.
+Specimen_EB_14_attack_1;Efflorescenza vitale
+Specimen_EB_14_attack_1p;Efflorescenza vitale
+Specimen_EB_14_attack_2;Decomposizione fungina
+Specimen_EB_14_attack_2p;Decomposizione fungina
+Specimen_EB_14_rc;La Botanica
+Specimen_EB_14_Gold;La Botanica Oro
+Specimen_EB_14_rc_payment_text;La Botanica
+Material_Xmas26_Token;Gettone artico
+Xmas26_token_pack_1;Pacchetto Gettone artico
+Xmas26_token_pack_2;Pacchetto Gettone artico
+Xmas26_token_pack_3;Pacchetto Gettone artico
+Xmas26_token_pack_4;Pacchetto Gettone artico
+Xmas26_token_pack_5;Pacchetto Gettone artico
+Xmas26_token_pack_description;Questo pacchetto contiene: \n - Gettone artico x150 
+bundle_bank_xmas26_tokens_t1;Pacchetto prestigio di Natale
+bundle_bank_xmas26_tokens_t2;Pacchetto di Natale
+bundle_bank_xmas26_tokens_t3;Pacchetto di Natale
+bundle_bank_xmas26_tokens_t4;Pacchetto di Natale
+bundle_bank_xmas26_tokens_t5;Pacchetto di Natale
+bundle_bank_xmas26_tokens_t1_payment_text;Questo pacchetto contiene: - 16.000 Oro - Gettone artico x3500
+bundle_bank_xmas26_tokens_t2_payment_text;Questo pacchetto contiene: - 7.000 Oro - Gettone artico x1600
+bundle_bank_xmas26_tokens_t3_payment_text;Questo pacchetto contiene: - 3.400 Oro - Gettone artico x800
+bundle_bank_xmas26_tokens_t4_payment_text;Questo pacchetto contiene: - 1.300 Oro - Gettone artico x300
+bundle_bank_xmas26_tokens_t5_payment_text;Questo pacchetto contiene: - 600 Oro - Gettone artico x150
+bundle_orbs_experimental_hyper_06;Pacchetto Sfere Energetiche
+pack_daily_3_gold_71;Offerta Stelle
+pack_daily_3_gold_72;Offerta Stelle
+pack_daily_3_gold_73;Offerta Stelle
+pack_daily_3_gold_74;Offerta Stelle
+pack_daily_3_gold_75;Offerta Stelle
+pack_daily_3_gold_76;Offerta Stelle
+pack_daily_3_gold_77;Offerta Stelle
+pack_daily_3_gold_78;Offerta Stelle
+pack_daily_3_gold_79;Offerta Stelle
+pack_daily_3_gold_80;Offerta Stelle
+bundle_orbs_experimental_growth_12;Pacchetto sfera di crescita
+shop_stars_road_plat_10;Megaofferta Stelle
+shop_stars_road_gold_10;Superofferta Stelle
+shop_stars_road_silver_10;Offerta Stelle
+pack_conversion_dec_2026_1;Calderone d'oro
+pack_conversion_dec_2026_1_payment_text;Questa offerta esclusiva contiene:\n- 5.000 Oro
+pack_conversion_dec_2026_2;Calderone d'oro grande
+pack_conversion_dec_2026_2_payment_text;Questa offerta esclusiva contiene:\n- 15.000 Oro
+Mystery_Winter_2026;Scatola del mistero invernale
+Mystery_Winter_2026_tooltip;Celebrate il solstizio d'inverno con questa mystery box a tempo limitato. Una possibilità su sei di ottenere Ippopotank con la sua skin inverna! (Presente nella griglia della tombola delle 2025 skin. Gettone misterioso bonus con tutti gli altri risultati)

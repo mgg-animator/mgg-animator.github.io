@@ -21537,8 +21537,8 @@ bank_cyberweek26_t5;Cyberweek nieuwkomersaanbieding
 bank_cyberweek26_t1_payment_text;Dit pack bevat:  - 15 000 Goudstukken - 120 Jackpotmuntjes - A00-C0R3-C0NTR0L
 bank_cyberweek26_t2_payment_text;Dit pack bevat:  - 6 500 Goudstukken - 55 Jackpotmuntjes - Scheidsrechtator
 bank_cyberweek26_t3_payment_text;Dit pack bevat:  - 2 800 Goudstukken - 25 Jackpotmuntjes - Automaat
-bank_cyberweek26_t4_payment_text;Dit pack bevat:  - 1 050 Goudstukken - 10 Jackpotmuntjes - DriAD
-bank_cyberweek26_t5_payment_text;Dit pack bevat:  - 480 Goudstukken - 5 Jackpotmuntjes - Goliath
+bank_cyberweek26_t4_payment_text;Dit pack bevat:  - 1 050 Goudstukken - 10 Jackpotmuntjes - Goliath
+bank_cyberweek26_t5_payment_text;Dit pack bevat:  - 480 Goudstukken - 5 Jackpotmuntjes - DriAD
 ootd_advent26_description;Deze verrassingsaanbieding van de Adventskalender bevat verschillende artikelen. Elke dag een nieuwe aanbieding!
 Advent26_Box_01;Adventskalender aanbieding
 Advent26_Box_02;Adventskalender aanbieding
@@ -21573,3 +21573,58 @@ pack_daily_3_platinum_32_payment_text;Deze unieke aanbieding bevat:\n- 3 Platina
 bundle_orbs_experimental_debuffer_11;Bundel Neutraliseerbollen
 Specimen_AB_04_Bronze_sc;Bronzen Commander Ender
 Bundle_orbs_shield_5_26;Schildspack
+Specimen_CB_08_Bronze;Bronzen Wrath
+Specimen_DE_08_Silver_sc;Zilveren Cosmopandas
+Specimen_EE_14;Astero, Ruimteheer
+caption_specimen_ee_14;Deze ruimtecommandant heeft indrukwekkende telekinetische krachten ontwikkeld waarmee hij rotsformaties in de ruimte kan opsporen en beheersen. Door herhaaldelijk gebruik van deze kracht wist hij de controle te verwerven over een heel kwadrant van de melkweg, voordat zijn rijk instortte, vernietigd door een gigantische meteoriet die tijdens een conflict uit zijn baan was afgebogen. Sindsdien stelt hij zich tevreden met roem in de arena’s van de melkweg, waar hij de hele dag door meteorieten op zijn tegenstanders laat neerstorten.
+Specimen_EE_14_attack_1;Meteorenregen
+Specimen_EE_14_attack_1p;Meteorenregen
+Specimen_EE_14_attack_2;Meteorische Apocalyps
+Specimen_EE_14_attack_2p;Meteorische Apocalyps
+Specimen_EB_14;De Botanicus
+caption_specimen_eb_14;Een buitenaards wezen van een onbekende soort. Ze lijkt macht te hebben over het plantenleven en het verval, en kan planten, schimmels, mossen, korstmossen en schimmels naar believen manipuleren. Haar vermogen om zowel snelle groei als verval te beïnvloeden, roept zorgen op over een bedreiging voor andere vormen van plantenleven.
+Specimen_EB_14_attack_1;Vitale bloei
+Specimen_EB_14_attack_1p;Vitale bloei
+Specimen_EB_14_attack_2;Schimmelverval
+Specimen_EB_14_attack_2p;Schimmelverval
+Specimen_EB_14_rc;De Botanicus
+Specimen_EB_14_Gold;Gouden De Botanicus
+Specimen_EB_14_rc_payment_text;De Botanicus
+Material_Xmas26_Token;Arctisch muntje
+Xmas26_token_pack_1;Arctisch muntjespack
+Xmas26_token_pack_2;Arctisch muntjespack
+Xmas26_token_pack_3;Arctisch muntjespack
+Xmas26_token_pack_4;Arctisch muntjespack
+Xmas26_token_pack_5;Arctisch muntjespack
+Xmas26_token_pack_description;Dit pack bevat:  \n - Arctisch muntje x150 
+bundle_bank_xmas26_tokens_t1;Kerst Prestigepack
+bundle_bank_xmas26_tokens_t2;Kerstpack
+bundle_bank_xmas26_tokens_t3;Kerstpack
+bundle_bank_xmas26_tokens_t4;Kerstpack
+bundle_bank_xmas26_tokens_t5;Kerstpack
+bundle_bank_xmas26_tokens_t1_payment_text;Dit pack bevat:  - 16 000 Goudstukken - Arctisch muntje x3500
+bundle_bank_xmas26_tokens_t2_payment_text;Dit pack bevat:  - 7 000 Goudstukken - Arctisch muntje x1600
+bundle_bank_xmas26_tokens_t3_payment_text;Dit pack bevat:  - 3 400 Goudstukken - Arctisch muntje x800
+bundle_bank_xmas26_tokens_t4_payment_text;Dit pack bevat:  - 1 300 Goudstukken - - Arctisch muntje x300
+bundle_bank_xmas26_tokens_t5_payment_text;Dit pack bevat:  - 600 Goudstukken - - Arctisch muntje x150
+bundle_orbs_experimental_hyper_06;Energiebol-pakket
+pack_daily_3_gold_71;Sterrenaanbieding
+pack_daily_3_gold_72;Sterrenaanbieding
+pack_daily_3_gold_73;Sterrenaanbieding
+pack_daily_3_gold_74;Sterrenaanbieding
+pack_daily_3_gold_75;Sterrenaanbieding
+pack_daily_3_gold_76;Sterrenaanbieding
+pack_daily_3_gold_77;Sterrenaanbieding
+pack_daily_3_gold_78;Sterrenaanbieding
+pack_daily_3_gold_79;Sterrenaanbieding
+pack_daily_3_gold_80;Sterrenaanbieding
+bundle_orbs_experimental_growth_12;Bundel groeibollen
+shop_stars_road_plat_10;Mega Sterrenaanbieding
+shop_stars_road_gold_10;Super Sterrenaanbieding
+shop_stars_road_silver_10;Sterrenaanbieding
+pack_conversion_dec_2026_1;Gouden Ketel
+pack_conversion_dec_2026_1_payment_text;Deze unieke aanbieding bevat:\n- 5000 Goudstukken
+pack_conversion_dec_2026_2;Grote Gouden Ketel
+pack_conversion_dec_2026_2_payment_text;Deze unieke aanbieding bevat:\n- 15 000 Goudstukken
+Mystery_Winter_2026;Winter mysterie doos
+Mystery_Winter_2026_tooltip;Vier de winterzonnewende met deze mysteriebox met tijdslimiet. Eén kans op zes om Hippopotank met zijn zomervel te krijgen! (Aanwezig in het 2025 skins bingorooster. Bonus Mystery Token bij alle andere resultaten)

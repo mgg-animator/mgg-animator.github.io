@@ -166,7 +166,166 @@
           </Sprite>
           <Key frame="0" x="-4" y="15" />
         </Composite>
-        <Frame rep="159" />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
       </Sprite>
       <Key frame="0" y="-1" scaleX="0.95" scaleY="0.95" />
       <Key frame="2" y="38.11111" scaleX="0.95" scaleY="0.95" />
@@ -276,7 +435,8 @@
               </Sprite>
               <Key frame="0" x="208" y="-85" angle="-64.77909" scaleY="-1.10369086" />
             </Composite>
-            <Frame rep="1" />
+            <Frame />
+            <Frame />
           </Sprite>
           <Key frame="14" x="-29" y="-83" />
           <Key frame="15" x="-29" y="-82" visible="false" />
@@ -379,7 +539,8 @@
               </Sprite>
               <Key frame="0" x="211" y="-73" angle="-64.77909" scaleY="-1.10369086" />
             </Composite>
-            <Frame rep="1" />
+            <Frame />
+            <Frame />
           </Sprite>
           <Key frame="16" x="-14" y="-69" />
           <Key frame="17" x="-15" y="-67" visible="false" />
@@ -482,7 +643,8 @@
               </Sprite>
               <Key frame="0" x="188" y="-96" angle="-64.77909" scaleY="-1.10369086" />
             </Composite>
-            <Frame rep="1" />
+            <Frame />
+            <Frame />
           </Sprite>
           <Key frame="0" x="-26" y="-65" />
           <Key frame="1" x="-26" y="-65" visible="false" />
@@ -585,7 +747,8 @@
               </Sprite>
               <Key frame="0" x="172" y="-85" angle="-64.77909" scaleY="-1.10369086" />
             </Composite>
-            <Frame rep="1" />
+            <Frame />
+            <Frame />
           </Sprite>
           <Key frame="2" x="-11" y="-77" />
           <Key frame="3" x="-12" y="-76" visible="false" />
@@ -688,7 +851,8 @@
               </Sprite>
               <Key frame="0" x="182" y="-67" angle="-69.7776947" scaleY="-1.10369086" />
             </Composite>
-            <Frame rep="1" />
+            <Frame />
+            <Frame />
           </Sprite>
           <Key frame="4" x="-40" y="-85" />
           <Key frame="5" x="-36" y="-90" visible="false" />
@@ -791,7 +955,8 @@
               </Sprite>
               <Key frame="0" x="117" y="-94" angle="-84.4741" scaleX="0.8976492" scaleY="-1.10369086" />
             </Composite>
-            <Frame rep="1" />
+            <Frame />
+            <Frame />
           </Sprite>
           <Key frame="6" x="30" y="-48" />
           <Key frame="7" x="32" y="-49" visible="false" />
@@ -894,12 +1059,30 @@
               </Sprite>
               <Key frame="0" x="163" y="-102" angle="-64.77909" scaleY="-1.10369086" />
             </Composite>
-            <Frame rep="1" />
+            <Frame />
+            <Frame />
           </Sprite>
           <Key frame="8" x="9" y="-55" angle="-5.27138472" />
           <Key frame="13" x="-3" y="-57" angle="-6.294024" scaleX="1.09766459" visible="false" />
         </Composite>
-        <Frame rep="17" />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
       </Sprite>
       <Key frame="26" x="-16" y="27" scaleY="0.8" gAdd="1" bAdd="1" />
       <Key frame="29" x="8" y="27" scaleY="0.8" />
@@ -1005,12 +1188,17 @@
               </Sprite>
               <Key frame="0" x="182" y="-67" angle="-69.7776947" scaleY="-1.10369086" />
             </Composite>
-            <Frame rep="1" />
+            <Frame />
+            <Frame />
           </Sprite>
           <Key frame="0" x="-24" y="-67" />
           <Key frame="4" x="-24" y="-67" visible="false" />
         </Composite>
-        <Frame rep="4" />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
       </Sprite>
       <Key frame="44" x="223" y="35" />
       <Key frame="46" x="223" y="35" visible="false" />
@@ -1121,7 +1309,16 @@
           <Key frame="0" x="104" y="-162" angle="-21.05668" />
           <Key frame="9" x="150" y="-196" angle="-16.4100857" />
         </Composite>
-        <Frame rep="9" />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
       </Sprite>
       <Key frame="47" x="342" y="-250" />
       <Key frame="49" x="386" y="-334" />
@@ -1244,7 +1441,16 @@
           <Key frame="0" x="147" y="-195" angle="-120.773407" scaleY="-1.10369086" />
           <Key frame="9" x="147" y="-195" angle="-120.773407" scaleY="-1.10369086" />
         </Composite>
-        <Frame rep="9" />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
       </Sprite>
       <Key frame="58" x="437" y="-305" />
       <Key frame="62" x="467" y="-251" visible="false" />
@@ -1387,7 +1593,22 @@
           <Key frame="3" x="32" y="-36" angle="4.77385426" scaleX="3.19186974" scaleY="2.59949732" />
           <Key frame="6" x="-111" y="-73" angle="19.5413017" scaleX="3.19186974" scaleY="2.59949732" alpha="0.1" visible="false" />
         </Composite>
-        <Frame rep="15" />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
       </Sprite>
       <Key frame="63" x="643" y="-84" />
       <Key frame="79" x="638" y="-84" visible="false" />
@@ -1395,7 +1616,31 @@
     <Frame>
       <Tag key="sound" value="mutant_fd_11_attack3" />
     </Frame>
-    <Frame rep="24" />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
     <Frame>
       <Tag key="blurX" value="15" />
     </Frame>
@@ -1406,11 +1651,25 @@
       <Tag key="label" value="start" />
       <Tag key="blurX" value="15" />
     </Frame>
-    <Frame rep="13" />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
     <Frame>
       <Tag key="label" value="arrived" />
     </Frame>
-    <Frame rep="1" />
+    <Frame />
+    <Frame />
     <Frame>
       <Tag key="blurY" value="15" />
     </Frame>
@@ -1420,14 +1679,43 @@
     <Frame>
       <Tag key="blurY" value="15" />
     </Frame>
-    <Frame rep="16" />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
     <Frame>
       <Tag key="label" value="impact" />
     </Frame>
     <Frame>
       <Tag key="label" value="impact" />
     </Frame>
-    <Frame rep="13" />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
     <Frame>
       <Tag key="blurX" value="15" />
     </Frame>
@@ -1437,7 +1725,14 @@
     <Frame>
       <Tag key="blurX" value="15" />
     </Frame>
-    <Frame rep="7" />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
     <Frame>
       <Tag key="label" value="return" />
     </Frame>
@@ -1445,7 +1740,38 @@
     <Frame>
       <Tag key="label" value="back" />
     </Frame>
-    <Frame rep="31" />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
     <Frame>
       <Tag key="label" value="fx" />
     </Frame>
@@ -1490,11 +1816,15 @@
     <Frame>
       <Tag key="label" value="impact" />
     </Frame>
-    <Frame rep="3" />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
     <Skin>bronze</Skin>
     <Skin>silver</Skin>
     <Skin>gold</Skin>
     <Skin>platinum</Skin>
+    <Skin>xmas26</Skin>
     <DataPoint name="DataPoint001" x="714" y="-90" />
   </Sprite>
   

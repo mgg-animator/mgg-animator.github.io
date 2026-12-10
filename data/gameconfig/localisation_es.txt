@@ -21520,8 +21520,8 @@ bank_cyberweek26_t5;Oferta novato Cyberweek
 bank_cyberweek26_t1_payment_text;Este paquete contiene: - 15000 Oro - 120 Fichas Jackpot - A00-C0R3-C0NTR0L
 bank_cyberweek26_t2_payment_text;Este paquete contiene: - 6500 Oro - 55 Fichas Jackpot - Árbitraro
 bank_cyberweek26_t3_payment_text;Este paquete contiene: - 2800 Oro - 25 Fichas Jackpot - Autómata
-bank_cyberweek26_t4_payment_text;Este paquete contiene: - 1050 Oro - 10 Fichas Jackpot - TriAD
-bank_cyberweek26_t5_payment_text;Este paquete contiene: - 480 Oro - 5 Fichas Jackpot - Goliat
+bank_cyberweek26_t4_payment_text;Este paquete contiene: - 1050 Oro - 10 Fichas Jackpot - Goliat
+bank_cyberweek26_t5_payment_text;Este paquete contiene: - 480 Oro - 5 Fichas Jackpot - TriAD
 ootd_advent26_description;Esta oferta sorpresa del Calendario de Adviento contiene varios artículos. ¡Una oferta nueva cada día!
 Advent26_Box_01;Oferta Calendario de Adviento
 Advent26_Box_02;Oferta Calendario de Adviento
@@ -21556,3 +21556,58 @@ pack_daily_3_platinum_32_payment_text;Esta oferta única incluye:\n- 3 Estrellas
 bundle_orbs_experimental_debuffer_11;Paquete Orbe Neutralizar
 Specimen_AB_04_Bronze_sc;Commander Ender Bronce
 Bundle_orbs_shield_5_26;Paquete Escudo
+Specimen_CB_08_Bronze;Wrath Bronce
+Specimen_DE_08_Silver_sc;Cosmopandas Plata
+Specimen_EE_14;Astero, Señor del Espacio
+caption_specimen_ee_14;Este comandante espacial ha desarrollado unos impresionantes poderes telequinéticos que le permiten detectar y controlar agrupaciones de rocas en el espacio. El uso repetido de este poder le permitió hacerse con el control de todo un cuadrante de la galaxia, antes de que su imperio se derrumbara, destruido por un meteorito gigante desviado de su órbita durante un conflicto. Desde entonces, se ha conformado con la gloria en las arenas de la galaxia, lanzando meteoritos contra sus oponentes sin cesar.
+Specimen_EE_14_attack_1;Lluvia de meteoritos
+Specimen_EE_14_attack_1p;Lluvia de meteoritos
+Specimen_EE_14_attack_2;Armagedón meteórico
+Specimen_EE_14_attack_2p;Armagedón meteórico
+Specimen_EB_14;La Botánica
+caption_specimen_eb_14;Una criatura alienígena de una especie desconocida. Parece poseer poder sobre la vida vegetal y la descomposición, manipulando por igual plantas, hongos, musgos, líquenes y mohos. Su capacidad para influir tanto en el crecimiento rápido como en la descomposición suscita preocupación por una posible amenaza para otras formas de vida vegetal.
+Specimen_EB_14_attack_1;Eflorescencia vital
+Specimen_EB_14_attack_1p;Eflorescencia vital
+Specimen_EB_14_attack_2;Descomposición fúngica
+Specimen_EB_14_attack_2p;Descomposición fúngica
+Specimen_EB_14_rc;La Botánica
+Specimen_EB_14_Gold;La Botánica Oro
+Specimen_EB_14_rc_payment_text;La Botánica
+Material_Xmas26_Token;Ficha ártica
+Xmas26_token_pack_1;Paquete Ficha ártica Prestigio
+Xmas26_token_pack_2;Paquete Ficha ártica Prestigio
+Xmas26_token_pack_3;Paquete Ficha ártica Prestigio
+Xmas26_token_pack_4;Paquete Ficha ártica Prestigio
+Xmas26_token_pack_5;Paquete Ficha ártica Prestigio
+Xmas26_token_pack_description;Este paquete contiene: \n - Ficha ártica x150 
+bundle_bank_xmas26_tokens_t1;Paquete Navidad Prestigio
+bundle_bank_xmas26_tokens_t2;Paquete Navidad
+bundle_bank_xmas26_tokens_t3;Paquete Navidad
+bundle_bank_xmas26_tokens_t4;Paquete Navidad
+bundle_bank_xmas26_tokens_t5;Paquete Navidad
+bundle_bank_xmas26_tokens_t1_payment_text;Este paquete contiene: - 16000 Oro - Ficha ártica x3500
+bundle_bank_xmas26_tokens_t2_payment_text;Este paquete contiene: - 7 000 Or - Ficha ártica x1600
+bundle_bank_xmas26_tokens_t3_payment_text;Este paquete contiene: - 3400 Oro - Ficha ártica x800
+bundle_bank_xmas26_tokens_t4_payment_text;Este paquete contiene: - 1300 Oro - Ficha ártica x300
+bundle_bank_xmas26_tokens_t5_payment_text;Este paquete contiene: - 600 Oro - Ficha ártica x150
+bundle_orbs_experimental_hyper_06;Paquete Orbe Energético
+pack_daily_3_gold_71;Oferta Estrellas
+pack_daily_3_gold_72;Oferta Estrellas
+pack_daily_3_gold_73;Oferta Estrellas
+pack_daily_3_gold_74;Oferta Estrellas
+pack_daily_3_gold_75;Oferta Estrellas
+pack_daily_3_gold_76;Oferta Estrellas
+pack_daily_3_gold_77;Oferta Estrellas
+pack_daily_3_gold_78;Oferta Estrellas
+pack_daily_3_gold_79;Oferta Estrellas
+pack_daily_3_gold_80;Oferta Estrellas
+bundle_orbs_experimental_growth_12;Paquete Orbe de Crecimiento
+shop_stars_road_plat_10;Megaoferta Estrella
+shop_stars_road_gold_10;Superoferta Estrella
+shop_stars_road_silver_10;Oferta Estrella
+pack_conversion_dec_2026_1;Caldero de Oro
+pack_conversion_dec_2026_1_payment_text;Esta oferta única incluye:\n- 5000 Oro
+pack_conversion_dec_2026_2;Caldero de Oro Grande
+pack_conversion_dec_2026_2_payment_text;Esta oferta única incluye:\n- 15 000 Oro
+Mystery_Winter_2026;Caja misteriosa Invierno
+Mystery_Winter_2026_tooltip;Celebra el solsticio de invierno con esta caja misteriosa de tiempo limitado. Una de cada seis oportunidades de conseguir a Hipopotanque con su aspecto de invierno. (Presente en la parrilla de bingo de 2025 aspectos. Ficha misteriosa de bonificación con todos los demás resultados)

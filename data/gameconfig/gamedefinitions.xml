@@ -537,7 +537,7 @@
           <Cost amount="120" type="entity" id="Material_Event_Token" />
         </InteractiveAction>
         <InteractiveAction x="146" y="137" target="WORKING_09" id="CONTRACT_09">
-          <Cost amount="180" type="entity" id="Material_Event_Token" />
+          <Cost amount="240" type="entity" id="Material_Event_Token" />
           <Filter>Building_Challenge_Deactivable</Filter>
         </InteractiveAction>
       </State>
@@ -565,7 +565,7 @@
       </State>
       <State x="718" y="1044" id="READY_04" caption="$Ready" spriteId="building_event_ready">
         <InteractiveAction x="438" y="743" target="InitialState" id="RECOLT" caption="collectsqd">
-          <Reward id="Specimen_BE_10" />
+          <Reward id="Specimen_EA_09" />
         </InteractiveAction>
       </State>
       <State x="9" y="1147" id="READY_05" caption="$Ready" spriteId="building_event_ready">
@@ -586,7 +586,7 @@
       </State>
       <State x="-529" y="452" id="READY_07" caption="$Ready" spriteId="building_event_ready">
         <InteractiveAction x="-184" y="448" target="InitialState" id="RECOLT" caption="collectsqd">
-          <Reward id="Specimen_CC_07" />
+          <Reward id="Specimen_FF_07" />
         </InteractiveAction>
       </State>
       <State x="-251" y="220" id="WORKING_08" spriteId="building_event_running">
@@ -602,7 +602,7 @@
       </State>
       <State x="361" y="-7" id="READY_09" caption="$Ready" spriteId="building_event_ready">
         <InteractiveAction x="261" y="218" target="InitialState" id="RECOLT" caption="collectsqd">
-          <Reward id="Specimen_FD_13" />
+          <Reward id="Specimen_EE_14" />
         </InteractiveAction>
       </State>
       <State x="573" y="1156" id="WORKING_03" spriteId="building_event_running">
@@ -961,15 +961,15 @@
         </InteractiveAction>
         <InteractiveAction x="-158" y="374" target="WORKING_04" id="CONTRACT_04">
           <Cost amount="50" type="entity" id="Material_Jackpot_Token" />
-          <Filter>Building_Jackpot_2026_10</Filter>
+          <Filter>Building_Jackpot_2026_12</Filter>
         </InteractiveAction>
         <InteractiveAction x="-154" y="621" target="WORKING_05" id="CONTRACT_05">
           <Cost amount="150" type="entity" id="Material_Jackpot_Token" />
-          <Filter>Building_Jackpot_2026_10</Filter>
+          <Filter>Building_Jackpot_2026_12</Filter>
         </InteractiveAction>
         <InteractiveAction x="-175" y="931" target="WORKING_06" id="CONTRACT_06">
           <Cost amount="200" type="entity" id="Material_Jackpot_Token" />
-          <Filter>Building_Jackpot_2026_10</Filter>
+          <Filter>Building_Jackpot_2026_12</Filter>
         </InteractiveAction>
         <InteractiveAction x="1453" y="309" target="WORKING_07" id="CONTRACT_07">
           <Cost amount="50" type="entity" id="Material_Jackpot_Token" />
@@ -1077,7 +1077,7 @@
       </State>
       <State x="-554" y="513" id="READY_04" caption="$Ready" spriteId="building_jackpot_sink_ready">
         <InteractiveAction x="-397" y="509" target="InitialState" id="RECOLT" caption="collectsqd">
-          <Reward id="Specimen_FF_09" />
+          <Reward id="Specimen_CE_09" />
         </InteractiveAction>
       </State>
       <State x="-384" y="660" id="WORKING_05" spriteId="building_jackpot_sink_running">
@@ -1085,7 +1085,7 @@
       </State>
       <State x="-544" y="809" id="READY_05" caption="$Ready" spriteId="building_jackpot_sink_ready">
         <InteractiveAction x="-401" y="813" target="InitialState" id="RECOLT" caption="collectsqd">
-          <Reward id="Specimen_AD_10" />
+          <Reward id="Specimen_BA_10" />
         </InteractiveAction>
       </State>
       <State x="-391" y="957" id="WORKING_06" spriteId="building_jackpot_sink_running">
@@ -1093,7 +1093,7 @@
       </State>
       <State x="-551" y="1110" id="READY_06" caption="$Ready" spriteId="building_jackpot_sink_ready">
         <InteractiveAction x="-400" y="1094" target="InitialState" id="RECOLT" caption="collectsqd">
-          <Reward id="Specimen_EB_11" />
+          <Reward id="Specimen_CB_11" />
         </InteractiveAction>
       </State>
       <State x="1452" y="174" id="WORKING_07" spriteId="building_jackpot_sink_running">
@@ -1274,27 +1274,27 @@
       <State x="4705" y="1167" id="InitialState" customWindow="Contracts_Tokens_Mystery" spriteId="building_mystery_idle">
         <InteractiveAction x="323" y="317" target="WORKING_01" id="CONTRACT_01">
           <Cost amount="10" type="entity" id="Material_Mystery25_Token" />
-          <Filter>Building_Mystery_2025_01</Filter>
+          <Filter>Building_Mystery_2025_03</Filter>
         </InteractiveAction>
         <InteractiveAction x="707" y="313" target="WORKING_02" id="CONTRACT_02">
           <Cost amount="10" type="entity" id="Material_Mystery25_Token" />
-          <Filter>Building_Mystery_2025_01</Filter>
+          <Filter>Building_Mystery_2025_03</Filter>
         </InteractiveAction>
         <InteractiveAction x="1088" y="311" target="WORKING_03" id="CONTRACT_03">
           <Cost amount="10" type="entity" id="Material_Mystery25_Token" />
-          <Filter>Building_Mystery_2025_01</Filter>
+          <Filter>Building_Mystery_2025_03</Filter>
         </InteractiveAction>
         <InteractiveAction x="323" y="317" target="WORKING_04" id="CONTRACT_04">
           <Cost amount="10" type="entity" id="Material_Mystery26_Token" />
-          <Filter>Building_Mystery_2025_01</Filter>
+          <Filter>Building_Mystery_2025_03</Filter>
         </InteractiveAction>
         <InteractiveAction x="707" y="313" target="WORKING_05" id="CONTRACT_05">
           <Cost amount="10" type="entity" id="Material_Mystery25_Token" />
-          <Filter>Building_Mystery_2025_01</Filter>
+          <Filter>Building_Mystery_2025_03</Filter>
         </InteractiveAction>
         <InteractiveAction x="1088" y="311" target="WORKING_06" id="CONTRACT_06">
           <Cost amount="10" type="entity" id="Material_Mystery26_Token" />
-          <Filter>Building_Mystery_2025_01</Filter>
+          <Filter>Building_Mystery_2025_03</Filter>
         </InteractiveAction>
         <InteractiveAction x="323" y="317" target="WORKING_07" id="CONTRACT_07">
           <Cost amount="10" type="entity" id="Material_Mystery25_Token" />
@@ -1326,9 +1326,9 @@
       </State>
       <State x="504" y="174" id="READY_01" caption="$Ready" spriteId="building_mystery_ready">
         <InteractiveAction x="511" y="315" target="InitialState" id="RECOLT" caption="collectsqd">
-          <Reward id="Specimen_AC_08">
+          <Reward id="Specimen_AB_10">
             <Tag key="stars" value="3" />
-            <Tag key="skin" value="kings" />
+            <Tag key="skin" value="science" />
           </Reward>
         </InteractiveAction>
       </State>
@@ -1337,9 +1337,9 @@
       </State>
       <State x="889" y="172" id="READY_02" caption="$Ready" spriteId="building_mystery_ready">
         <InteractiveAction x="896" y="309" target="InitialState" id="RECOLT" caption="collectsqd">
-          <Reward id="Specimen_BE_03">
+          <Reward id="Specimen_CE_06">
             <Tag key="stars" value="3" />
-            <Tag key="skin" value="summer" />
+            <Tag key="skin" value="autumn" />
           </Reward>
         </InteractiveAction>
       </State>
@@ -1348,9 +1348,9 @@
       </State>
       <State x="1279" y="175" id="READY_03" caption="$Ready" spriteId="building_mystery_ready">
         <InteractiveAction x="1277" y="311" target="InitialState" id="RECOLT" caption="collectsqd">
-          <Reward id="Specimen_FC_08">
+          <Reward id="Specimen_BF_08">
             <Tag key="stars" value="3" />
-            <Tag key="skin" value="europe" />
+            <Tag key="skin" value="jefferson" />
           </Reward>
         </InteractiveAction>
       </State>
@@ -1359,9 +1359,9 @@
       </State>
       <State x="1279" y="175" id="READY_04" caption="$Ready" spriteId="building_mystery_ready">
         <InteractiveAction x="1277" y="311" target="InitialState" id="RECOLT" caption="collectsqd">
-          <Reward id="Specimen_EB_10">
+          <Reward id="Specimen_AD_02">
             <Tag key="stars" value="3" />
-            <Tag key="skin" value="aprilfools" />
+            <Tag key="skin" value="xinnian" />
           </Reward>
         </InteractiveAction>
       </State>
@@ -1370,9 +1370,9 @@
       </State>
       <State x="1279" y="175" id="READY_05" caption="$Ready" spriteId="building_mystery_ready">
         <InteractiveAction x="1277" y="311" target="InitialState" id="RECOLT" caption="collectsqd">
-          <Reward id="Specimen_DD_08">
+          <Reward id="Specimen_EF_05">
             <Tag key="stars" value="3" />
-            <Tag key="skin" value="school" />
+            <Tag key="skin" value="blueplanet" />
           </Reward>
         </InteractiveAction>
       </State>
@@ -1381,9 +1381,9 @@
       </State>
       <State x="1279" y="175" id="READY_06" caption="$Ready" spriteId="building_mystery_ready">
         <InteractiveAction x="1277" y="311" target="InitialState" id="RECOLT" caption="collectsqd">
-          <Reward id="Specimen_AB_11">
+          <Reward id="Specimen_EB_11">
             <Tag key="stars" value="3" />
-            <Tag key="skin" value="honeybee" />
+            <Tag key="skin" value="summer" />
           </Reward>
         </InteractiveAction>
       </State>
@@ -23065,16 +23065,16 @@
     </EntityDescriptor>
     <EntityDescriptor id="Specimen_EB_14" movable="true" storable="true" category="specimen" sizeX="0.01" sizeY="0.01">
       <State id="default" spriteId="specimen_EB_14_stand" sellPrice="20000" />
-      <Tag key="spX100" value="200" />
+      <Tag key="spX100" value="145" />
       <Tag key="odds" value="0" />
       <Tag key="dna" value="EB" />
-      <Tag key="lifePoint" value="1130" />
+      <Tag key="lifePoint" value="1245" />
       <Tag key="incubMin" value="60" />
       <Tag key="specimen" value="true" />
-      <Tag key="atk1" value="312" />
-      <Tag key="atk1p" value="468" />
-      <Tag key="atk2" value="312" />
-      <Tag key="atk2p" value="468" />
+      <Tag key="atk1" value="755" />
+      <Tag key="atk1p" value="1157" />
+      <Tag key="atk2" value="755" />
+      <Tag key="atk2p" value="1157" />
       <Tag key="bank" value="42" />
       <Tag key="unlockAttack" value="1:1:e;2:5:b;2p:15:b;1p:10:e" />
       <Tag key="changePrice00" value="99999999" />
@@ -23083,9 +23083,9 @@
       <Tag key="changePrice03" value="99999999" />
       <Tag key="type" value="LEGEND" />
       <Tag key="recipes" value="EB_14x[A-F][A-F]_*+EB_14x[A-F]_*" />
-      <Tag key="abilities" value="1:ability_strengthen;2:ability_strengthen_plus" />
-      <Tag key="abilityPct1" value="20" />
-      <Tag key="abilityPct2" value="30" />
+      <Tag key="abilities" value="1:ability_weaken;2:ability_weaken_plus" />
+      <Tag key="abilityPct1" value="-22" />
+      <Tag key="abilityPct2" value="-40" />
       <Tag key="orbSlots" value="n;n;s" />
       <Tag key="PNJ" value="true" />
       <CustomScript name="onPlaceOver">
@@ -23155,29 +23155,27 @@
     </EntityDescriptor>
     <EntityDescriptor id="Specimen_EE_14" movable="true" storable="true" category="specimen" sizeX="0.01" sizeY="0.01">
       <State id="default" spriteId="specimen_EE_14_stand" sellPrice="20000" />
-      <Tag key="spX100" value="200" />
+      <Tag key="spX100" value="280" />
       <Tag key="odds" value="0" />
       <Tag key="dna" value="EE" />
-      <Tag key="lifePoint" value="1130" />
+      <Tag key="lifePoint" value="3857" />
       <Tag key="incubMin" value="60" />
       <Tag key="specimen" value="true" />
-      <Tag key="atk1" value="312" />
-      <Tag key="atk1p" value="468" />
-      <Tag key="atk2" value="156:AOE" />
-      <Tag key="atk2p" value="234:AOE" />
+      <Tag key="atk1" value="2026" />
+      <Tag key="atk1p" value="3213" />
+      <Tag key="atk2" value="1486:AOE" />
+      <Tag key="atk2p" value="2126:AOE" />
       <Tag key="bank" value="42" />
       <Tag key="unlockAttack" value="1:1:e;2:5:e;1p:10:e;2p:15:e" />
       <Tag key="changePrice00" value="99999999" />
       <Tag key="changePrice01" value="99999999" />
       <Tag key="changePrice02" value="99999999" />
       <Tag key="changePrice03" value="99999999" />
-      <Tag key="type" value="LEGEND" />
-      <Tag key="recipes" value="EE_14x[A-F][A-F]_*+EE_14x[A-F]_*" />
-      <Tag key="abilities" value="1:ability_strengthen;2:ability_strengthen_plus" />
-      <Tag key="abilityPct1" value="20" />
-      <Tag key="abilityPct2" value="30" />
+      <Tag key="type" value="CAPTAINPEACE" />
+      <Tag key="abilities" value="1:ability_retaliate;2:ability_retaliate_plus" />
+      <Tag key="abilityPct1" value="-20" />
+      <Tag key="abilityPct2" value="-40" />
       <Tag key="orbSlots" value="n;n;s" />
-      <Tag key="PNJ" value="true" />
       <CustomScript name="onPlaceOver">
         <Script cmd="PlaceSpecimen">
           <Param>Specimen_E_E</Param>
@@ -25003,6 +25001,9 @@
       <State x="134" y="239" id="InitialState" spriteId="brb_sign" />
     </EntityDescriptor>
     <EntityDescriptor id="Material_Halloween26_Token" category="material" sizeX="1" sizeY="1">
+      <State x="134" y="239" id="InitialState" spriteId="brb_sign" />
+    </EntityDescriptor>
+    <EntityDescriptor id="Material_Xmas26_Token" category="material" sizeX="1" sizeY="1">
       <State x="134" y="239" id="InitialState" spriteId="brb_sign" />
     </EntityDescriptor>
   </DynamicEntities>

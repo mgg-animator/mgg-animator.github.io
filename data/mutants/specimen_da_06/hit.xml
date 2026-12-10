@@ -122,10 +122,25 @@
       <Key frame="0" x="-101" y="-338" angle="-10.8566513" />
       <Key frame="14" x="-27" y="-323" />
     </Composite>
-    <Frame rep="14" />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
     <Skin>bronze</Skin>
     <Skin>silver</Skin>
     <Skin>gold</Skin>
     <Skin>platinum</Skin>
+    <Skin>xmas26</Skin>
   </Sprite>
   

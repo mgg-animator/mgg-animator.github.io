@@ -21528,8 +21528,8 @@ bank_cyberweek26_t5;Cyberweek Rookie offer
 bank_cyberweek26_t1_payment_text;This pack contains: - 15 000 Gold - 120 Jackpot Tokens - A00-C0R3-C0NTR0L
 bank_cyberweek26_t2_payment_text;This pack contains: - 6 500 Gold - 55 Jackpot Tokens - Arbitrator
 bank_cyberweek26_t3_payment_text;This pack contains: - 2 800 Gold - 25 Jackpot Tokens - Automaton
-bank_cyberweek26_t4_payment_text;This pack contains: - 1 050 Gold - 10 Jackpot Tokens - TriAD
-bank_cyberweek26_t5_payment_text;This pack contains: - 480 Gold - 5 Jackpot Tokens - Goliath
+bank_cyberweek26_t4_payment_text;This pack contains: - 1 050 Gold - 10 Jackpot Tokens - Goliath
+bank_cyberweek26_t5_payment_text;This pack contains: - 480 Gold - 5 Jackpot Tokens - TriAD
 ootd_advent26_description;This Advent Calendar surprise offer contains various items. A new offer every day!
 Advent26_Box_01;Advent Calendar Offer
 Advent26_Box_02;Advent Calendar Offer
@@ -21564,3 +21564,58 @@ pack_daily_3_platinum_32_payment_text;This one-time offer contains :\n- 3 Platin
 bundle_orbs_experimental_debuffer_11;Neutralize Orb Bundle
 Specimen_AB_04_Bronze_sc;Bronze Commander Ender
 Bundle_orbs_shield_5_26;Shield Pack
+Specimen_CB_08_Bronze;Bronze Wrath
+Specimen_DE_08_Silver_sc;Silver Cosmopandas
+Specimen_EE_14;Astero, Spacelord
+caption_specimen_ee_14;This space commander has developed impressive telekinetic powers that allow him to detect and control clusters of rocks in space. Repeated use of this power allowed him to gain control over an entire quadrant of the galaxy, before his empire collapsed, destroyed by a giant meteorite diverted from its orbit during a conflict. Since then, he has contented himself with glory in the galaxy’s arenas, crushing meteorites onto his opponents all day long.
+Specimen_EE_14_attack_1;Meteor Shower
+Specimen_EE_14_attack_1p;Meteor Shower
+Specimen_EE_14_attack_2;Meteoric Armageddon
+Specimen_EE_14_attack_2p;Meteoric Armageddon
+Specimen_EB_14;The Botanist
+caption_specimen_eb_14;An alien creature of an unknown species. She appears to possess power over plant life and decomposition, manipulating plants, fungi, mosses, lichens, and molds alike. Her ability to influence both rapid growth and decomposition raises concerns about a threat to other forms of plant life.
+Specimen_EB_14_attack_1;Vital Efflorescence
+Specimen_EB_14_attack_1p;Vital Efflorescence
+Specimen_EB_14_attack_2;Fungal Decay
+Specimen_EB_14_attack_2p;Fungal Decay
+Specimen_EB_14_rc;The Botanist
+Specimen_EB_14_Gold;Gold The Botanist
+Specimen_EB_14_rc_payment_text;The Botanist
+Material_Xmas26_Token;Arctic Token
+Xmas26_token_pack_1;Arctic Token Pack
+Xmas26_token_pack_2;Arctic Token Pack
+Xmas26_token_pack_3;Arctic Token Pack
+Xmas26_token_pack_4;Arctic Token Pack
+Xmas26_token_pack_5;Arctic Token Pack
+Xmas26_token_pack_description;This pack contains: \n - Arctic Token x150 
+bundle_bank_xmas26_tokens_t1;Christmas Prestige Pack
+bundle_bank_xmas26_tokens_t2;Christmas Pack
+bundle_bank_xmas26_tokens_t3;Christmas Pack
+bundle_bank_xmas26_tokens_t4;Christmas Pack
+bundle_bank_xmas26_tokens_t5;Christmas Pack
+bundle_bank_xmas26_tokens_t1_payment_text;This pack contains: - 16 000 Gold - Arctic Token x3500
+bundle_bank_xmas26_tokens_t2_payment_text;This pack contains: - 7 000 Gold - Arctic Token x1600
+bundle_bank_xmas26_tokens_t3_payment_text;This pack contains: - 3 400 Gold - Arctic Token x800
+bundle_bank_xmas26_tokens_t4_payment_text;This pack contains: - 1 300 Gold - Arctic Token x300
+bundle_bank_xmas26_tokens_t5_payment_text;This pack contains: - 600 Gold - Arctic Token x150
+bundle_orbs_experimental_hyper_06;Energy Orb Pack
+pack_daily_3_gold_71;Stars Offer
+pack_daily_3_gold_72;Stars Offer
+pack_daily_3_gold_73;Stars Offer
+pack_daily_3_gold_74;Stars Offer
+pack_daily_3_gold_75;Stars Offer
+pack_daily_3_gold_76;Stars Offer
+pack_daily_3_gold_77;Stars Offer
+pack_daily_3_gold_78;Stars Offer
+pack_daily_3_gold_79;Stars Offer
+pack_daily_3_gold_80;Stars Offer
+bundle_orbs_experimental_growth_12;Growth Orb Bundle
+shop_stars_road_plat_10;Mega Star Offer
+shop_stars_road_gold_10;Super Star Offer
+shop_stars_road_silver_10;Star Offer
+pack_conversion_dec_2026_1;Gold Cauldron
+pack_conversion_dec_2026_1_payment_text;This unique offer contains :\n- 5000 Gold
+pack_conversion_dec_2026_2;Big Gold Cauldron
+pack_conversion_dec_2026_2_payment_text;This unique offer contains :\n- 15 000 Gold
+Mystery_Winter_2026;Winter Mystery Box
+Mystery_Winter_2026_tooltip;Celebrate the Winter solstice with this time-limited mystery box. One chance in six to get Hippopotank with its Summer skin! (Present in the 2025 skins bingo grid. Bonus Mystery Token with all other results)

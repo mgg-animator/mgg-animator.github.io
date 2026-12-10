@@ -21523,8 +21523,8 @@ bank_cyberweek26_t5;Cyberweek-Neulings-Angebot
 bank_cyberweek26_t1_payment_text;Dieses Paket enthält: - 15.000 Gold - 120 Jackpot Chips - A00-C0R3-C0NTR0L
 bank_cyberweek26_t2_payment_text;Dieses Paket enthält: - 6.500 Gold - 55 Jackpot Chips - Arbitrator
 bank_cyberweek26_t3_payment_text;Dieses Paket enthält: - 2.800 Gold - 25 Jackpot Chips - Automaton
-bank_cyberweek26_t4_payment_text;Dieses Paket enthält: - 1.050 Gold - 10 Jackpot Chips - 3D-DA
-bank_cyberweek26_t5_payment_text;Dieses Paket enthält: - 480 Gold - 5 Jackpot Chips - Goliath
+bank_cyberweek26_t4_payment_text;Dieses Paket enthält: - 1.050 Gold - 10 Jackpot Chips - Goliath
+bank_cyberweek26_t5_payment_text;Dieses Paket enthält: - 480 Gold - 5 Jackpot Chips - 3D-DA
 ootd_advent26_description;Dieses Überraschungsangebot des Adventskalenders enthält verschiedene Gegenstände. Jeden Tag ein neues Angebot!
 Advent26_Box_01;Adventskalender-Angebot
 Advent26_Box_02;Adventskalender-Angebot
@@ -21559,3 +21559,58 @@ pack_daily_3_platinum_32_payment_text;Dieses einmalige Angebot enthält:\n- 3 Pl
 bundle_orbs_experimental_debuffer_11;Neutralisierung-Sphärenbündel
 Specimen_AB_04_Bronze_sc;Commander Ender, Bronze
 Bundle_orbs_shield_5_26;Paket Schild
+Specimen_CB_08_Bronze;Wrath, Bronze
+Specimen_DE_08_Silver_sc;Kosmopandas, Silber
+Specimen_EE_14;Astero, Sternenlord
+caption_specimen_ee_14;Dieser Weltraumkommandant hat beeindruckende telekinetische Kräfte entwickelt, die es ihm ermöglichen, Gesteinsansammlungen im Weltraum zu orten und zu kontrollieren. Durch den wiederholten Einsatz dieser Kraft gelang es ihm, die Kontrolle über einen ganzen Quadranten der Galaxie zu erlangen, bevor sein Imperium zusammenbrach – zerstört durch einen riesigen Meteoriten, der während eines Konflikts aus seiner Umlaufbahn abgelenkt worden war. Seitdem begnügt er sich damit, in den Arenen der Galaxie Ruhm zu erlangen, indem er den ganzen Tag lang Meteoriten auf seine Gegner herabregnen lässt.
+Specimen_EE_14_attack_1;Meteoritenschauer
+Specimen_EE_14_attack_1p;Meteoritenschauer
+Specimen_EE_14_attack_2;Meteoritenapokalypse
+Specimen_EE_14_attack_2p;Meteoritenapokalypse
+Specimen_EB_14;Die Botanikerin
+caption_specimen_eb_14;Ein außerirdisches Wesen unbekannter Spezies. Sie scheint Macht über Pflanzenleben und Zersetzung zu besitzen und kann Pflanzen, Pilze, Moose, Flechten und Schimmelpilze gleichermaßen manipulieren. Ihre Fähigkeit, sowohl schnelles Wachstum als auch Zersetzung zu beeinflussen, lässt Bedenken hinsichtlich einer Bedrohung für andere Formen des Pflanzenlebens aufkommen.
+Specimen_EB_14_attack_1;Lebenskraftblüte
+Specimen_EB_14_attack_1p;Lebenskraftblüte
+Specimen_EB_14_attack_2;Pilzverfall
+Specimen_EB_14_attack_2p;Pilzverfall
+Specimen_EB_14_rc;Die Botanikerin
+Specimen_EB_14_Gold;Die Botanikerin, Gold
+Specimen_EB_14_rc_payment_text;Die Botanikerin
+Material_Xmas26_Token;Arktisch-Chip
+Xmas26_token_pack_1;Arktisch-Chip-Paket
+Xmas26_token_pack_2;Arktisch-Chip-Paket
+Xmas26_token_pack_3;Arktisch-Chip-Paket
+Xmas26_token_pack_4;Arktisch-Chip-Paket
+Xmas26_token_pack_5;Arktisch-Chip-Paket
+Xmas26_token_pack_description;Dieses Paket enthält: \n - Arktisch-Chip x150 
+bundle_bank_xmas26_tokens_t1;Weihnachtsprestigepaket
+bundle_bank_xmas26_tokens_t2;Weihnachtspaket
+bundle_bank_xmas26_tokens_t3;Weihnachtspaket
+bundle_bank_xmas26_tokens_t4;Weihnachtspaket
+bundle_bank_xmas26_tokens_t5;Weihnachtspaket
+bundle_bank_xmas26_tokens_t1_payment_text;Dieses Paket enthält: - 16.000 Gold - Arktisch-Chip x3500
+bundle_bank_xmas26_tokens_t2_payment_text;Dieses Paket enthält: - 7.000 Gold - Arktisch-Chip x1600
+bundle_bank_xmas26_tokens_t3_payment_text;Dieses Paket enthält: - 3.400 Gold - Arktisch-Chip x800
+bundle_bank_xmas26_tokens_t4_payment_text;Dieses Paket enthält: - 1.300 Gold - Arktisch-Chip x300
+bundle_bank_xmas26_tokens_t5_payment_text;Dieses Paket enthält: - 600 Gold - Arktisch-Chip x150
+bundle_orbs_experimental_hyper_06;Energie-Kugel-Paket
+pack_daily_3_gold_71;Sterne-Angebot
+pack_daily_3_gold_72;Sterne-Angebot
+pack_daily_3_gold_73;Sterne-Angebot
+pack_daily_3_gold_74;Sterne-Angebot
+pack_daily_3_gold_75;Sterne-Angebot
+pack_daily_3_gold_76;Sterne-Angebot
+pack_daily_3_gold_77;Sterne-Angebot
+pack_daily_3_gold_78;Sterne-Angebot
+pack_daily_3_gold_79;Sterne-Angebot
+pack_daily_3_gold_80;Sterne-Angebot
+bundle_orbs_experimental_growth_12;Wachstums-Sphären Packung
+shop_stars_road_plat_10;Mega-Sterne-Angebot:
+shop_stars_road_gold_10;Super-Sterne-Angebot:
+shop_stars_road_silver_10;Sterne-Angebot:
+pack_conversion_dec_2026_1;Goldkessel
+pack_conversion_dec_2026_1_payment_text;Dieses einmalige Angebot enthält:\n- 5000 Gold
+pack_conversion_dec_2026_2;Großer Goldkessel
+pack_conversion_dec_2026_2_payment_text;Dieses einmalige Angebot enthält:\n- 15.000 Gold
+Mystery_Winter_2026;Winter-Mystery-Box
+Mystery_Winter_2026_tooltip;Feiern Sie die Wintersonnenwende mit dieser zeitlich begrenzten Mystery Box. Eine von sechs Chancen, Hippopotank mit seinem Winter-Skin zu bekommen! (Im Bingoraster 2025 Häute vorhanden. Bonus-Mystery-Token bei allen anderen Ergebnissen)

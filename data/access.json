@@ -9,6 +9,8 @@
   ],
 
   "blockedForEveryone": [
+    { "id": "Specimen_EE_14", "name": "Espacial" },
+    { "id": "Specimen_EB_14", "name": "Botanica" }
   ],
 
   "membersOnly": [
@@ -34,7 +36,9 @@
   ],
 
   "newMutants": [
-    { "id": "Specimen_CB_15", "name": "Samurai" }
+    { "id": "Specimen_CB_15", "name": "Samurai" },
+    { "id": "Specimen_EE_14", "name": "Espacial" },
+    { "id": "Specimen_EB_14", "name": "Botanica" }
   ],
 
   "newSkins": [

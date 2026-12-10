@@ -21541,8 +21541,8 @@ bank_cyberweek26_t5;Offre Débutant Cyberweek
 bank_cyberweek26_t1_payment_text;Ce pack contient : - 15 000 Or - 120 Jetons Jackpot - A00-C0R3-C0NTR0L
 bank_cyberweek26_t2_payment_text;Ce pack contient : - 6 500 Or - 55 Jetons Jackpot - Sanctionnator
 bank_cyberweek26_t3_payment_text;Ce pack contient : - 2 800 Or - 25 Jetons Jackpot - Automate
-bank_cyberweek26_t4_payment_text;Ce pack contient : - 1 050 Or - 10 Jetons Jackpot - STriX
-bank_cyberweek26_t5_payment_text;Ce pack contient : - 480 Or - 5 Jetons Jackpot - Goliath
+bank_cyberweek26_t4_payment_text;Ce pack contient : - 1 050 Or - 10 Jetons Jackpot - Goliath
+bank_cyberweek26_t5_payment_text;Ce pack contient : - 480 Or - 5 Jetons Jackpot - STriX 
 ootd_advent26_description;Cette offre surprise du Calendrier de l’avent contient des objets divers. Une nouvelle offre chaque jour ! 
 Advent26_Box_01;Offre Calendrier de l’avent
 Advent26_Box_02;Offre Calendrier de l’avent
@@ -21577,3 +21577,58 @@ pack_daily_3_platinum_32_payment_text;Cette offre unique contient :\n- 3 Etoiles
 bundle_orbs_experimental_debuffer_11;Pack Orbes Neutralisation
 Specimen_AB_04_Bronze_sc;Général Râle Bronze
 Bundle_orbs_shield_5_26;Pack Bouclier
+Specimen_CB_08_Bronze;Wrath Bronze
+Specimen_DE_08_Silver_sc;Cosmopandas Argent
+Specimen_EE_14;Seigneur Spatial Astero
+caption_specimen_ee_14;Ce commandant spatial a développé d’impressionnants pouvoir télékinétiques lui permettant de détecter et contrôler les amas de roches présents dans l’espace. L’utilisation de ce pouvoir de façon répétée lui a permis d’acquérir le contrôle sur un quadrant entier de la galaxie, avant que son empire s’effondre, détruit par un météore géant détourné de son orbite lors d’un conflit. Depuis, il se contente de la gloire dans les arènes de la galaxie en écrasant des météorites sur ses adversaires à longueur de journée. 
+Specimen_EE_14_attack_1;Pluie de Météores
+Specimen_EE_14_attack_1p;Pluie de Météores
+Specimen_EE_14_attack_2;Apocalypse Météorique
+Specimen_EE_14_attack_2p;Apocalypse Météorique
+Specimen_EB_14;La Botaniste
+caption_specimen_eb_14;Une créature alien d’une espèce inconnue. Elle semble disposer d’un pouvoir sur la vie et la décomposition végétale, manipulant à la fois plantes, champignons, mousses, lichens et moisissures. Sa capacité à influencer la croissance rapide comme la décomposition laisse craindre un danger pour d’autres formes de vie végétales. 
+Specimen_EB_14_attack_1;Efflorescence Vitale
+Specimen_EB_14_attack_1p;Efflorescence Vitale
+Specimen_EB_14_attack_2;Décomposition Fongique
+Specimen_EB_14_attack_2p;Décomposition Fongique
+Specimen_EB_14_rc;La Botaniste
+Specimen_EB_14_Gold;La Botaniste Or
+Specimen_EB_14_rc_payment_text;La Botaniste
+Material_Xmas26_Token;Jeton Arctique
+Xmas26_token_pack_1;Pack Jeton Arctique
+Xmas26_token_pack_2;Pack Jeton Arctique
+Xmas26_token_pack_3;Pack Jeton Arctique
+Xmas26_token_pack_4;Pack Jeton Arctique
+Xmas26_token_pack_5;Pack Jeton Arctique
+Xmas26_token_pack_description;Ce pack contient : \n - Jeton Arctique x150 
+bundle_bank_xmas26_tokens_t1;Pack prestige de Noël
+bundle_bank_xmas26_tokens_t2;Pack de Noël
+bundle_bank_xmas26_tokens_t3;Pack de Noël
+bundle_bank_xmas26_tokens_t4;Pack de Noël
+bundle_bank_xmas26_tokens_t5;Pack de Noël
+bundle_bank_xmas26_tokens_t1_payment_text;Ce pack contient : - 16 000 Or - Jeton Arctique x3500
+bundle_bank_xmas26_tokens_t2_payment_text;Ce pack contient : - 7 000 Or - Jeton Arctique x1600
+bundle_bank_xmas26_tokens_t3_payment_text;Ce pack contient : - 3 400 Or - Jeton Arctique x800
+bundle_bank_xmas26_tokens_t4_payment_text;Ce pack contient : - 1 300 Or - Jeton Arctique x300
+bundle_bank_xmas26_tokens_t5_payment_text;Ce pack contient : - 600 Or - Jeton Arctique x150
+bundle_orbs_experimental_hyper_06;Pack Orbes Energie
+pack_daily_3_gold_71;Offre Etoiles
+pack_daily_3_gold_72;Offre Etoiles
+pack_daily_3_gold_73;Offre Etoiles
+pack_daily_3_gold_74;Offre Etoiles
+pack_daily_3_gold_75;Offre Etoiles
+pack_daily_3_gold_76;Offre Etoiles
+pack_daily_3_gold_77;Offre Etoiles
+pack_daily_3_gold_78;Offre Etoiles
+pack_daily_3_gold_79;Offre Etoiles
+pack_daily_3_gold_80;Offre Etoiles
+bundle_orbs_experimental_growth_12;Pack Orbes Croissance
+shop_stars_road_plat_10;Méga Offre d'étoiles
+shop_stars_road_gold_10;Super Offre d'étoiles
+shop_stars_road_silver_10;Offre d'étoiles
+pack_conversion_dec_2026_1;Chaudron d'or
+pack_conversion_dec_2026_1_payment_text;Cette offre unique contient :\n- 5000 Or
+pack_conversion_dec_2026_2;Grand Chaudron d'or
+pack_conversion_dec_2026_2_payment_text;Cette offre unique contient :\n- 15 000 Or
+Mystery_Winter_2026;Boîte Mystère Hiver
+Mystery_Winter_2026_tooltip;Célébrez le solstice d’hiver avec cette boîte mystère limitée dans le temps. Une chance sur six d’obtenir Hippopotank avec son skin hiver! (Présent dans la grille bingo des skins 2025. Un jeton Mystère en bonus avec tous les autres résultats)

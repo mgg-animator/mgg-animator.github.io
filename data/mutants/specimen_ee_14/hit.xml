@@ -1,0 +1,575 @@
+<Sprite id="specimen_EE_14_hit" bitmap="character/ee_14.png" cache="17" autoLoop="true">
+    <Composite>
+      <Sprite>
+        <Composite>
+          <Sprite>
+            <Image srcX="92" srcY="160" dstX="-28.7731323" dstY="-14.6722565" width="40" height="78" />
+          </Sprite>
+          <Key frame="0" x="46" y="-24" angle="-82.5582" />
+          <Key frame="1" x="14" y="-24" angle="-82.5582" />
+          <Key frame="2" x="-43.525" y="-25.95" angle="-82.5582" />
+          <Key frame="6" x="-45" y="-26" angle="-82.5582" />
+          <Key frame="9" x="-45" y="-26" angle="-82.5582" />
+          <Key frame="11" x="56" y="-75" angle="0.0268233176" />
+          <Key frame="14" x="46" y="-24" angle="-82.5582" />
+          <Key frame="17" x="46" y="-24" angle="-82.5582" />
+          <Key frame="19" x="46" y="-24" angle="-82.5582" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="96" srcY="95" dstX="-26.6050568" dstY="-11.5041962" width="55" height="58" />
+          </Sprite>
+          <Key frame="0" x="-57" y="-7" angle="0.97530663" />
+          <Key frame="2" x="-235" y="-6" angle="0.97530663" />
+          <Key frame="6" x="-235" y="-6" angle="0.97530663" />
+          <Key frame="8" x="-103" y="-33" angle="18.2320576" />
+          <Key frame="9" x="-84" y="-8" angle="0.97530663" />
+          <Key frame="10" x="-56" y="-8" angle="0.97530663" />
+          <Key frame="19" x="-57" y="-7" angle="0.97530663" />
+          <Key frame="26" x="-57" y="-7" angle="0.97530663" />
+          <Key frame="49" x="-57" y="-7" angle="0.97530663" />
+        </Composite>
+        <Composite>
+          <Sprite cache="8">
+            <Frame>
+              <Image srcX="257" srcY="470" dstX="-150" dstY="-56" width="204" height="139" />
+            </Frame>
+            <Frame>
+              <Image srcX="257" srcY="470" dstX="-150" dstY="-56" width="204" height="139" />
+            </Frame>
+            <Frame>
+              <Image srcX="496" srcY="462" dstX="-138.748917" dstY="-42.8721275" width="191" height="150" a="0.9963778" b="-0.08503463" c="0.08503462" d="0.9963778" />
+            </Frame>
+            <Frame>
+              <Image srcX="496" srcY="462" dstX="-138.748917" dstY="-42.8721275" width="191" height="150" a="0.9963778" b="-0.08503463" c="0.08503462" d="0.9963778" />
+            </Frame>
+            <Frame>
+              <Image srcX="699" srcY="453" dstX="-127" dstY="-44" width="179" height="157" a="0.997905731" b="-0.06468303" c="0.06468301" d="0.997905731" />
+            </Frame>
+            <Frame>
+              <Image srcX="699" srcY="453" dstX="-127" dstY="-44" width="179" height="157" a="0.997905731" b="-0.06468303" c="0.06468301" d="0.997905731" />
+            </Frame>
+            <Frame>
+              <Image srcX="220" srcY="295" dstX="-152" dstY="-44" width="207" height="152" a="0.999145567" b="-0.0413287" c="0.0413287" d="0.999145567" />
+            </Frame>
+            <Frame>
+              <Image srcX="220" srcY="295" dstX="-152" dstY="-44" width="207" height="152" a="0.999145567" b="-0.0413287" c="0.0413287" d="0.999145567" />
+            </Frame>
+            <Frame>
+              <Image srcX="432" srcY="298" dstX="-152" dstY="-43" width="207" height="162" a="0.9952805" b="-0.0970382243" c="0.09703821" d="0.9952805" />
+            </Frame>
+            <Frame>
+              <Image srcX="432" srcY="298" dstX="-152" dstY="-43" width="207" height="162" a="0.9952805" b="-0.0970382243" c="0.09703821" d="0.9952805" />
+            </Frame>
+            <Frame>
+              <Image srcX="681" srcY="287" dstX="-165" dstY="-54" width="221" height="165" a="0.9991937" b="-0.0401482545" c="0.0401482545" d="0.9991937" />
+            </Frame>
+            <Frame>
+              <Image srcX="681" srcY="287" dstX="-165" dstY="-54" width="221" height="165" a="0.9991937" b="-0.0401482545" c="0.0401482545" d="0.9991937" />
+            </Frame>
+            <Frame>
+              <Image srcX="258" srcY="136" dstX="-155" dstY="-82" width="213" height="153" a="0.9839249" b="0.17858234" c="-0.17858234" d="0.9839249" />
+            </Frame>
+            <Frame>
+              <Image srcX="258" srcY="136" dstX="-155" dstY="-82" width="213" height="153" a="0.9839249" b="0.17858234" c="-0.17858234" d="0.9839249" />
+            </Frame>
+            <Frame>
+              <Image srcX="475" srcY="131" dstX="-155" dstY="-70" width="215" height="154" a="0.994529963" b="0.104450434" c="-0.104450449" d="0.994529963" />
+            </Frame>
+            <Frame>
+              <Image srcX="475" srcY="131" dstX="-155" dstY="-70" width="215" height="154" a="0.994529963" b="0.104450434" c="-0.104450449" d="0.994529963" />
+            </Frame>
+          </Sprite>
+          <Key frame="0" x="-44" y="-213" angle="-45.55054" scaleX="1.6823262" scaleY="1.6823262" />
+          <Key frame="1" x="-78" y="-205" angle="-10.6671915" scaleX="1.6823262" scaleY="1.6823262" />
+          <Key frame="2" x="-149.1" y="-214" angle="-6.836429" scaleX="1.6823262" scaleY="1.6823262" />
+          <Key frame="6" x="-157" y="-215" angle="-6.410789" scaleX="1.6823262" scaleY="1.6823262" />
+          <Key frame="9" x="-79" y="-205" angle="-52.896595" scaleX="1.6823262" scaleY="1.6823262" />
+          <Key frame="12" x="-57" y="-212" angle="-48.48896" scaleX="1.6823262" scaleY="1.6823262" />
+          <Key frame="14" x="-44" y="-204" angle="-45.55054" scaleX="1.6823262" scaleY="1.6823262" />
+          <Key frame="17" x="-44" y="-213" angle="-45.55054" scaleX="1.6823262" scaleY="1.6823262" />
+          <Key frame="19" x="-44" y="-213" angle="-45.55054" scaleX="1.6823262" scaleY="1.6823262" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="98" srcY="4" dstX="-29.9832" dstY="-16.70588" width="68" height="84" />
+          </Sprite>
+          <Key frame="0" x="47" y="-79" />
+          <Key frame="1" x="47.25" y="-79.5" angle="26.039896" scaleY="1.01590073" />
+          <Key frame="2" x="-9.543751" y="-79.0125" angle="31.8783264" scaleY="1.01590073" />
+          <Key frame="6" x="-11" y="-79" angle="32.02803" scaleY="1.01590073" />
+          <Key frame="9" x="9" y="-80.3333359" angle="45.6391449" scaleY="1.05300248" />
+          <Key frame="11" x="68" y="-125" angle="29.859745" scaleY="1.02650118" />
+          <Key frame="14" x="47" y="-79" />
+          <Key frame="17" x="47" y="-79" />
+          <Key frame="19" x="47" y="-79" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="141" srcY="195" dstX="-39.91597" dstY="-18.5294113" width="73" height="105" />
+          </Sprite>
+          <Key frame="0" x="-39" y="-72" angle="8.006404" />
+          <Key frame="1" x="-104" y="-41" angle="52.00505" scaleY="1.00705636" />
+          <Key frame="2" x="-156.65" y="-40.025" angle="56.7416077" scaleY="1.00705636" />
+          <Key frame="6" x="-158" y="-40" angle="56.86306" scaleY="1.00705636" />
+          <Key frame="8" x="-84" y="-86" angle="15.5702677" scaleY="0.8597622" />
+          <Key frame="10" x="-38" y="-79" angle="8.006404" scaleY="1.05645072" />
+          <Key frame="14" x="-39" y="-72" angle="8.006404" />
+          <Key frame="17" x="-39" y="-72" angle="8.006404" />
+          <Key frame="19" x="-39" y="-72" angle="8.006404" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="134" srcY="305" dstX="-34.12607" dstY="-26.7563019" width="75" height="138" />
+          </Sprite>
+          <Key frame="0" x="37" y="-176" angle="-14.6282053" />
+          <Key frame="1" x="-1" y="-147" angle="-37.21098" />
+          <Key frame="2" x="-60.475" y="-136.275" angle="-41.00946" />
+          <Key frame="6" x="-62" y="-136" angle="-41.1068573" />
+          <Key frame="9" x="-30" y="-151.666672" angle="-32.28064" />
+          <Key frame="11" x="10" y="-186" angle="-45.8956223" />
+          <Key frame="12" x="19" y="-189" angle="-35.47315" />
+          <Key frame="14" x="34" y="-171" angle="-14.6282053" />
+          <Key frame="17" x="37" y="-176" angle="-14.6282053" />
+          <Key frame="19" x="37" y="-176" angle="-14.6282053" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="163" srcY="448" dstX="-43.89917" dstY="-22.5630226" width="83" height="159" />
+          </Sprite>
+          <Key frame="0" x="-3" y="-186" angle="18.0179558" />
+          <Key frame="1" x="-53" y="-126" angle="28.7811947" scaleX="1.0678122" scaleY="0.88916415" />
+          <Key frame="2" x="-99.8" y="-128.925" angle="35.4669952" scaleX="1.0678122" scaleY="0.88916415" />
+          <Key frame="6" x="-101" y="-129" angle="35.6384239" scaleX="1.0678122" scaleY="0.88916415" />
+          <Key frame="8" x="-53.5" y="-161" angle="26.82819" scaleX="1.0339061" scaleY="0.738809466" />
+          <Key frame="10" x="-6" y="-193" angle="18.0179558" />
+          <Key frame="12" x="-5" y="-194" angle="18.0179558" />
+          <Key frame="14" x="-6" y="-180" angle="18.0179558" />
+          <Key frame="17" x="-3" y="-186" angle="18.0179558" />
+          <Key frame="19" x="-3" y="-186" angle="18.0179558" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="160" srcY="76" dstX="-66.55463" dstY="-78.2689" width="100" height="117" />
+          </Sprite>
+          <Key frame="0" x="31" y="-180" />
+          <Key frame="1" x="-13" y="-132" angle="13.3717785" />
+          <Key frame="2" x="-70.5" y="-139.625" angle="-13.1388092" />
+          <Key frame="6" x="-73" y="-141" angle="-14.5341034" />
+          <Key frame="9" x="-11" y="-166" angle="15.6478777" />
+          <Key frame="12" x="15" y="-177" angle="6.25915051" />
+          <Key frame="14" x="31" y="-171" />
+          <Key frame="17" x="31" y="-180" />
+          <Key frame="19" x="31" y="-180" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="70" srcY="318" dstX="-31.1512451" dstY="-18.0336113" width="62" height="98" />
+          </Sprite>
+          <Key frame="0" x="75" y="-272" angle="-21.9015312" />
+          <Key frame="1" x="42" y="-246" angle="-56.7627144" />
+          <Key frame="2" x="-52.5" y="-256.8" angle="-38.9734154" />
+          <Key frame="6" x="-63" y="-258" angle="-36.9968262" />
+          <Key frame="8" x="15" y="-269" angle="-57.3741226" />
+          <Key frame="9" x="34" y="-276" angle="-50.44561" />
+          <Key frame="12" x="59" y="-276" angle="-33.8171768" />
+          <Key frame="14" x="75" y="-263" angle="-22.73156" />
+          <Key frame="17" x="75.02381" y="-272" angle="-22.73156" />
+          <Key frame="19" x="75.02381" y="-272" angle="-22.73156" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="3" srcY="482" dstX="-102.184845" dstY="-89.1176453" width="155" height="125" />
+          </Sprite>
+          <Key frame="0" x="34" y="-265" />
+          <Key frame="1" x="11" y="-212" angle="10.4593658" />
+          <Key frame="2" x="-74.5" y="-217.4" angle="-3.83931017" />
+          <Key frame="6" x="-84" y="-218" angle="-5.428052" />
+          <Key frame="9" x="-1" y="-257" angle="-3.381626" />
+          <Key frame="12" x="21" y="-264" angle="-1.35265017" />
+          <Key frame="14" x="34" y="-256" />
+          <Key frame="17" x="34" y="-265" />
+          <Key frame="19" x="34" y="-265" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="72" srcY="243" dstX="-26.6806641" dstY="-36.08403" width="56" height="70" />
+          </Sprite>
+          <Key frame="0" x="76" y="-304" angle="-44.22948" />
+          <Key frame="1" x="57" y="-254" angle="-45.58715" />
+          <Key frame="2" x="-32.1" y="-253.1" angle="-32.1530037" />
+          <Key frame="6" x="-42" y="-253" angle="-30.6603222" />
+          <Key frame="9" x="41" y="-296" angle="-55.09085" />
+          <Key frame="12" x="63" y="-303" angle="-48.574028" />
+          <Key frame="14" x="76" y="-295" angle="-44.22948" />
+          <Key frame="17" x="76" y="-304" angle="-44.22948" />
+          <Key frame="19" x="76" y="-304" angle="-44.22948" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="66" srcY="420" dstX="-23.4705811" dstY="-13.1344528" width="50" height="57" />
+          </Sprite>
+          <Key frame="0" x="88" y="-208" angle="-2.96969485" />
+          <Key frame="1" x="84" y="-209" angle="-183.37471" scaleX="-1.05884683" scaleY="1.13081408" />
+          <Key frame="2" x="-24" y="-222.5" angle="-206.641647" scaleX="-1.05884683" scaleY="1.13081408" />
+          <Key frame="6" x="-36" y="-224" angle="-209.226868" scaleX="-1.05884683" scaleY="1.13081408" />
+          <Key frame="7" x="13" y="-224" angle="-150.950531" scaleX="-1.05805349" scaleY="1.12263823" />
+          <Key frame="8" x="76" y="-233" angle="-92.67418" scaleX="-1.05726016" scaleY="1.11446226" />
+          <Key frame="9" x="84" y="-224" angle="-44.92559" scaleX="0.9509798" scaleY="1.00311458" />
+          <Key frame="12" x="88" y="-217" angle="-21.1221848" scaleX="0.9509798" scaleY="1.00311458" />
+          <Key frame="14" x="89" y="-200" angle="-5.25325" scaleX="0.9509798" scaleY="1.00311458" />
+          <Key frame="17" x="88.3095245" y="-208.190475" angle="-3.54058361" scaleX="0.9877449" scaleY="1.00077868" />
+          <Key frame="18" x="88" y="-208" angle="-2.96969485" />
+          <Key frame="19" x="88" y="-208" angle="-2.96969485" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="1" srcY="195" dstX="-31.4285583" dstY="-19.76471" width="68" height="122" />
+          </Sprite>
+          <Key frame="0" x="-54" y="-284" angle="21.473114" />
+          <Key frame="1" x="-61" y="-243" angle="-44.6429672" />
+          <Key frame="2" x="-142" y="-245.7" angle="-47.7754135" />
+          <Key frame="6" x="-151" y="-246" angle="-48.1234627" />
+          <Key frame="9" x="-89" y="-276" angle="23.89586" />
+          <Key frame="12" x="-67" y="-283" angle="22.4422131" />
+          <Key frame="14" x="-54" y="-275" angle="21.473114" />
+          <Key frame="17" x="-54" y="-284" angle="21.473114" />
+          <Key frame="19" x="-54" y="-284" angle="21.473114" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="1" srcY="3" dstX="-51.4873657" dstY="-53.3277435" width="90" height="95" />
+          </Sprite>
+          <Key frame="0" x="25" y="-325" />
+          <Key frame="1" x="6" y="-275" angle="-0.162870988" />
+          <Key frame="2" x="-81.3" y="-281.3" angle="-10.5056858" />
+          <Key frame="6" x="-91" y="-282" angle="-11.6548872" />
+          <Key frame="9" x="-13" y="-319" angle="-1.30296791" />
+          <Key frame="12" x="11" y="-325" angle="-0.5211871" />
+          <Key frame="14" x="25" y="-316" />
+          <Key frame="17" x="25" y="-325" />
+          <Key frame="19" x="25" y="-325" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="2" srcY="400" dstX="-18.7058716" dstY="-8.689072" width="55" height="41" />
+          </Sprite>
+          <Key frame="0" x="-57" y="-157" angle="-22.4545612" />
+          <Key frame="1" x="28" y="-232" angle="-120.673286" />
+          <Key frame="2" x="-76.4" y="-264.4" angle="-150.722015" />
+          <Key frame="6" x="-88" y="-268" angle="-154.06076" />
+          <Key frame="9" x="-114" y="-157" angle="-1.784738" />
+          <Key frame="12" x="-79" y="-159" angle="-14.1866322" />
+          <Key frame="14" x="-57" y="-148" angle="-22.4545612" />
+          <Key frame="17" x="-57" y="-157" angle="-22.4545612" />
+          <Key frame="19" x="-57" y="-157" angle="-22.4545612" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="3" srcY="320" dstX="-21.184845" dstY="-19.6386528" width="58" height="75" />
+          </Sprite>
+          <Key frame="0" x="-72" y="-200" angle="-16.7137775" />
+          <Key frame="1" x="13" y="-194" angle="-144.378021" />
+          <Key frame="2" x="-78.8" y="-221.9" angle="-166.588837" />
+          <Key frame="6" x="-89" y="-225" angle="-169.0567" />
+          <Key frame="9" x="-117" y="-199" angle="-0.3172361" />
+          <Key frame="12" x="-89" y="-202" angle="-10.1551609" />
+          <Key frame="14" x="-72" y="-191" angle="-16.7137775" />
+          <Key frame="17" x="-72" y="-200" angle="-16.7137775" />
+          <Key frame="19" x="-72" y="-200" angle="-16.7137775" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="8" srcY="103" dstX="-45.8907471" dstY="-40.6386566" width="73" height="86" />
+          </Sprite>
+          <Key frame="0" x="-33" y="-313" angle="-43.60663" />
+          <Key frame="1" x="-63" y="-265" angle="-71.01962" />
+          <Key frame="2" x="-153" y="-267.7" angle="-73.8071" />
+          <Key frame="6" x="-163" y="-268" angle="-74.11681" />
+          <Key frame="9" x="-68" y="-305" angle="-38.2364655" />
+          <Key frame="12" x="-46" y="-312" angle="-41.4585648" />
+          <Key frame="14" x="-33" y="-304" angle="-43.60663" />
+          <Key frame="17" x="-33" y="-313" angle="-43.60663" />
+          <Key frame="19" x="-33" y="-313" angle="-43.60663" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="228" srcY="12" dstX="-4.613449" dstY="-16.69751" width="10" height="35" />
+          </Sprite>
+          <Key frame="0" x="-114" y="-401" angle="20.4147511" />
+          <Key frame="1" x="-124" y="-400" angle="20.4147511" />
+          <Key frame="2" x="-130" y="-340" angle="20.4147511" />
+          <Key frame="6" x="-169" y="-343" angle="20.4147511" />
+          <Key frame="8" x="-212" y="-400" angle="20.4147511" />
+          <Key frame="10" x="-124" y="-400" angle="20.4147511" />
+          <Key frame="12" x="-105" y="-399" angle="20.4147511" />
+          <Key frame="14" x="-124" y="-400" angle="20.4147511" />
+          <Key frame="17" x="-115" y="-390" angle="20.4147511" />
+          <Key frame="19" x="-115" y="-401" angle="20.4147511" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="248" srcY="13" dstX="-7.319336" dstY="-5.27734375" width="17" height="12" />
+          </Sprite>
+          <Key frame="0" x="-54" y="-396" />
+          <Key frame="1" x="-63" y="-395" />
+          <Key frame="2" x="-91" y="-358" />
+          <Key frame="6" x="-115" y="-346" />
+          <Key frame="8" x="-151" y="-395" />
+          <Key frame="10" x="-63" y="-395" />
+          <Key frame="12" x="-44" y="-394" />
+          <Key frame="14" x="-63" y="-395" />
+          <Key frame="17" x="-54" y="-385" />
+          <Key frame="19" x="-54" y="-396" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="249" srcY="37" dstX="-7.63866425" dstY="-4.857147" width="17" height="10" />
+          </Sprite>
+          <Key frame="0" x="-21" y="-419" />
+          <Key frame="1" x="-30" y="-418" />
+          <Key frame="2" x="-53" y="-357" />
+          <Key frame="6" x="-81" y="-361" />
+          <Key frame="8" x="-118" y="-418" />
+          <Key frame="10" x="-30" y="-418" />
+          <Key frame="12" x="-11" y="-417" />
+          <Key frame="14" x="-30" y="-418" />
+          <Key frame="17" x="-21" y="-408" />
+          <Key frame="19" x="-21" y="-419" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="422" srcY="1" dstX="-9.840332" dstY="-11.4873962" width="18" height="24" />
+          </Sprite>
+          <Key frame="0" x="179" y="-231" />
+          <Key frame="1" x="170" y="-230" />
+          <Key frame="2" x="45" y="-234" />
+          <Key frame="6" x="15" y="-229" />
+          <Key frame="8" x="82" y="-230" />
+          <Key frame="10" x="170" y="-230" />
+          <Key frame="12" x="189" y="-229" />
+          <Key frame="14" x="170" y="-230" />
+          <Key frame="17" x="179" y="-220" />
+          <Key frame="19" x="179" y="-231" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="389" srcY="34" dstX="-5.81510925" dstY="-7.84034729" width="11" height="16" />
+          </Sprite>
+          <Key frame="0" x="175" y="-248" />
+          <Key frame="1" x="166" y="-247" />
+          <Key frame="2" x="13" y="-274" />
+          <Key frame="6" x="2" y="-253" />
+          <Key frame="8" x="78" y="-247" />
+          <Key frame="10" x="166" y="-247" />
+          <Key frame="12" x="185" y="-246" />
+          <Key frame="14" x="166" y="-247" />
+          <Key frame="17" x="175" y="-237" />
+          <Key frame="19" x="175" y="-248" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="388" srcY="5" dstX="-5.092407" dstY="-10.4537964" width="11" height="23" />
+          </Sprite>
+          <Key frame="0" x="159" y="-294" angle="23.0071182" />
+          <Key frame="1" x="150" y="-293" angle="23.0071182" />
+          <Key frame="2" x="22" y="-268" angle="23.0071182" />
+          <Key frame="6" x="-6" y="-282" angle="23.0071182" />
+          <Key frame="8" x="62" y="-293" angle="23.0071182" />
+          <Key frame="10" x="150" y="-293" angle="23.0071182" />
+          <Key frame="12" x="169" y="-292" angle="23.0071182" />
+          <Key frame="14" x="150" y="-293" angle="23.0071182" />
+          <Key frame="17" x="159" y="-283" angle="23.0071182" />
+          <Key frame="19" x="159" y="-294" angle="23.0071182" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="331" srcY="12" dstX="-1.65545654" dstY="-5.319336" width="8" height="15" />
+          </Sprite>
+          <Key frame="0" x="151" y="-271" />
+          <Key frame="1" x="142" y="-270" />
+          <Key frame="2" x="15" y="-288" />
+          <Key frame="6" x="-13" y="-273" />
+          <Key frame="8" x="54" y="-270" />
+          <Key frame="10" x="142" y="-270" />
+          <Key frame="12" x="161" y="-269" />
+          <Key frame="14" x="142" y="-270" />
+          <Key frame="17" x="151" y="-260" />
+          <Key frame="19" x="151" y="-271" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="5" srcY="443" dstX="-32.9663925" dstY="-11.5882263" width="50" height="39" />
+          </Sprite>
+          <Key frame="0" x="90" y="-171" angle="-33.24149" visible="false" />
+          <Key frame="8" x="120" y="-236" angle="-111.756233" />
+          <Key frame="12" x="91" y="-179" angle="-33.24149" />
+          <Key frame="14" x="90" y="-167" angle="-33.24149" />
+          <Key frame="19" x="90" y="-171" angle="-33.24149" visible="false" />
+        </Composite>
+        <Composite>
+          <Sprite cache="1">
+            <Composite>
+              <Sprite>
+                <Image srcX="273" srcY="7" dstX="-23.6368866" dstY="-22.0698757" width="50" height="47" />
+              </Sprite>
+              <Key frame="0" x="-0.1278067" y="-0.8797093" />
+              <Key frame="1" x="-0.1278067" y="-0.8797093" angle="-7.977388" />
+            </Composite>
+            <Frame>
+              <Image srcX="350" srcY="6" dstX="-80" dstY="-73" width="32" height="39" />
+            </Frame>
+            <Frame>
+              <Image srcX="350" srcY="6" dstX="-80" dstY="-73" width="32" height="39" />
+            </Frame>
+          </Sprite>
+          <Key frame="0" x="-82" y="-199" angle="-2.01468444" scaleX="1.162204" scaleY="1.162204" />
+          <Key frame="1" x="-90" y="-214" angle="-2.01468444" scaleX="1.162204" scaleY="1.162204" />
+          <Key frame="2" x="-129" y="-252" angle="-3.20858955" scaleX="1.162204" scaleY="1.162204" />
+          <Key frame="6" x="-135" y="-236" angle="-3.28094745" scaleX="1.162204" scaleY="1.162204" />
+          <Key frame="8" x="-178" y="-222" angle="-3.31712627" scaleX="1.162204" scaleY="1.162204" />
+          <Key frame="10" x="-90" y="-214" angle="-2.01468444" scaleX="1.162204" scaleY="1.162204" />
+          <Key frame="12" x="-71" y="-213" angle="-2.01468444" scaleX="1.162204" scaleY="1.162204" />
+          <Key frame="14" x="-90" y="-214" angle="-2.01468444" scaleX="1.162204" scaleY="1.162204" />
+          <Key frame="17" x="-81" y="-186" angle="-2.01468444" scaleX="1.162204" scaleY="1.162204" />
+          <Key frame="19" x="-74" y="-204" angle="-2.01468444" scaleX="1.162204" scaleY="1.162204" />
+        </Composite>
+        <Composite>
+          <Sprite cache="1">
+            <Composite>
+              <Sprite>
+                <Image srcX="180" srcY="10" dstX="-16.4267921" dstY="-23.5736446" width="35" height="48" />
+              </Sprite>
+              <Key frame="0" x="-1.12781954" y="-0.375939846" />
+              <Key frame="1" x="-1.12781954" y="-0.375939846" angle="-8.784543" />
+            </Composite>
+            <Frame>
+              <Image srcX="414" srcY="4" dstX="42" dstY="-65" width="32" height="48" />
+            </Frame>
+            <Frame>
+              <Image srcX="414" srcY="4" dstX="42" dstY="-65" width="32" height="48" />
+            </Frame>
+          </Sprite>
+          <Key frame="0" x="-134" y="-357" />
+          <Key frame="1" x="-134" y="-345" />
+          <Key frame="2" x="-158" y="-312" />
+          <Key frame="6" x="-161" y="-301" />
+          <Key frame="8" x="-222" y="-345" />
+          <Key frame="10" x="-134" y="-345" />
+          <Key frame="12" x="-115" y="-344" />
+          <Key frame="14" x="-134" y="-345" />
+          <Key frame="17" x="-125" y="-335" />
+          <Key frame="19" x="-125" y="-346" />
+        </Composite>
+        <Composite>
+          <Sprite cache="1">
+            <Composite>
+              <Sprite>
+                <Image srcX="350" srcY="6" dstX="-14.4732361" dstY="-18.62409" width="33" height="40" />
+              </Sprite>
+              <Key frame="0" x="-1.87969923" y="-0.375939846" />
+              <Key frame="1" x="-1.87969923" y="-0.375939846" angle="10.9390907" />
+            </Composite>
+            <Frame>
+              <Image srcX="272" srcY="7" dstX="-105" dstY="-57" width="50" height="48" />
+            </Frame>
+            <Frame>
+              <Image srcX="272" srcY="7" dstX="-105" dstY="-57" width="50" height="48" />
+            </Frame>
+          </Sprite>
+          <Key frame="0" x="154" y="-331" />
+          <Key frame="1" x="144" y="-330" />
+          <Key frame="2" x="12" y="-308" />
+          <Key frame="6" x="-6" y="-310" />
+          <Key frame="8" x="56" y="-330" />
+          <Key frame="10" x="144" y="-330" />
+          <Key frame="12" x="163" y="-329" />
+          <Key frame="14" x="144" y="-330" />
+          <Key frame="17" x="153" y="-320" />
+          <Key frame="19" x="153" y="-331" />
+        </Composite>
+        <Composite>
+          <Sprite cache="1">
+            <Composite>
+              <Sprite>
+                <Image srcX="414" srcY="24" dstX="-16.447113" dstY="-14.5479832" width="32" height="27" />
+              </Sprite>
+              <Key frame="0" x="0.1278067" y="2.12780929" />
+              <Key frame="1" x="0.1278067" y="2.12780929" angle="11.1601276" />
+            </Composite>
+            <Frame>
+              <Image srcX="331" srcY="5" dstX="-129" dstY="-21" width="69" height="45" />
+            </Frame>
+            <Frame>
+              <Image srcX="331" srcY="5" dstX="-129" dstY="-21" width="69" height="45" />
+            </Frame>
+          </Sprite>
+          <Key frame="0" x="145" y="-196" scaleX="1.19841266" scaleY="1.19841266" />
+          <Key frame="1" x="138" y="-265" scaleX="1.19841266" scaleY="1.19841266" />
+          <Key frame="2" x="20" y="-246" scaleX="1.19841266" scaleY="1.19841266" />
+          <Key frame="6" x="-2" y="-242" scaleX="1.19841266" scaleY="1.19841266" />
+          <Key frame="8" x="54" y="-239" scaleX="1.19841266" scaleY="1.19841266" />
+          <Key frame="10" x="138" y="-265" scaleX="1.19841266" scaleY="1.19841266" />
+          <Key frame="12" x="157" y="-264" scaleX="1.19841266" scaleY="1.19841266" />
+          <Key frame="14" x="138" y="-265" scaleX="1.19841266" scaleY="1.19841266" />
+          <Key frame="17" x="148" y="-190" scaleX="1.19841266" scaleY="1.19841266" />
+          <Key frame="19" x="147" y="-196" scaleX="1.19841266" scaleY="1.19841266" />
+        </Composite>
+        <Composite>
+          <Sprite>
+            <Image srcX="507" srcY="66" dstX="-11.4736938" dstY="-29.6391" width="59" height="64" />
+          </Sprite>
+          <Key frame="1" x="80" y="-251" angle="-102.022614" />
+          <Key frame="2" x="-39.7" y="-272.6" angle="-122.686867" />
+          <Key frame="6" x="-53" y="-275" angle="-124.982895" />
+          <Key frame="7" x="35" y="-263" angle="-81.72665" visible="false" />
+        </Composite>
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+      </Sprite>
+      <Key frame="0" rAdd="0.2509804" gAdd="0.2509804" bAdd="0.2509804" />
+      <Key frame="1" rAdd="0.5019608" />
+      <Key frame="5" x="-27" y="-2" />
+      <Key frame="8" />
+      <Key frame="19" />
+    </Composite>
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+  </Sprite>
+  

@@ -206,15 +206,50 @@
           <Key frame="7" x="-16.2" y="158.6" angle="14.1747417" />
           <Key frame="10" x="3" y="161" />
         </Composite>
-        <Frame rep="15" />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
       </Sprite>
       <Key frame="0" x="-268" y="-246" angle="-14.7748184" scaleX="0.95" scaleY="0.95" />
       <Key frame="16" y="-160" scaleX="0.95" scaleY="0.95" />
     </Composite>
-    <Frame rep="19" />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
     <Skin>bronze</Skin>
     <Skin>silver</Skin>
     <Skin>gold</Skin>
     <Skin>platinum</Skin>
+    <Skin>xmas26</Skin>
   </Sprite>
   

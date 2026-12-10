@@ -580,10 +580,10 @@ default_d;[Specimen_DD_14];&&/images/thumbnails/specimen_dd_14.png;specimen_dd_1
 default_d;[Specimen_DE_14];&&/images/thumbnails/specimen_de_14.png;specimen_de_14
 default_d;[Specimen_DF_14];&&/images/thumbnails/specimen_df_14.png;specimen_df_14
 default_e;[Specimen_EA_14];&&/images/thumbnails/specimen_ea_14.png;specimen_ea_14
-//default_e;[Specimen_EB_14];&&/images/thumbnails/specimen_eb_14.png;specimen_eb_14
+default_e;[Specimen_EB_14];&&/images/thumbnails/specimen_eb_14.png;specimen_eb_14
 default_e;[Specimen_EC_14];&&/images/thumbnails/specimen_ec_14.png;specimen_ec_14
 default_e;[Specimen_ED_14];&&/images/thumbnails/specimen_ed_14.png;specimen_ed_14
-//default_e;[Specimen_EE_14];&&/images/thumbnails/specimen_ee_14.png;specimen_ee_14
+default_e;[Specimen_EE_14];&&/images/thumbnails/specimen_ee_14.png;specimen_ee_14
 default_e;[Specimen_EF_14];&&/images/thumbnails/specimen_ef_14.png;specimen_ef_14
 default_f;[Specimen_FA_14];&&/images/thumbnails/specimen_fa_14.png;specimen_fa_14
 default_f;[Specimen_FB_14];&&/images/thumbnails/specimen_fb_14.png;specimen_fb_14

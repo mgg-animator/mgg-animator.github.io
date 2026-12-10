@@ -221,7 +221,21 @@
           <Key frame="11" x="171" y="-127" angle="-6.62897968" />
           <Key frame="14" x="84" y="-149" />
         </Composite>
-        <Frame rep="14" />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
       </Sprite>
       <Key frame="0" />
       <Key frame="14" visible="false" />
@@ -868,7 +882,21 @@
           <Key frame="11" x="119" y="-118" angle="-6.62897968" />
           <Key frame="14" x="84" y="-149" />
         </Composite>
-        <Frame rep="14" />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
+        <Frame />
       </Sprite>
       <Key frame="80" />
       <Key frame="94" visible="false" />
@@ -1029,7 +1057,8 @@
     <Frame>
       <Tag key="sound" value="mutant_fd_12_attack" />
     </Frame>
-    <Frame rep="1" />
+    <Frame />
+    <Frame />
     <Frame>
       <Tag key="blurX" value="10" />
     </Frame>
@@ -1040,7 +1069,10 @@
     <Frame>
       <Tag key="blurX" value="10" />
     </Frame>
-    <Frame rep="3" />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
     <Frame>
       <Tag key="blurX" value="10" />
     </Frame>
@@ -1051,7 +1083,38 @@
     <Frame>
       <Tag key="blurX" value="10" />
     </Frame>
-    <Frame rep="31" />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
     <Frame>
       <Tag key="blurX" value="10" />
     </Frame>
@@ -1062,7 +1125,41 @@
     <Frame>
       <Tag key="blurX" value="10" />
     </Frame>
-    <Frame rep="34" />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
     <Frame>
       <Tag key="blurX" value="10" />
     </Frame>
@@ -1073,7 +1170,10 @@
     <Frame>
       <Tag key="blurX" value="10" />
     </Frame>
-    <Frame rep="3" />
+    <Frame />
+    <Frame />
+    <Frame />
+    <Frame />
     <Frame>
       <Tag key="blurX" value="10" />
     </Frame>
@@ -1084,11 +1184,13 @@
     <Frame>
       <Tag key="blurX" value="10" />
     </Frame>
-    <Frame rep="1" />
+    <Frame />
+    <Frame />
     <Skin>bronze</Skin>
     <Skin>silver</Skin>
     <Skin>gold</Skin>
     <Skin>platinum</Skin>
+    <Skin>xmas26</Skin>
     <DataPoint name="DataPoint001" x="714" y="-179" />
   </Sprite>
   

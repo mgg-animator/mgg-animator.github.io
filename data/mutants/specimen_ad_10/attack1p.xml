@@ -658,6 +658,7 @@
     <Skin>silver</Skin>
     <Skin>gold</Skin>
     <Skin>platinum</Skin>
+    <Skin>winter</Skin>
     <DataPoint name="DataPoint001" x="548" y="-250" />
   </Sprite>
   

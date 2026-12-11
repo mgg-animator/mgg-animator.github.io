@@ -4,7 +4,7 @@ skin;[silver];&&/images/ui/icons/skins/skin_silver.png;silver
 skin;[gold];&&/images/ui/icons/skins/skin_gold.png;gold
 skin;[platinium];&&/images/ui/icons/skins/skin_platinum.png;platinum
 
-skin;#xmas;&&/images/ui/icons/skins/skin_xmas.png;xmas26
+skin;#xmas;&&/images/ui/icons/skins/skin_xmas26.png;xmas26
 
 animation;#stand;&&/images/ui/icons/animations/animation_stand.png;stand
 animation;#attack1;&&/images/ui/icons/animations/animation_attack1.png;attack1

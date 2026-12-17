@@ -27,6 +27,7 @@
   ],
 
   "blockedBackgroundsForEveryone": [
+    { "id": "xmas26_2", "name": "Navidad 2026-2" }
   ],
 
   "membersOnlyBackgrounds": [
@@ -40,7 +41,7 @@
     { "id": "xmas23_2", "name": "Navidad 2023-2" },
     { "id": "xmas24_2", "name": "Navidad 2024-2" },
     { "id": "xmas25_2", "name": "Navidad 2025-2" },
-    { "id": "xmas26_1", "name": "Navidad 2026" }
+    { "id": "xmas26_1", "name": "Navidad 2026-1" }
   ],
 
   "newMutants": [
@@ -51,11 +52,12 @@
   ],
 
   "newSkins": [
+    { "id": "Specimen_CD_04_xmas26", "name": "battle toad" },
+    { "id": "Specimen_EA_09_xmas26", "name": "gorn" },
     { "id": "Specimen_FD_11_xmas26", "name": "ishi" },
     { "id": "Specimen_FD_12_xmas26", "name": "simug" },
     { "id": "Specimen_DA_06_xmas26", "name": "triceratanque" },
-    { "id": "Specimen_AD_10_winter", "name": "hipopo" },
-    { "id": "Specimen_FB_11_cyberweek", "name": "Pesadilla" }
+    { "id": "Specimen_AD_10_winter", "name": "hipopo" }
   ],
   
   "newBackgrounds": [

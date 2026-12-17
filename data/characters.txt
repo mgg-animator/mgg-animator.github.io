@@ -625,7 +625,7 @@ default_e;[Specimen_ED_15];&&/images/thumbnails/specimen_ed_15.png;specimen_ed_1
 default_e;[Specimen_EF_15];&&/images/thumbnails/specimen_ef_15.png;specimen_ef_15
 default_f;[Specimen_FA_15];&&/images/thumbnails/specimen_fa_15.png;specimen_fa_15
 //default_f;[Specimen_FB_15];&&/images/thumbnails/specimen_fb_15.png;specimen_fb_15
-//default_f;[Specimen_FC_15];&&/images/thumbnails/specimen_fc_15.png;specimen_fc_15
+default_f;[Specimen_FC_15];&&/images/thumbnails/specimen_fc_15.png;specimen_fc_15
 //default_f;[Specimen_FD_15];&&/images/thumbnails/specimen_fd_15.png;specimen_fd_15
 //default_f;[Specimen_FE_15];&&/images/thumbnails/specimen_fe_15.png;specimen_fe_15
 //default_f;[Specimen_FF_15];&&/images/thumbnails/specimen_ff_15.png;specimen_ff_15

@@ -20612,7 +20612,7 @@ Specimen_EA_15_attack_1p;Bubbelwerper
 Specimen_EA_15_attack_2;Onderzeese mijnen
 Specimen_EA_15_attack_2p;Onderzeese mijnen
 Specimen_BE_06_Silver_sc;Zilveren Apophis
-mobile_connection_banned_description;Je account is geblokkeerd vanwege het gebruik van cheats en/of exploits. 
+mobile_connection_banned_description ;Je account is geblokkeerd vanwege het gebruik van cheats en/of exploits. 
 account_id_not_found;NOT FOUND
 Bundle_Casino_100jt_18;Casinopack 100
 Bundle_Casino_300jt_18;Casinopack 300
@@ -21628,3 +21628,150 @@ pack_conversion_dec_2026_2;Grote Gouden Ketel
 pack_conversion_dec_2026_2_payment_text;Deze unieke aanbieding bevat:\n- 15 000 Goudstukken
 Mystery_Winter_2026;Winter mysterie doos
 Mystery_Winter_2026_tooltip;Vier de winterzonnewende met deze mysteriebox met tijdslimiet. Eén kans op zes om Hippopotank met zijn zomervel te krijgen! (Aanwezig in het 2025 skins bingorooster. Bonus Mystery Token bij alle andere resultaten)
+title_renamePlayer;Kies je nieuwe naam
+text_renamePlayer_nameTooShort;Deze naam is te kort (4-40 tekens).
+text_renamePlayer_nameTooLong;Deze naam is te lang (4-40 tekens).
+text_renamePlayer_nameLockout;Je kunt je naam slechts één keer per 90 dagen wijzigen.
+text_renamePlayer_nameInvalid;Deze naam is ongeldig.
+mobile_profile_title;Profiel
+profile_change_avatar;Kies een profielfoto.
+profile_rename_button;Naam wijzigen
+change_name_title;Naamwijziging
+change_name_popup_warning;Gebruik geen persoonlijke gegevens of ongepaste taal. Let op: je kunt je naam slechts één keer per 90 dagen wijzigen.
+popup_change_username_button;Naam wijzigen
+popup_warning_facebook_title;Let op!
+popup_warning_facebook_content;Als je al een MGG-gameaccount hebt gekoppeld aan je Facebook-account, gaat dit gastaccount verloren.
+Pack_Xmas26_1;Speciaal kerstpakket
+Pack_Xmas26_2;Speciaal kerstpakket
+Pack_Xmas26_3;Speciaal kerstpakket
+Pack_Xmas26_1_description;Dit pack bevat:  \n - Cryonos \n - Gouden Winter Schildkelk \n - Gouden Winter Drusella
+Pack_Xmas26_2_description;Dit pack bevat:  \n - Santactopus \n - Gouden Sterrenbeeld Hoge Grafheer \n - Gouden Winter Tovenares
+Pack_Xmas26_3_description;Dit pack bevat:  \n - Snowmage \n - Gouden Winter Cosmopandas \n - Gouden Winter Kontiki
+bundle_bank_xmas26_mutants_t1;Kerstaanbieding Prestige-bank
+bundle_bank_xmas26_mutants_t2;Kerstaanbieding Veteran-bank
+bundle_bank_xmas26_mutants_t3;Kerstaanbieding Veteran-bank
+bundle_bank_xmas26_mutants_t4;Kerstaanbieding Beginnersbank
+bundle_bank_xmas26_mutants_t5;Kerstaanbieding Beginnersbank
+bundle_bank_xmas26_mutants_t1_payment_text;Dit pack bevat:  - 17 000 Goudstukken - Arctisch muntje x1000 - De Profeet van de Schemering
+bundle_bank_xmas26_mutants_t2_payment_text;Dit pack bevat:  - 7 000 Goudstukken - Arctisch muntje x500 - Noordelijke propeller
+bundle_bank_xmas26_mutants_t3_payment_text;Dit pack bevat:  - 3 400 Goudstukken - Arctisch muntje x250 - Santagonist
+bundle_bank_xmas26_mutants_t4_payment_text;Dit pack bevat:  - 1 300 Goudstukken - Arctisch muntje x100 - Grumpy Claus
+bundle_bank_xmas26_mutants_t5_payment_text;Dit pack bevat:  - 600 Goudstukken - Arctisch muntje x50 - Grote Kerstman
+bundle_bank_xmas26_special_t1;Speciaal Prestige-bankaanbod
+bundle_bank_xmas26_special_t2;Speciaal Veteranen-bankaanbod
+bundle_bank_xmas26_special_t3;Speciaal bankaanbod
+bundle_bank_xmas26_special_t4;Speciaal bankaanbod
+bundle_bank_xmas26_special_t5;Speciaal beginners-bankaanbod
+bundle_bank_xmas26_special_t1_payment_text;Dit pack bevat:  - 17 000 Goudstukken - Nimrod
+bundle_bank_xmas26_special_t2_payment_text;Dit pack bevat:  - 7 500 Goudstukken - Akai-Bot
+bundle_bank_xmas26_special_t3_payment_text;Dit pack bevat:  - 3 300 Goudstukken - Kille Buitenhemelse
+bundle_bank_xmas26_special_t4_payment_text;Dit pack bevat:  - 1 200 Goudstukken - - Octopie
+bundle_bank_xmas26_special_t5_payment_text;Dit pack bevat:  - 600 Goudstukken - - Bevroren keizer
+Mystery_Xmas26_1;Arctische mysteriesdoos
+Mystery_Xmas26_2;Arctische mysteriesdoos
+Mystery_Xmas26_1_description;Vier het kerstevenement van 2026 met deze tijdelijke Arctic-mysteriedoos. Je hebt 1 op 6 kans om Ishi no Ōkami met zijn Arctic-skin te krijgen! (Inbegrepen in het Skin Bingo-raster van 2026. Bij alle andere resultaten krijg je een bonus-mysterietoken.)
+Mystery_Xmas26_2_description;Vier het kerstevenement van 2026 met deze tijdelijke Arctic-mysteriedoos. Je hebt 1 op 6 kans om Kapitein Gorn met zijn Arctic-skin te krijgen! (Inbegrepen in het Skin Bingo-raster van 2026. Bij alle andere resultaten krijg je een bonus-mysterietoken.)
+adherent_neutral;Timothy
+adherent_happy;Timothy
+adherent_unhappy;Timothy
+adherent_exalted;Timothy
+Specimen_FD_12_Arctic;Gouden Arctisch Simurgh
+title_mission_xmas26_1_C1;Zoölogische studies
+title_mission_xmas26_1_C2;De Vereniging voor het Behoud van de Noordpool
+title_mission_xmas26_1_C3;Een vijandige fauna
+title_mission_xmas26_1_C4;Verlichte karabijnhaak
+title_mission_xmas26_1_1;Zoölogische gevaren
+title_mission_xmas26_1_2;Met uitsterven bedreigd
+title_mission_xmas26_1_3;Stropers!
+title_mission_xmas26_1_4;Strijd tegen stroperij
+title_mission_xmas26_1_5;Training in de kou
+title_mission_xmas26_1_6;Experimenten met cryostase
+title_mission_xmas26_1_7;Cryogene ontwikkeling
+title_mission_xmas26_1_8;Thermische weerstand
+title_mission_xmas26_1_9;Het kamp repareren
+title_mission_xmas26_1_10;Biologisch onderzoek
+title_mission_xmas26_1_11;Het laboratorium inrichten
+title_mission_xmas26_1_12;Organische chemie
+caption_mission_xmas26_1_C1;We zijn nog maar net aangekomen in het Noordpoolgebied, en er worden nu al gevechten gevoerd!
+caption_mission_xmas26_1_C2;Een natuurbeschermingsgroep wil dat we hen helpen met de wilde mutanten.
+caption_mission_xmas26_1_C3;De mutanten zijn, net als de dieren, bijzonder agressief!
+caption_mission_xmas26_1_C4;Laten we proberen meer te weten te komen en een van die gloeiende schakels te bemachtigen.
+caption_mission_xmas26_1_1;Het onder controle houden van populaties die uit de hand lopen, hoort ook bij het werk…
+caption_mission_xmas26_1_2;Ik dacht dat we de wilde dieren juist moesten beschermen?
+caption_mission_xmas26_1_3;Zelfs buiten Genetic City zijn er vijandige Psy-Captains aanwezig!
+caption_mission_xmas26_1_4;We moeten absoluut voorkomen dat ze schade aanrichten terwijl we het probleem van de agressieve mutanten aanpakken!
+caption_mission_xmas26_1_5;Een beetje training bij -30 °C is verkwikkend!
+caption_mission_xmas26_1_6;Laten we gebruikmaken van de natuurlijke kou ter plaatse om een paar experimenten uit te voeren…
+caption_mission_xmas26_1_7;Veel genetische manipulaties vinden plaats in een cryostatische omgeving.
+caption_mission_xmas26_1_8;Een koudegolf! Perfect om de thermische weerstand van de mutanten te testen!
+caption_mission_xmas26_1_9;Na de aanval die we hebben ondergaan, moet het repareren van de apparatuur onze hoogste prioriteit zijn.
+caption_mission_xmas26_1_10;Laten we ze een handje helpen met hun zoölogisch onderzoek!
+caption_mission_xmas26_1_11;Darwin moet zijn apparatuur opzetten, maar hij heeft wat spullen achtergelaten in Genetic City.
+caption_mission_xmas26_1_12;Alles staat klaar – laten we een aantal complexe chemische reacties in gang zetten om medische componenten te produceren.
+DialogPVE_Event_xmas26_1_1_1;Ergens midden in het Noordpoolgebied…
+DialogPVE_Event_xmas26_1_1_2;Hallo, is er iemand?
+DialogPVE_Event_xmas26_1_1_3;Wij zijn het team dat samenwerkt met de Psy-Captain waarmee jullie een paar weken geleden contact hebben opgenomen!
+DialogPVE_Event_xmas26_1_1_4;Jullie hebben ons benaderd voor een zoölogische missie!
+DialogPVE_Event_xmas26_1_1_5;Hé! Hallo allemaal! Hebben jullie een goede reis gehad? Niet te koud?
+DialogPVE_Event_xmas26_1_1_6;Zijn jullie gekomen om je bij onze organisatie aan te sluiten? Dat is zo gaaf!
+DialogPVE_Event_xmas26_1_1_7;Nou, niet helemaal. We zijn hier op verzoek van de Arctic Preservation Society.
+DialogPVE_Event_xmas26_1_1_8;We hebben de hele reis vanuit Genetic City gemaakt nadat we je brief hadden ontvangen!
+DialogPVE_Event_xmas26_1_1_9;Ik hoop dat jullie ons niet voor niets zo’n lange reis hebben laten maken!
+DialogPVE_Event_xmas26_1_1_10;O, oké, jullie zijn het! Ik dacht dat jullie vrijwilligers waren. Daar hebben we er sinds het begin van de maand al heel wat van gehad!
+DialogPVE_Event_xmas26_1_1_11;Ik denk dat we wat problemen gaan krijgen
+DialogPVE_Event_xmas26_1_1_12;Als jullie ons een beetje zouden kunnen helpen, zou dat geweldig zijn!
+DialogPVE_Event_xmas26_1_2_1;Trouwens, ik heb mezelf nog niet voorgesteld. Ik ben Timothy, maar je mag me Tim noemen, dat is korter!
+DialogPVE_Event_xmas26_1_2_2;Het is niet dat we het hier zo koud hebben, maar ik zou heel graag willen dat we weten waarom we hier zijn!
+DialogPVE_Event_xmas26_1_2_3;Ja, ze hebben ons alleen verteld dat er behoefte was aan een wetenschappelijk team om de Psy-Captains te ondersteunen.
+DialogPVE_Event_xmas26_1_2_4;O ja, ja, dat zal ik meteen uitleggen!
+DialogPVE_Event_xmas26_1_2_5;Dat kun je maar beter doen, anders gaan we meteen weer terug!
+DialogPVE_Event_xmas26_1_2_6;Is het je opgevallen? Er zijn hier nogal wat agressieve dieren en mutanten.
+DialogPVE_Event_xmas26_1_2_7;Eerst dachten we dat het gewoon normale wilde dieren waren…
+DialogPVE_Event_xmas26_1_2_8;En hebben jullie nog iets anders ontdekt?
+DialogPVE_Event_xmas26_1_2_9;We hebben wat vergelijkingen en analyses uitgevoerd, en uiteindelijk…
+DialogPVE_Event_xmas26_1_2_10;Uiteindelijk, WAT? Hebben jullie niets gevonden?
+DialogPVE_Event_xmas26_1_2_11;Ja, eigenlijk hebben we ontdekt dat ze abnormaal agressief waren. Ook de mutanten.
+DialogPVE_Event_xmas26_1_2_12;Dus hebben we jullie een bericht gestuurd om wat mutantenspecialisten te halen!
+DialogPVE_Event_xmas26_1_2_13;We hebben gehoord dat jullie tot de besten op dit gebied behoren, dus hebben we voor jullie gekozen!
+DialogPVE_Event_xmas26_1_2_14;Ligt het aan mij, of is er daarbuiten nog steeds wat commotie?
+DialogPVE_Event_xmas26_1_2_15;Nee hoor, het bestrijden van mutanten is sowieso zo’n beetje het hele doel van jullie werk!
+DialogPVE_Event_xmas26_1_2_16;Dus ga je gang! En neem gerust observaties en monsters mee terug!
+DialogPVE_Event_xmas26_1_3_1;Hé! Hoe ging het vissen?
+DialogPVE_Event_xmas26_1_3_2;We zijn aangevallen door een soort gemuteerde zeeleeuw, en het is hier ijskoud…
+DialogPVE_Event_xmas26_1_3_3;En we waren niet eens aan het vissen!
+DialogPVE_Event_xmas26_1_3_4;Ach, maak je er maar niet druk om, man, blijf rustig, het is niet goed voor je om je zo op te winden!
+DialogPVE_Event_xmas26_1_3_5;RHAAAAA!
+DialogPVE_Event_xmas26_1_3_6;Oké, dat heb je eruit gegooid, ben je nu wat rustiger?
+DialogPVE_Event_xmas26_1_3_7;…
+DialogPVE_Event_xmas26_1_3_8;Hoe dan ook, die gemuteerde zeeleeuw was intrigerend. Ik vraag me af of we er nog meer tegenkomen.
+DialogPVE_Event_xmas26_1_3_9;De kans is groot dat dat gebeurt – we hebben al verschillende van dat soort vreemde exemplaren gezien.
+DialogPVE_Event_xmas26_1_3_10;Heb je de locaties en wezens opgeschreven, zodat we ze kunnen gaan bekijken?
+DialogPVE_Event_xmas26_1_3_11;Ik zou een plek in het noordoosten aanraden, zo’n twintig kilometer hiervandaan
+DialogPVE_Event_xmas26_1_3_12;We zijn hier niet om bezienswaardigheden te bekijken, Tim.
+DialogPVE_Event_xmas26_1_3_13;O nee, ik had het niet over gewone sterns, maar over gemuteerde, gigantische sterns!
+DialogPVE_Event_xmas26_1_3_14;Mijn excuses, dit is de perfecte gelegenheid voor een klein uitstapje!
+DialogPVE_Event_xmas26_1_4_1;Dus, de sterns?
+DialogPVE_Event_xmas26_1_4_2;Hetzelfde gedrag, dezelfde agressiviteit.
+DialogPVE_Event_xmas26_1_4_3;Maar ik dacht dat ik iets kleurrijks in zijn verenkleed zag.
+DialogPVE_Event_xmas26_1_4_4;Vreemd, ze zijn meestal vrij zwart-wit.
+DialogPVE_Event_xmas26_1_4_5;En het zat niet aan zijn poot, zoals een volgapparaat.
+DialogPVE_Event_xmas26_1_4_6;Als je wilt, heb ik de dossiers verzameld die we tijdens je excursie hebben samengesteld!
+DialogPVE_Event_xmas26_1_4_7;Ik zou ze graag bekijken om te zien of ze overeenkomen met wat we hebben gezien.
+DialogPVE_Event_xmas26_1_4_8;Ik niet. En waarom zitten er koffievlekken op de documenten?
+DialogPVE_Event_xmas26_1_4_9;We hadden een klein ongelukje met het koffiezetapparaat…
+DialogPVE_Event_xmas26_1_4_10;Geweldig… Dus de dossiers zijn onvolledig?
+DialogPVE_Event_xmas26_1_4_11;Niet onvolledig… maar niet uitputtend.
+DialogPVE_Event_xmas26_1_4_12;Hoe dan ook, ik stel voor dat je naar de plek gaat waar de reusachtige kariboes zijn!
+DialogPVE_Event_xmas26_1_4_13;Dat is waarschijnlijk wat we gaan doen.
+DialogPVE_Event_xmas26_1_5_1;Hoe is het gegaan?
+DialogPVE_Event_xmas26_1_5_2;Hij was agressief, maar we hebben hem gekalmeerd, en hij had ook een soort gloeiende ring, net als die van een stern.
+DialogPVE_Event_xmas26_1_5_3;Die glinsterde een beetje en brak tijdens de aanvallen, maar we hebben een paar fragmenten kunnen meenemen.
+DialogPVE_Event_xmas26_1_5_4;Darwin kan zijn analyseapparatuur opstellen, en dan zullen we zien wat eronder verborgen zit.
+DialogPVE_Event_xmas26_1_5_5;Mag ik de fragmenten zien? De beschrijving lijkt erg op een van onze trackers.
+DialogPVE_Event_xmas26_1_5_6;Hier, kijk eens naar deze. Het lijkt op een soort karabijnhaak.
+DialogPVE_Event_xmas26_1_5_7;Ik zou je graag die van ons laten zien om te vergelijken…
+DialogPVE_Event_xmas26_1_5_8;Heb je er geen meer op voorraad?
+DialogPVE_Event_xmas26_1_5_9;Nee, we hebben ze allemaal al aan dieren bevestigd om de populaties te volgen.
+DialogPVE_Event_xmas26_1_5_10;Dus we zullen moeten vertrouwen op Darwins apparatuur…
+DialogPVE_Event_xmas26_1_5_11;Gelukkig hebben we jullie ingeschakeld!
+Grid_54;Winter 2026

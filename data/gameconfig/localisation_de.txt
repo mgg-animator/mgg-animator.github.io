@@ -8221,7 +8221,6 @@ dungeon_condition_filled;Bedingungen erfüllt
 dungeon_condition_not_filled;Bedingungen nicht erfüllt
 dungeon_stat_completion;Ereignis abgeschlossen
 dungeon_stat_progression;Kampffortschritt
-dungeon_rewards;Endgültige Belohnungen
 dungeons_completion;Abgeschlossen
 dungeons_start;START
 dungeons_restart;NEUSTART
@@ -21614,3 +21613,150 @@ pack_conversion_dec_2026_2;Großer Goldkessel
 pack_conversion_dec_2026_2_payment_text;Dieses einmalige Angebot enthält:\n- 15.000 Gold
 Mystery_Winter_2026;Winter-Mystery-Box
 Mystery_Winter_2026_tooltip;Feiern Sie die Wintersonnenwende mit dieser zeitlich begrenzten Mystery Box. Eine von sechs Chancen, Hippopotank mit seinem Winter-Skin zu bekommen! (Im Bingoraster 2025 Häute vorhanden. Bonus-Mystery-Token bei allen anderen Ergebnissen)
+title_renamePlayer;Wähle deinen neuen Namen
+text_renamePlayer_nameTooShort;Dieser Name ist zu kurz (4–40 Zeichen).
+text_renamePlayer_nameTooLong;Dieser Name ist zu lang (4–40 Zeichen).
+text_renamePlayer_nameLockout;Du kannst deinen Namen nur einmal alle 90 Tage ändern.
+text_renamePlayer_nameInvalid;Dieser Name ist ungültig.
+mobile_profile_title;Profil
+profile_change_avatar;Wähle ein Profilbild aus.
+profile_rename_button;Namen ändern
+change_name_title;Namensänderung
+change_name_popup_warning;Verwende keine persönlichen Informationen oder unangemessene Ausdrücke. Bitte beachte, dass Namensänderungen nur einmal alle 90 Tage vorgenommen werden können.
+popup_change_username_button;Namen ändern
+popup_warning_facebook_title;Achtung!
+popup_warning_facebook_content;Wenn du bereits ein MGG-Spielkonto mit deinem Facebook-Konto verknüpft hast, geht dieses Gastkonto verloren.
+Pack_Xmas26_1;Weihnachts-Sonderpaket
+Pack_Xmas26_2;Weihnachts-Sonderpaket
+Pack_Xmas26_3;Weihnachts-Sonderpaket
+Pack_Xmas26_1_description;Dieses Paket enthält: \n - Cryonos \n - Winter Schildcalibur, Gold \n - Winter Drusella, Gold
+Pack_Xmas26_2_description;Dieses Paket enthält: \n - Santactopus \n - Konstellation Hoher Lord der Gräber, Gold \n - Winter Hexe, Gold
+Pack_Xmas26_3_description;Dieses Paket enthält: \n - Schneemagier \n - Winter Kosmopandas, Gold \n - Winter Kontiki, Gold
+bundle_bank_xmas26_mutants_t1;Weihnachtsangebot „Prestige“
+bundle_bank_xmas26_mutants_t2;Weihnachtsangebot „Veteran“
+bundle_bank_xmas26_mutants_t3;Weihnachtsangebot „Veteran“
+bundle_bank_xmas26_mutants_t4;Weihnachtsangebot „Einsteiger“
+bundle_bank_xmas26_mutants_t5;Weihnachtsangebot „Einsteiger“
+bundle_bank_xmas26_mutants_t1_payment_text;Dieses Paket enthält: - 17.000 Gold - Arktisch-Chip x1000 - Prophet des Zwielichts
+bundle_bank_xmas26_mutants_t2_payment_text;Dieses Paket enthält: - 7.000 Gold - Arktisch-Chip x500 - Nordwirbel
+bundle_bank_xmas26_mutants_t3_payment_text;Dieses Paket enthält: - 3.400 Gold - Arktisch-Chip x250 - Santagonist
+bundle_bank_xmas26_mutants_t4_payment_text;Dieses Paket enthält: - 1.300 Gold - Arktisch-Chip x100 - Mürrischer Weihnachtsmann
+bundle_bank_xmas26_mutants_t5_payment_text;Dieses Paket enthält: - 600 Gold - Arktisch-Chip x50 - Großer Nikolaus
+bundle_bank_xmas26_special_t1;Festliches Prestige-Bankangebot
+bundle_bank_xmas26_special_t2;Festliches Veteranen-Bankangebot
+bundle_bank_xmas26_special_t3;Festliches Bankangebot
+bundle_bank_xmas26_special_t4;Festliches Bankangebot
+bundle_bank_xmas26_special_t5;Festliches Einsteiger-Bankangebot
+bundle_bank_xmas26_special_t1_payment_text;Dieses Paket enthält: - 17.000 Gold - Nimrod
+bundle_bank_xmas26_special_t2_payment_text;Dieses Paket enthält: - 7.500 Gold - Akai-Bot
+bundle_bank_xmas26_special_t3_payment_text;Dieses Paket enthält: - 3.300 Gold - Eisiges Gestirn
+bundle_bank_xmas26_special_t4_payment_text;Dieses Paket enthält: - 1.200 Gold - Oktupie
+bundle_bank_xmas26_special_t5_payment_text;Dieses Paket enthält: - 600 Gold - Eiskalter Kaiser
+Mystery_Xmas26_1;Arktische Mystery Box
+Mystery_Xmas26_2;Arktische Mystery Box
+Mystery_Xmas26_1_description;Feiere das Weihnachts-Event 2026 mit dieser zeitlich begrenzten arktischen Mystery-Box. Du hast eine Chance von 1 zu 6, Ishi no Ōkami mit seinem arktischen Skin zu erhalten! (Enthalten im Skin-Bingo-Raster 2026. Bei allen anderen Ergebnissen erhältst du einen Bonus-Mystery-Token.)
+Mystery_Xmas26_2_description;Feiere das Weihnachts-Event 2026 mit dieser zeitlich begrenzten arktischen Mystery-Box. Du hast eine Chance von 1 zu 6, Kapitän Gorn mit seinem arktischen Skin zu erhalten! (Enthalten im Skin-Bingo-Raster 2026. Bei allen anderen Ergebnissen gibt es einen Bonus-Mystery-Token.)
+adherent_neutral;Timothy
+adherent_happy;Timothy
+adherent_unhappy;Timothy
+adherent_exalted;Timothy
+Specimen_FD_12_Arctic;Arktisch Simurgh, Gold
+title_mission_xmas26_1_C1;Zoologische Studien
+title_mission_xmas26_1_C2;Die Gesellschaft zum Schutz der Arktis
+title_mission_xmas26_1_C3;Eine feindselige Tierwelt
+title_mission_xmas26_1_C4;Leuchtender Karabinerhaken
+title_mission_xmas26_1_1;Zoologische Gefahren
+title_mission_xmas26_1_2;Vom Aussterben bedroht
+title_mission_xmas26_1_3;Wilderer!
+title_mission_xmas26_1_4;Kampf gegen die Wilderei
+title_mission_xmas26_1_5;Training in der Kälte
+title_mission_xmas26_1_6;Experimente zur Kryostase
+title_mission_xmas26_1_7;Kryogene Entwicklung
+title_mission_xmas26_1_8;Wärmebeständigkeit
+title_mission_xmas26_1_9;Das Lager reparieren
+title_mission_xmas26_1_10;Biologische Forschung
+title_mission_xmas26_1_11;Das Labor einrichten
+title_mission_xmas26_1_12;Organische Chemie
+caption_mission_xmas26_1_C1;Wir sind kaum in der Arktis angekommen, da finden schon Kämpfe statt!
+caption_mission_xmas26_1_C2;Eine Naturschutzgruppe möchte, dass wir ihnen bei den wilden Mutanten helfen.
+caption_mission_xmas26_1_C3;Die Mutanten sind, genau wie die Tiere, besonders aggressiv!
+caption_mission_xmas26_1_C4;Versuchen wir, mehr herauszufinden und eines dieser leuchtenden Glieder zu bergen.
+caption_mission_xmas26_1_1;Die Kontrolle von Populationen, die außer Kontrolle geraten, gehört ebenfalls zu unseren Aufgaben…
+caption_mission_xmas26_1_2;Ich dachte, wir sollten eigentlich die Tierwelt schützen?
+caption_mission_xmas26_1_3;Selbst außerhalb von Genetic City sind feindselige Psy-Kapitäne unterwegs!
+caption_mission_xmas26_1_4;Wir müssen sie unbedingt daran hindern, Schaden anzurichten, während wir uns um das Problem der aggressiven Mutanten kümmern!
+caption_mission_xmas26_1_5;Ein kleines Training bei -30 °C ist belebend!
+caption_mission_xmas26_1_6;Nutzen wir die natürliche Kälte vor Ort, um ein paar Experimente durchzuführen…
+caption_mission_xmas26_1_7;Viele genetische Manipulationen finden in einer kryostatischen Umgebung statt.
+caption_mission_xmas26_1_8;Ein Kälteeinbruch! Perfekt, um die Wärmebeständigkeit der Mutanten zu testen!
+caption_mission_xmas26_1_9;Nach dem Angriff, den wir erlitten haben, muss die Reparatur der Ausrüstung oberste Priorität haben.
+caption_mission_xmas26_1_10;Helfen wir ihnen bei ihrer zoologischen Forschung!
+caption_mission_xmas26_1_11;Darwin muss seine Ausrüstung aufbauen, hat aber einige Dinge in Genetic City zurückgelassen.
+caption_mission_xmas26_1_12;Alles ist bereit – lösen wir einige komplexe chemische Reaktionen aus, um medizinische Komponenten herzustellen.
+DialogPVE_Event_xmas26_1_1_1;Irgendwo mitten in der Arktis…
+DialogPVE_Event_xmas26_1_1_2;Hallo, ist da jemand?
+DialogPVE_Event_xmas26_1_1_3;Wir sind das Team, das mit dem Psy-Captain zusammenarbeitet, den ihr vor ein paar Wochen kontaktiert habt!
+DialogPVE_Event_xmas26_1_1_4;Ihr habt euch wegen einer zoologischen Mission bei uns gemeldet!
+DialogPVE_Event_xmas26_1_1_5;Hey! Hallo, ihr alle! Hattet ihr eine gute Reise? War es nicht zu kalt?
+DialogPVE_Event_xmas26_1_1_6;Seid ihr gekommen, um euch unserer Organisation anzuschließen? Das ist ja cool!
+DialogPVE_Event_xmas26_1_1_7;Nun, nicht ganz. Wir sind auf Anfrage der Arctic Preservation Society hierhergekommen.
+DialogPVE_Event_xmas26_1_1_8;Wir haben die ganze Reise von Genetic City aus auf uns genommen, nachdem wir euren Brief erhalten hatten!
+DialogPVE_Event_xmas26_1_1_9;Ich hoffe, ihr habt uns nicht umsonst den ganzen Weg hierher kommen lassen!
+DialogPVE_Event_xmas26_1_1_10;Oh, okay, ihr seid es! Ich dachte, ihr wärt Freiwillige. Davon hatten wir seit Anfang des Monats schon jede Menge!
+DialogPVE_Event_xmas26_1_1_11;Ich glaube, wir werden ein paar Probleme bekommen, es gibt ziemlich viele wilde Mutanten in der Gegend.
+DialogPVE_Event_xmas26_1_1_12;Wenn ihr uns ein bisschen helfen könntet, wäre das super!
+DialogPVE_Event_xmas26_1_2_1;Übrigens, ich habe mich noch gar nicht vorgestellt. Ich bin Timothy, aber ihr könnt mich Tim nennen – das ist kürzer!
+DialogPVE_Event_xmas26_1_2_2;Es ist nicht so, dass wir hier frieren, aber ich würde wirklich gerne wissen, warum wir hierhergekommen sind!
+DialogPVE_Event_xmas26_1_2_3;Ja, man hat uns nur gesagt, dass ein wissenschaftliches Team gebraucht wird, um die Psy-Kapitäne zu unterstützen.
+DialogPVE_Event_xmas26_1_2_4;Ach ja, ja, das erkläre ich euch gleich!
+DialogPVE_Event_xmas26_1_2_5;Das solltest du besser tun, sonst machen wir uns sofort wieder auf den Rückweg!
+DialogPVE_Event_xmas26_1_2_6;Ist euch das aufgefallen? Hier in der Gegend gibt es ziemlich viele aggressive Tiere und Mutanten.
+DialogPVE_Event_xmas26_1_2_7;Zuerst dachten wir, es wären nur normale Wildtiere…
+DialogPVE_Event_xmas26_1_2_8;Und habt ihr noch etwas anderes herausgefunden?
+DialogPVE_Event_xmas26_1_2_9;Wir haben einige Vergleiche und Analysen durchgeführt, und am Ende…
+DialogPVE_Event_xmas26_1_2_10;Am Ende WAS? Ihr habt nichts herausgefunden?
+DialogPVE_Event_xmas26_1_2_11;Ja, tatsächlich haben wir festgestellt, dass sie ungewöhnlich aggressiv waren. Auch die Mutanten.
+DialogPVE_Event_xmas26_1_2_12;Deshalb haben wir euch eine Nachricht geschickt, damit ihr ein paar Mutantenspezialisten holt!
+DialogPVE_Event_xmas26_1_2_13;Wir haben gehört, dass ihr zu den Besten auf diesem Gebiet gehört, also haben wir euch ausgewählt!
+DialogPVE_Event_xmas26_1_2_14;Geht es nur mir so, oder herrscht da draußen immer noch ziemlicher Trubel?
+DialogPVE_Event_xmas26_1_2_15;Nee, gegen Mutanten zu kämpfen ist sowieso so ziemlich der Sinn eures Jobs!
+DialogPVE_Event_xmas26_1_2_16;Also los! Und bringt ruhig Beobachtungen und Proben mit zurück!
+DialogPVE_Event_xmas26_1_3_1;Hey! Wie war das Angeln?
+DialogPVE_Event_xmas26_1_3_2;Wir wurden von so einer Art mutiertem Seelöwen angegriffen, und hier draußen ist es eiskalt …
+DialogPVE_Event_xmas26_1_3_3;Und wir waren nicht mal angeln!
+DialogPVE_Event_xmas26_1_3_4;Ach, mach dir keine Sorgen, Mann, bleib ruhig, es tut dir nicht gut, dich so aufzuregen!
+DialogPVE_Event_xmas26_1_3_5;RHAAAAA!
+DialogPVE_Event_xmas26_1_3_6;So, das hast du dir jetzt von der Seele geredet – bist du jetzt ruhiger?
+DialogPVE_Event_xmas26_1_3_7;…
+DialogPVE_Event_xmas26_1_3_8;Jedenfalls war dieser mutierte Seelöwe faszinierend. Ich frage mich, ob wir noch auf andere stoßen werden.
+DialogPVE_Event_xmas26_1_3_9;Die Chancen stehen gut – wir haben schon mehrere seltsame Exemplare dieser Art gesehen.
+DialogPVE_Event_xmas26_1_3_10;Hast du die Orte und Kreaturen aufgelistet, damit wir sie uns ansehen können?
+DialogPVE_Event_xmas26_1_3_11;Ich würde einen Ort im Nordosten empfehlen, etwa zwanzig Kilometer entfernt – dort gab es einen Schwarm Seeschwalben!
+DialogPVE_Event_xmas26_1_3_12;Wir sind nicht hier, um Sehenswürdigkeiten zu besichtigen, Tim.
+DialogPVE_Event_xmas26_1_3_13;Oh nein, ich habe nicht von normalen Seeschwalben gesprochen, sondern von mutierten, gigantischen Seeschwalben!
+DialogPVE_Event_xmas26_1_3_14;Entschuldige bitte, das ist die perfekte Gelegenheit für einen kleinen Ausflug!
+DialogPVE_Event_xmas26_1_4_1;Also, die Seeschwalben?
+DialogPVE_Event_xmas26_1_4_2;Gleiches Verhalten, gleiche Aggressivität.
+DialogPVE_Event_xmas26_1_4_3;Aber ich glaube, ich habe etwas Buntes in ihrem Gefieder gesehen.
+DialogPVE_Event_xmas26_1_4_4;Seltsam, normalerweise sind sie ziemlich schwarz-weiß.
+DialogPVE_Event_xmas26_1_4_5;Und es saß nicht am Bein wie ein Ortungsgerät.
+DialogPVE_Event_xmas26_1_4_6;Wenn du möchtest, habe ich die Unterlagen zusammengestellt, die wir während eurer Exkursion erstellt haben!
+DialogPVE_Event_xmas26_1_4_7;Ich würde sie mir gerne ansehen, um zu prüfen, ob sie mit dem übereinstimmen, was wir gesehen haben.
+DialogPVE_Event_xmas26_1_4_8;Ich nicht. Und warum sind da Kaffeeflecken auf den Unterlagen?
+DialogPVE_Event_xmas26_1_4_9;Wir hatten einen kleinen Zwischenfall mit der Kaffeemaschine …
+DialogPVE_Event_xmas26_1_4_10;Na toll … Die Unterlagen sind also unvollständig?
+DialogPVE_Event_xmas26_1_4_11;Nicht unvollständig … aber nicht vollständig.
+DialogPVE_Event_xmas26_1_4_12;Auf jeden Fall schlage ich vor, dass ihr euch auf den Weg zu den riesigen Karibus macht!
+DialogPVE_Event_xmas26_1_4_13;Das werden wir wahrscheinlich auch tun.
+DialogPVE_Event_xmas26_1_5_1;Wie ist es gelaufen?
+DialogPVE_Event_xmas26_1_5_2;Er war aggressiv, aber wir haben ihn beruhigt, und er hatte auch so einen leuchtenden Ring, ähnlich wie bei einer Seeschwalbe.
+DialogPVE_Event_xmas26_1_5_3;Er schillerte ein wenig und ist während der Angriffe zerbrochen, aber wir konnten einige Fragmente mitbringen.
+DialogPVE_Event_xmas26_1_5_4;Darwin wird seine Analysegeräte aufstellen können, und dann werden wir sehen, was sich darunter verbirgt.
+DialogPVE_Event_xmas26_1_5_5;Darf ich mir die Fragmente ansehen? Die Beschreibung klingt sehr nach einem unserer Ortungsgeräte.
+DialogPVE_Event_xmas26_1_5_6;Hier, schau dir dieses hier mal an. Es sieht aus wie eine Art Karabiner.
+DialogPVE_Event_xmas26_1_5_7;Ich würde dir gerne unsere zeigen, damit du vergleichen kannst …
+DialogPVE_Event_xmas26_1_5_8;Habt ihr keine mehr auf Lager?
+DialogPVE_Event_xmas26_1_5_9;Nein, wir haben sie bereits alle an Tieren befestigt, um die Populationen zu verfolgen.
+DialogPVE_Event_xmas26_1_5_10;Dann müssen wir uns eben auf Darwins Ausrüstung verlassen …
+DialogPVE_Event_xmas26_1_5_11;Gut, dass wir euch um Hilfe gebeten haben!
+Grid_54;Winter 2026

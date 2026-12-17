@@ -20565,7 +20565,7 @@ Specimen_EA_15_attack_1p;Пусковая установка пузырей
 Specimen_EA_15_attack_2;Подводные мины
 Specimen_EA_15_attack_2p;Подводные мины
 Specimen_BE_06_Silver_sc;Серебряный Апофис
-mobile_connection_banned_description;Ваша учетная запись заблокирована за использование читов и/или уязвимостей. 
+mobile_connection_banned_description ;Ваша учетная запись заблокирована за использование читов и/или уязвимостей. 
 account_id_not_found;NOT FOUND
 Bundle_Casino_100jt_18;Пакет «Казино 100»
 Bundle_Casino_300jt_18;Пакет «Казино 300»
@@ -21582,3 +21582,150 @@ pack_conversion_dec_2026_2;Большой золотой котел
 pack_conversion_dec_2026_2_payment_text;Это уникальное предложение содержит:\n – 15 000 золота
 Mystery_Winter_2026;Зимняя таинственная коробка
 Mystery_Winter_2026_tooltip;Отпразднуйте зимнее солнцестояние с этой ограниченной по времени загадочной коробкой. Шанс 1 к 6 получить Гиппопотанк с летней кожей! (Присутствует в сетке бинго кожи 2025 года. Бонусный загадочный жетон со всеми другими результатами)
+title_renamePlayer;Выберите новое имя
+text_renamePlayer_nameTooShort;Это имя слишком короткое (4–40 символов).
+text_renamePlayer_nameTooLong;Это имя слишком длинное (4–40 символов).
+text_renamePlayer_nameLockout;Изменить имя можно только один раз в 90 дней.
+text_renamePlayer_nameInvalid;Это имя недопустимо.
+mobile_profile_title;Профиль
+profile_change_avatar;Выберите аватар.
+profile_rename_button;Изменить имя
+change_name_title;Смена имени
+change_name_popup_warning;Не используйте личную информацию или нецензурную лексику. Будьте внимательны: смену имени можно выполнять только один раз в 90 дней.
+popup_change_username_button;Изменить имя
+popup_warning_facebook_title;Внимание!
+popup_warning_facebook_content;Если у вас уже есть игровой аккаунт MGG, привязанный к вашей учетной записи Facebook, этот гостевой аккаунт будет утрачен.
+Pack_Xmas26_1;Праздничный специальный набор
+Pack_Xmas26_2;Праздничный специальный набор
+Pack_Xmas26_3;Праздничный специальный набор
+Pack_Xmas26_1_description;Этот пакет содержит: – Крионос – Зимний золотой Щиткалибур – Зимний золотой Друзелла
+Pack_Xmas26_2_description;Этот пакет содержит: – Санта-Клаус – Созвездие золотой Великий князь могил – Зимний золотой Колдунья
+Pack_Xmas26_3_description;Этот пакет содержит: – Снегомаг – Зимний золотой Космопанды – Зимний золотой Кон-Тики
+bundle_bank_xmas26_mutants_t1;Праздничное предложение «Престиж»
+bundle_bank_xmas26_mutants_t2;Праздничное предложение «Ветеран»
+bundle_bank_xmas26_mutants_t3;Праздничное предложение «Ветеран»
+bundle_bank_xmas26_mutants_t4;Праздничное предложение «Новичок»
+bundle_bank_xmas26_mutants_t5;Праздничное предложение «Новичок»
+bundle_bank_xmas26_mutants_t1_payment_text;Этот пакет содержит: - 17000 золота - Арктический жетон x1000 - Сумеречный пророк
+bundle_bank_xmas26_mutants_t2_payment_text;Этот пакет содержит: - 7000 золота - Арктический жетон x500 - Бореальный геликоид
+bundle_bank_xmas26_mutants_t3_payment_text;Этот пакет содержит: - 3400 золота - Арктический жетон x250 - Сантагонист
+bundle_bank_xmas26_mutants_t4_payment_text;Этот пакет содержит: - 1300 золота - Арктический жетон x100 - Ворчун Клаус
+bundle_bank_xmas26_mutants_t5_payment_text;Этот пакет содержит: - 600 золота - Арктический жетон x50 - Большой Санта
+bundle_bank_xmas26_special_t1;Специальное предложение «Престиж»
+bundle_bank_xmas26_special_t2;Специальное предложение «Ветеран»
+bundle_bank_xmas26_special_t3;Специальное предложение
+bundle_bank_xmas26_special_t4;Специальное предложение
+bundle_bank_xmas26_special_t5;Специальное предложение «Новичок»
+bundle_bank_xmas26_special_t1_payment_text;Этот пакет содержит: - 17000 золота - Нимрод
+bundle_bank_xmas26_special_t2_payment_text;Этот пакет содержит: - 7500 золота - Робосамурай
+bundle_bank_xmas26_special_t3_payment_text;Этот пакет содержит: - 3300 золота - Морозный экзоцелестус
+bundle_bank_xmas26_special_t4_payment_text;Этот пакет содержит: - 1200 золота - Ктопи
+bundle_bank_xmas26_special_t5_payment_text;Этот пакет содержит: - 600 золота - Замороженный император
+Mystery_Xmas26_1;Арктическая коробка-сюрприз
+Mystery_Xmas26_2;Арктическая коробка-сюрприз
+Mystery_Xmas26_1_description;Отпразднуйте рождественское событие 2026 года с помощью этого доступного в течение ограниченного времени «Арктического ящика-сюрприза». Шанс 1 к 6 на получение Иши-но-Оками с его арктическим скином! (Входит в сетку «Скин-бинго 2026». При всех остальных результатах вы получаете бонусный «Жетон-сюрприз»)
+Mystery_Xmas26_2_description;Отпразднуйте рождественское событие 2026 года с помощью этой ограниченной по времени «Арктической таинственной коробки». У вас есть шанс 1 к 6 получить Капитана Горна с его арктическим скином! (Входит в сетку «Скин-бинго 2026». При всех остальных результатах вы получаете бонусный «Таинственный жетон».)
+adherent_neutral;Тимоти
+adherent_happy;Тимоти
+adherent_unhappy;Тимоти
+adherent_exalted;Тимоти
+Specimen_FD_12_Arctic;Арктический золотой Симург
+title_mission_xmas26_1_C1;Зоологические исследования
+title_mission_xmas26_1_C2;Общество по охране Арктики
+title_mission_xmas26_1_C3;Враждебная фауна
+title_mission_xmas26_1_C4;Светящийся карабин
+title_mission_xmas26_1_1;Опасности, связанные с дикими животными
+title_mission_xmas26_1_2;На грани исчезновения
+title_mission_xmas26_1_3;Браконьеры!
+title_mission_xmas26_1_4;Борьба с браконьерством
+title_mission_xmas26_1_5;Тренировки в холоде
+title_mission_xmas26_1_6;Эксперименты по криостазу
+title_mission_xmas26_1_7;Криогенные разработки
+title_mission_xmas26_1_8;Термостойкость
+title_mission_xmas26_1_9;Ремонт лагеря
+title_mission_xmas26_1_10;Биологические исследования
+title_mission_xmas26_1_11;Обустройство лаборатории
+title_mission_xmas26_1_12;Органическая химия
+caption_mission_xmas26_1_C1;Мы едва успели прибыть в Арктику, а тут уже идут сражения!
+caption_mission_xmas26_1_C2;Группа защитников природы просит нас помочь им справиться с дикими мутантами.
+caption_mission_xmas26_1_C3;Мутанты, как и животные, ведут себя особенно агрессивно!
+caption_mission_xmas26_1_C4;Попробуем выяснить подробности и добыть одну из этих светящихся звеньев.
+caption_mission_xmas26_1_1;Контроль над выходящими из-под контроля популяциями — тоже часть нашей работы…
+caption_mission_xmas26_1_2;Я думал, мы должны сохранять дикую природу?
+caption_mission_xmas26_1_3;Даже за пределами Генетического города встречаются враждебные Пси-капитаны!
+caption_mission_xmas26_1_4;Мы обязательно должны помешать им нанести вред, пока решаем проблему агрессивных мутантов!
+caption_mission_xmas26_1_5;Небольшая тренировка при -30 °C бодрит!
+caption_mission_xmas26_1_6;Давайте воспользуемся местным природным холодом, чтобы провести несколько экспериментов…
+caption_mission_xmas26_1_7;Многие генетические манипуляции проводятся в криостатической среде.
+caption_mission_xmas26_1_8;Всплеск холода! Идеально подходит для проверки термостойкости мутантов!
+caption_mission_xmas26_1_9;После перенесённого нами нападения ремонт оборудования должен стать нашим главным приоритетом.
+caption_mission_xmas26_1_10;Давайте поможем им с их зоологическими исследованиями!
+caption_mission_xmas26_1_11;Дарвину нужно настроить своё оборудование, но он оставил кое-что в Генетическом Городе.
+caption_mission_xmas26_1_12;Всё на месте — давайте запустим несколько сложных химических реакций для производства медицинских компонентов.
+DialogPVE_Event_xmas26_1_1_1;Где-то посреди Арктики…
+DialogPVE_Event_xmas26_1_1_2;Привет, есть кто-нибудь?
+DialogPVE_Event_xmas26_1_1_3;Мы — команда, работающая с Пси-капитаном, с которым вы связывались несколько недель назад!
+DialogPVE_Event_xmas26_1_1_4;Вы обратились к нам по поводу зоологической миссии!
+DialogPVE_Event_xmas26_1_1_5;Эй! Привет всем! Как прошла поездка? Не слишком холодно?
+DialogPVE_Event_xmas26_1_1_6;Вы приехали, чтобы присоединиться к нашей организации? Это же круто!
+DialogPVE_Event_xmas26_1_1_7;Ну, не совсем. Мы приехали по просьбе Общества охраны Арктики.
+DialogPVE_Event_xmas26_1_1_8;Мы проделали весь этот путь из Генетического города после того, как получили ваше письмо!
+DialogPVE_Event_xmas26_1_1_9;Надеюсь, вы не заставили нас проделать весь этот путь зря!
+DialogPVE_Event_xmas26_1_1_10;О, ладно, это вы! Я думал, вы волонтёры. У нас их с начала месяца уже полно!
+DialogPVE_Event_xmas26_1_1_11;Похоже, у нас будут проблемы — в этой местности довольно много диких мутантов.
+DialogPVE_Event_xmas26_1_1_12;Если бы вы могли нам немного помочь, было бы здорово!
+DialogPVE_Event_xmas26_1_2_1;Кстати, я ещё не представился. Меня зовут Тимоти, но можешь звать меня Тим — так короче!
+DialogPVE_Event_xmas26_1_2_2;Не то чтобы нам здесь холодно, но я бы очень хотел, чтобы мы знали, зачем мы сюда приехали!
+DialogPVE_Event_xmas26_1_2_3;Да, нам просто сказали, что нужна научная команда для помощи Пси-капитанам.
+DialogPVE_Event_xmas26_1_2_4;Ах да, да, я сейчас всё объясню!
+DialogPVE_Event_xmas26_1_2_5;Лучше бы тебе это сделать, а то мы сразу же улетим обратно!
+DialogPVE_Event_xmas26_1_2_6;Ты заметил? Здесь довольно много агрессивных животных и мутантов.
+DialogPVE_Event_xmas26_1_2_7;Сначала мы думали, что это просто обычные дикие животные…
+DialogPVE_Event_xmas26_1_2_8;А что-нибудь ещё вы обнаружили?
+DialogPVE_Event_xmas26_1_2_9;Мы провели несколько сравнений и анализов, и в итоге…
+DialogPVE_Event_xmas26_1_2_10;В итоге ЧТО? Вы ничего не нашли?
+DialogPVE_Event_xmas26_1_2_11;Да, на самом деле мы обнаружили, что они необычно агрессивны. Включая мутантов.
+DialogPVE_Event_xmas26_1_2_12;Поэтому мы и отправили вам сообщение, чтобы вы прислали специалистов по мутантам!
+DialogPVE_Event_xmas26_1_2_13;Мы слышали, что вы одни из лучших в этой области, поэтому выбрали именно вас!
+DialogPVE_Event_xmas26_1_2_14;Мне кажется, или там всё ещё какая-то суматоха?
+DialogPVE_Event_xmas26_1_2_15;Нет, борьба с мутантами — это и есть суть вашей работы!
+DialogPVE_Event_xmas26_1_2_16;Так что вперед! И не стесняйтесь привозить с собой наблюдения и образцы!
+DialogPVE_Event_xmas26_1_3_1;Selam! Balık tutma nasıl gitti?
+DialogPVE_Event_xmas26_1_3_2;Bir tür mutant deniz aslanının saldırısına uğradık ve burası dondurucu soğuk…
+DialogPVE_Event_xmas26_1_3_3;Üstelik balık tutmaya bile çıkmamıştık!
+DialogPVE_Event_xmas26_1_3_4;Ah, kafana takma dostum, sakin ol, böyle heyecanlanman sana iyi gelmez!
+DialogPVE_Event_xmas26_1_3_5;RHAAAAA!
+DialogPVE_Event_xmas26_1_3_6;Tamam, içini döktün, şimdi daha sakin misin?
+DialogPVE_Event_xmas26_1_3_7;…
+DialogPVE_Event_xmas26_1_3_8;Neyse, o mutant deniz aslanı ilginçti. Acaba başka taneyle karşılaşır mıyız?
+DialogPVE_Event_xmas26_1_3_9;Muhtemelen karşılaşırız—bunun gibi birkaç garip örnek gördük.
+DialogPVE_Event_xmas26_1_3_10;Gidip kontrol edebilmemiz için yerleri ve yaratıkları listeledin mi?
+DialogPVE_Event_xmas26_1_3_11; daar zat een zwerm sterns!
+DialogPVE_Event_xmas26_1_3_12;Buraya gezmeye gelmedik, Tim.
+DialogPVE_Event_xmas26_1_3_13;Hayır, ben normal sumrulardan bahsetmiyordum, mutant, devasa sumrulardan bahsediyordum!
+DialogPVE_Event_xmas26_1_3_14;Özür dilerim, bu küçük bir gezi için mükemmel bir fırsat!
+DialogPVE_Event_xmas26_1_4_1;Peki, sumrular?
+DialogPVE_Event_xmas26_1_4_2;Aynı davranış, aynı saldırganlık.
+DialogPVE_Event_xmas26_1_4_3;Ama tüylerinde renkli bir şey gördüğümü sandım.
+DialogPVE_Event_xmas26_1_4_4;Tuhaf, genellikle oldukça siyah beyazdırlar.
+DialogPVE_Event_xmas26_1_4_5;Ve bir izleme cihazı gibi bacağında değildi.
+DialogPVE_Event_xmas26_1_4_6;İstersen, saha geziniz sırasında derlediğimiz dosyaları topladım!
+DialogPVE_Event_xmas26_1_4_7;Gördüklerimizle örtüşüp örtüşmediğine bakmak için onlara bir göz atmak isterim.
+DialogPVE_Event_xmas26_1_4_8;Ben değil. Ve belgelerin üzerinde neden kahve lekeleri var?
+DialogPVE_Event_xmas26_1_4_9;Kahve makinesiyle küçük bir kaza yaşadık…
+DialogPVE_Event_xmas26_1_4_10;Harika… Yani dosyalar eksik mi?
+DialogPVE_Event_xmas26_1_4_11;Eksik değil… ama eksiksiz de değil.
+DialogPVE_Event_xmas26_1_4_12;Her halükarda, dev karibuların olduğu yere gitmenizi öneririm!
+DialogPVE_Event_xmas26_1_4_13;Muhtemelen öyle yapacağız.
+DialogPVE_Event_xmas26_1_5_1;Как всё прошло?
+DialogPVE_Event_xmas26_1_5_2;Он вел себя агрессивно, но мы его успокоили. У него ещё было какое-то светящееся кольцо, похожее на кольцо крачки.
+DialogPVE_Event_xmas26_1_5_3;Оно немного переливалось радужными цветами и разбилось во время атак, но нам удалось принести несколько осколков.
+DialogPVE_Event_xmas26_1_5_4;Дарвин сможет настроить свои аналитические приборы, и мы посмотрим, что скрывается под ним.
+DialogPVE_Event_xmas26_1_5_5;Можно мне посмотреть на осколки? По описанию это очень похоже на один из наших датчиков слежения.
+DialogPVE_Event_xmas26_1_5_6;Вот, посмотрите на этот. Похож на какой-то карабин.
+DialogPVE_Event_xmas26_1_5_7;Я бы с удовольствием показал вам наши, чтобы вы могли сравнить…
+DialogPVE_Event_xmas26_1_5_8;У вас их больше нет в запасе?
+DialogPVE_Event_xmas26_1_5_9;Нет, мы уже прикрепили их все к животным, чтобы отслеживать популяции.
+DialogPVE_Event_xmas26_1_5_10;Значит, нам придётся полагаться на оборудование Дарвина…
+DialogPVE_Event_xmas26_1_5_11;Хорошо, что мы обратились к вам!
+Grid_54;Зима 2026

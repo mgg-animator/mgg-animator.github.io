@@ -21598,3 +21598,150 @@ pack_conversion_dec_2026_2;Büyük Altın Kazan
 pack_conversion_dec_2026_2_payment_text;Bu benzersiz fırsat şunu içerir:\n - 15 000 Altın
 Mystery_Winter_2026;Kış Gizemli Kutusu
 Mystery_Winter_2026_tooltip;Bu sınırlı süreli gizemli kutu ile kış gündönümünü kutlayın. Altı şanstan biriyle Hippopotank'u yazlık görünümüyle elde etme şansı! (2025 görünüm bingo tablosunda mevcuttur. Diğer tüm sonuçlarda bonus gizemli jeton)
+title_renamePlayer;Yeni adınızı seçin
+text_renamePlayer_nameTooShort;Bu ad çok kısa (4-40 karakter).
+text_renamePlayer_nameTooLong;Bu ad çok uzun (4-40 karakter).
+text_renamePlayer_nameLockout;Adınızı 90 günde bir kez değiştirebilirsiniz.
+text_renamePlayer_nameInvalid;Bu ad geçersiz.
+mobile_profile_title;Profil
+profile_change_avatar;Bir profil resmi seçin.
+profile_rename_button;Adı değiştir
+change_name_title;Ad değişikliği
+change_name_popup_warning;Kişisel bilgiler veya uygunsuz ifadeler kullanmayın. Dikkat edin, ad değişikliği yalnızca 90 günde bir yapılabilir.
+popup_change_username_button;Adı değiştir
+popup_warning_facebook_title;Dikkat!
+popup_warning_facebook_content;Facebook hesabınıza zaten bağlı bir MGG oyun hesabınız varsa, bu misafir hesabı silinecektir.
+Pack_Xmas26_1;Tatil Özel Paketi
+Pack_Xmas26_2;Tatil Özel Paketi
+Pack_Xmas26_3;Tatil Özel Paketi
+Pack_Xmas26_1_description;Bu paket şunları içerir: \n - Cryonos \n - Altın Kış Kalkankalibur \n - Altın Kış Drusella
+Pack_Xmas26_2_description;Bu paket şunları içerir: \n - Noel Baba \n - Altın Takımyıldızı Yüksek Mezarlordu \n - Altın Kış Büyücü Kadın
+Pack_Xmas26_3_description;Bu paket şunları içerir: \n - Kar Büyücüsü \n - Altın Kış Kozmopandalar \n - Altın Kış Kontiki
+bundle_bank_xmas26_mutants_t1;Tatil Prestij Bankası Teklifi
+bundle_bank_xmas26_mutants_t2;Tatil Deneyimli Bankası Teklifi
+bundle_bank_xmas26_mutants_t3;Tatil Deneyimli Bankası Teklifi
+bundle_bank_xmas26_mutants_t4;Tatil Acemi Bankası Teklifi
+bundle_bank_xmas26_mutants_t5;Tatil Acemi Bankası Teklifi
+bundle_bank_xmas26_mutants_t1_payment_text;Bu paket şunları içerir: - 17 000 Altın - Arktik Jetonu x1000 - Alacakaranlık Peygamberi
+bundle_bank_xmas26_mutants_t2_payment_text;Bu paket şunları içerir: - 7 000 Altın - Arktik Jetonu x500 - Poyraz sarmalı
+bundle_bank_xmas26_mutants_t3_payment_text;Bu paket şunları içerir: - 3 400 Altın - Arktik Jetonu x250 - Santagonist
+bundle_bank_xmas26_mutants_t4_payment_text;Bu paket şunları içerir: - 1 300 Altın - Arktik Jetonu x100 - Huysuz Claus
+bundle_bank_xmas26_mutants_t5_payment_text;Bu paket şunları içerir: - 600 Altın - Arktik Jetonu x50 - Büyük Noel Baba
+bundle_bank_xmas26_special_t1;Prestij Özel Bankası Teklifi
+bundle_bank_xmas26_special_t2;Deneyimli Özel Bankası Teklifi
+bundle_bank_xmas26_special_t3;Özel Bankası Teklifi
+bundle_bank_xmas26_special_t4;Özel Bankası Teklifi
+bundle_bank_xmas26_special_t5;Acemi Özel Bankası Teklifi
+bundle_bank_xmas26_special_t1_payment_text;Bu paket şunları içerir: - 17 000 Altın - Nimrod
+bundle_bank_xmas26_special_t2_payment_text;Bu paket şunları içerir: - 7 500 Altın - Akai-Bot
+bundle_bank_xmas26_special_t3_payment_text;Bu paket şunları içerir: - 3 300 Altın - Dünyadışı Aljid
+bundle_bank_xmas26_special_t4_payment_text;Bu paket şunları içerir: - 1 200 Altın - Ahtopya
+bundle_bank_xmas26_special_t5_payment_text;Bu paket şunları içerir: - 600 Altın - Donmuş İmparator
+Mystery_Xmas26_1;Arktik Gizem Kutusu
+Mystery_Xmas26_2;Arktik Gizem Kutusu
+Mystery_Xmas26_1_description;Bu sınırlı süreli Arktik Gizem Kutusu ile 2026 Noel etkinliğini kutlayın. Ishi no Ōkami’yi Arktik görünümüyle elde etme şansınız 1’e 6! (2026 Görünüm Bingo Tablosuna dahildir. Diğer tüm sonuçlarda bonus Gizem Jetonu kazanırsınız)
+Mystery_Xmas26_2_description;Bu sınırlı süreli Arctic Gizem Kutusu ile 2026 Noel etkinliğini kutlayın. Kaptan Gorn'u Arctic görünümleriyle elde etme şansınız 6'da 1! (2026 Görünüm Bingo Tablosuna dahildir. Diğer tüm sonuçlarda bonus bir Gizem Jetonu kazanırsınız.)
+adherent_neutral;Timothy
+adherent_happy;Timothy
+adherent_unhappy;Timothy
+adherent_exalted;Timothy
+Specimen_FD_12_Arctic;Altın Arktik Simurgh
+title_mission_xmas26_1_C1;Zooloji Çalışmaları
+title_mission_xmas26_1_C2;Arktik Koruma Derneği
+title_mission_xmas26_1_C3;Düşmanca bir yaban hayatı
+title_mission_xmas26_1_C4;Işıklı karabina
+title_mission_xmas26_1_1;Zooloji ile ilgili tehlikeler
+title_mission_xmas26_1_2;Soyu tükenmekte olan türler
+title_mission_xmas26_1_3;Kaçak avcılar!
+title_mission_xmas26_1_4;Kaçak avcılıkla mücadele
+title_mission_xmas26_1_5;Soğukta antrenman
+title_mission_xmas26_1_6;Kriyostaz deneyleri
+title_mission_xmas26_1_7;Kriyojenik geliştirme
+title_mission_xmas26_1_8;Isıl direnç
+title_mission_xmas26_1_9;Kampın onarımı
+title_mission_xmas26_1_10;Biyolojik araştırmalar
+title_mission_xmas26_1_11;Laboratuvarın kurulması
+title_mission_xmas26_1_12;Organik kimya
+caption_mission_xmas26_1_C1;Arktik’e daha yeni vardık, ama şimdiden çatışmalar yaşanıyor!
+caption_mission_xmas26_1_C2;Bir doğa koruma grubu, vahşi mutantlarla başa çıkmamızda bize yardım etmemizi istiyor.
+caption_mission_xmas26_1_C3;Mutantlar, tıpkı hayvanlar gibi, son derece saldırgan!
+caption_mission_xmas26_1_C4;Durumu daha iyi anlamaya çalışalım ve o parlayan bağlantılardan birini ele geçirelim.
+caption_mission_xmas26_1_1;Kontrolünden çıkmış popülasyonları kontrol altına almak da işimizin bir parçası…
+caption_mission_xmas26_1_2;Yaban hayatı korumamız gerekmiyor muydu?
+caption_mission_xmas26_1_3;Genetik Şehri’nin dışında bile düşmanca niyetli Psy-Kaptanlar var!
+caption_mission_xmas26_1_4;Saldırgan mutantlar sorunuyla uğraşırken, onların zarar vermesini kesinlikle engellemeliyiz!
+caption_mission_xmas26_1_5;-30 °C’de biraz antrenman yapmak canlandırıcı oluyor!
+caption_mission_xmas26_1_6;Yerel doğal soğuğu değerlendirip birkaç deney yapalım…
+caption_mission_xmas26_1_7;Genetik manipülasyonların çoğu kriyostatik bir ortamda gerçekleştirilir.
+caption_mission_xmas26_1_8;Aniden gelen soğuk hava dalgası! Mutantların ısı direncini test etmek için mükemmel!
+caption_mission_xmas26_1_9;Maruz kaldığımız saldırının ardından, ekipmanı onarmak en büyük önceliğimiz olmalı.
+caption_mission_xmas26_1_10;Hayvanbilimsel araştırmalarında onlara bir el uzatalım!
+caption_mission_xmas26_1_11;Darwin’in ekipmanını kurması gerekiyor, ancak Genetik Şehir’de bazı eşyalarını unutmuş.
+caption_mission_xmas26_1_12;Her şey hazır—tıbbi bileşenler üretmek için bazı karmaşık kimyasal reaksiyonları tetikleyelim.
+DialogPVE_Event_xmas26_1_1_1;Arktik’in ortasında bir yerlerde…
+DialogPVE_Event_xmas26_1_1_2;Merhaba, orada kimse var mı?
+DialogPVE_Event_xmas26_1_1_3;Biz, birkaç hafta önce iletişime geçtiğiniz Psy-Kaptan ile birlikte çalışan ekibiz!
+DialogPVE_Event_xmas26_1_1_4;Bize bir zooloji görevi hakkında ulaşmıştınız!
+DialogPVE_Event_xmas26_1_1_5;Hey! Merhaba millet! Yolculuğunuz iyi geçti mi? Çok soğuk değil mi?
+DialogPVE_Event_xmas26_1_1_6;Organizasyonumuza katılmak için mi geldiniz? Bu çok havalı!
+DialogPVE_Event_xmas26_1_1_7;Şey, tam olarak öyle değil. Kuzey Kutbu Koruma Derneği’nin isteği üzerine geldik.
+DialogPVE_Event_xmas26_1_1_8;Mektubunuzu aldıktan sonra Genetik Şehri’nden buraya kadar tüm yolu kat ettik!
+DialogPVE_Event_xmas26_1_1_9;Umarım bizi boşuna bu kadar yolu yaptırmamışsınızdır!
+DialogPVE_Event_xmas26_1_1_10;Ah, tamam, sizmişsiniz! Gönüllüler olduğunuzu sanmıştım. Ayın başından beri bunlardan bolca geldi!
+DialogPVE_Event_xmas26_1_1_11;Sanırım biraz sorun yaşayacağız, bölgede epeyce vahşi mutant var.
+DialogPVE_Event_xmas26_1_1_12;Bize biraz yardım ederseniz, çok seviniriz!
+DialogPVE_Event_xmas26_1_2_1;Bu arada, henüz kendimi tanıtmadım. Adım Timothy, ama bana Tim diyebilirsin, daha kısa!
+DialogPVE_Event_xmas26_1_2_2;Burada donuyoruz da değil, ama neden buraya geldiğimizi gerçekten bilmemiz gerekiyor!
+DialogPVE_Event_xmas26_1_2_3;Evet, bize sadece Psy-Kaptanlara yardımcı olacak bir bilim ekibine ihtiyaç olduğunu söylediler.
+DialogPVE_Event_xmas26_1_2_4;Ah evet, evet, hemen açıklayacağım!
+DialogPVE_Event_xmas26_1_2_5;Aksi takdirde hemen geri döneceğiz!
+DialogPVE_Event_xmas26_1_2_6;Fark ettiniz mi? Buralarda epey agresif hayvan ve mutant var.
+DialogPVE_Event_xmas26_1_2_7;İlk başta, onların sadece normal vahşi hayvanlar olduğunu sanmıştık…
+DialogPVE_Event_xmas26_1_2_8;Peki başka bir şey buldunuz mu?
+DialogPVE_Event_xmas26_1_2_9;Bazı karşılaştırmalar ve analizler yaptık ve sonuçta…
+DialogPVE_Event_xmas26_1_2_10;Sonuçta NE? Hiçbir şey bulamadınız mı?
+DialogPVE_Event_xmas26_1_2_11;Evet, aslında onların anormal derecede agresif olduklarını tespit ettik. Mutantlar da dahil.
+DialogPVE_Event_xmas26_1_2_12;Bu yüzden size bir mesaj gönderip mutant uzmanları getirmenizi istedik!
+DialogPVE_Event_xmas26_1_2_13;Bu alanda en iyiler arasında olduğunuzu duyduk, bu yüzden sizi seçtik!
+DialogPVE_Event_xmas26_1_2_14;Bana mı öyle geliyor, yoksa dışarıda hâlâ bir kargaşa mı var?
+DialogPVE_Event_xmas26_1_2_15;Yok canım, mutantlarla savaşmak zaten işinizin en önemli kısmı!
+DialogPVE_Event_xmas26_1_2_16;Hadi gidin! Gözlemlerinizi ve örneklerinizi de getirmekten çekinmeyin!
+DialogPVE_Event_xmas26_1_3_1;Selam! Balık tutma nasıl gitti?
+DialogPVE_Event_xmas26_1_3_2;Bir tür mutant deniz aslanının saldırısına uğradık ve burası dondurucu soğuk…
+DialogPVE_Event_xmas26_1_3_3;Üstelik balık tutmaya bile çıkmamıştık!
+DialogPVE_Event_xmas26_1_3_4;Ah, kafana takma dostum, sakin ol, böyle heyecanlanman sana iyi gelmez!
+DialogPVE_Event_xmas26_1_3_5;RHAAAAA!
+DialogPVE_Event_xmas26_1_3_6;Tamam, içini döktün, şimdi daha sakin misin?
+DialogPVE_Event_xmas26_1_3_7;…
+DialogPVE_Event_xmas26_1_3_8;Neyse, o mutant deniz aslanı ilginçti. Acaba başka taneyle karşılaşır mıyız?
+DialogPVE_Event_xmas26_1_3_9;Muhtemelen karşılaşırız—bunun gibi birkaç garip örnek gördük.
+DialogPVE_Event_xmas26_1_3_10;Gidip kontrol edebilmemiz için yerleri ve yaratıkları listeledin mi?
+DialogPVE_Event_xmas26_1_3_11;Kuzeydoğudaki, yaklaşık yirmi km uzaklıktaki bir yeri öneririm, orada bir sumru sürüsü vardı!
+DialogPVE_Event_xmas26_1_3_12;Buraya gezmeye gelmedik, Tim.
+DialogPVE_Event_xmas26_1_3_13;Hayır, ben normal sumrulardan bahsetmiyordum, mutant, devasa sumrulardan bahsediyordum!
+DialogPVE_Event_xmas26_1_3_14;Özür dilerim, bu küçük bir gezi için mükemmel bir fırsat!
+DialogPVE_Event_xmas26_1_4_1;Peki, sumrular?
+DialogPVE_Event_xmas26_1_4_2;Aynı davranış, aynı saldırganlık.
+DialogPVE_Event_xmas26_1_4_3;Ama tüylerinde renkli bir şey gördüğümü sandım.
+DialogPVE_Event_xmas26_1_4_4;Tuhaf, genellikle oldukça siyah beyazdırlar.
+DialogPVE_Event_xmas26_1_4_5;Ve bir izleme cihazı gibi bacağında değildi.
+DialogPVE_Event_xmas26_1_4_6;İstersen, saha geziniz sırasında derlediğimiz dosyaları topladım!
+DialogPVE_Event_xmas26_1_4_7;Gördüklerimizle örtüşüp örtüşmediğine bakmak için onlara bir göz atmak isterim.
+DialogPVE_Event_xmas26_1_4_8;Ben değil. Ve belgelerin üzerinde neden kahve lekeleri var?
+DialogPVE_Event_xmas26_1_4_9;Kahve makinesiyle küçük bir kaza yaşadık…
+DialogPVE_Event_xmas26_1_4_10;Harika… Yani dosyalar eksik mi?
+DialogPVE_Event_xmas26_1_4_11;Eksik değil… ama eksiksiz de değil.
+DialogPVE_Event_xmas26_1_4_12;Her halükarda, dev karibuların olduğu yere gitmenizi öneririm!
+DialogPVE_Event_xmas26_1_4_13;Muhtemelen öyle yapacağız.
+DialogPVE_Event_xmas26_1_5_1;Nasıl gitti?
+DialogPVE_Event_xmas26_1_5_2;Oldukça saldırgandı, ama onu sakinleştirdik
+DialogPVE_Event_xmas26_1_5_3;Biraz yanardöner bir görünümü vardı ve saldırılar sırasında kırıldı, ancak bazı parçalarını geri getirebildik.
+DialogPVE_Event_xmas26_1_5_4;Darwin analiz cihazlarını kuracak ve altında ne saklı olduğunu göreceğiz.
+DialogPVE_Event_xmas26_1_5_5;Parçaları görebilir miyim? Bu tarif, bizim izleme cihazlarımızdan birine çok benziyor.
+DialogPVE_Event_xmas26_1_5_6;İşte, şuna bir bakın. Bir tür karabina gibi görünüyor.
+DialogPVE_Event_xmas26_1_5_7;Karşılaştırmak için size bizimkini de göstermeyi çok isterdim…
+DialogPVE_Event_xmas26_1_5_8;Stokta hiç kalmadı mı?
+DialogPVE_Event_xmas26_1_5_9;Hayır, popülasyonları izlemek için hepsini hayvanlara takmıştık zaten.
+DialogPVE_Event_xmas26_1_5_10;O halde Darwin’in ekipmanına güvenmek zorunda kalacağız…
+DialogPVE_Event_xmas26_1_5_11;İyi ki size başvurduk!
+Grid_54;Kış 2026

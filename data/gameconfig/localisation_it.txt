@@ -20598,7 +20598,7 @@ Specimen_EA_15_attack_1p;Lanciabolle
 Specimen_EA_15_attack_2;Mine sottomarine
 Specimen_EA_15_attack_2p;Mine sottomarine
 Specimen_BE_06_Silver_sc;Apophis Argento
-mobile_connection_banned_description;Il tuo account è stato sospeso per aver utilizzato trucchi e/o exploit. 
+mobile_connection_banned_description ;Il tuo account è stato sospeso per aver utilizzato trucchi e/o exploit. 
 account_id_not_found;NOT FOUND
 Bundle_Casino_100jt_18;Pacchetto Casinò 100
 Bundle_Casino_300jt_18;Pacchetto Casinò 300
@@ -21614,3 +21614,150 @@ pack_conversion_dec_2026_2;Calderone d'oro grande
 pack_conversion_dec_2026_2_payment_text;Questa offerta esclusiva contiene:\n- 15.000 Oro
 Mystery_Winter_2026;Scatola del mistero invernale
 Mystery_Winter_2026_tooltip;Celebrate il solstizio d'inverno con questa mystery box a tempo limitato. Una possibilità su sei di ottenere Ippopotank con la sua skin inverna! (Presente nella griglia della tombola delle 2025 skin. Gettone misterioso bonus con tutti gli altri risultati)
+title_renamePlayer;Scegli il tuo nuovo nome
+text_renamePlayer_nameTooShort;Questo nome è troppo breve (4-40 caratteri).
+text_renamePlayer_nameTooLong;Questo nome è troppo lungo (4-40 caratteri).
+text_renamePlayer_nameLockout;Puoi cambiare nome solo una volta ogni 90 giorni.
+text_renamePlayer_nameInvalid;Questo nome non è valido.
+mobile_profile_title;Profilo
+profile_change_avatar;Scegli un'immagine del profilo.
+profile_rename_button;Cambia nome
+change_name_title;Cambio di nome
+change_name_popup_warning;Non utilizzare informazioni personali o un linguaggio inappropriato. Attenzione: il cambio di nome può essere effettuato solo una volta ogni 90 giorni.
+popup_change_username_button;Cambia nome
+popup_warning_facebook_title;Attenzione!
+popup_warning_facebook_content;Se hai già un account di gioco MGG collegato al tuo account Facebook, questo account ospite andrà perso.
+Pack_Xmas26_1;Pacchetto speciale di Natale
+Pack_Xmas26_2;Pacchetto speciale di Natale
+Pack_Xmas26_3;Pacchetto speciale di Natale
+Pack_Xmas26_1_description;Questo pacchetto contiene: \n - Cryonos \n - Excascudo Inverno Oro \n - Drusella Inverno Oro
+Pack_Xmas26_2_description;Questo pacchetto contiene: \n - Santactopus \n - Sommo Signore delle tombe Costellazione Oro \n - Fattucchiera Inverno Oro
+Pack_Xmas26_3_description;Questo pacchetto contiene: \n - Snowmage \n - Cosmopanda Inverno Oro \n - Kontiki Inverno Oro
+bundle_bank_xmas26_mutants_t1;Offerta Banca Prestige di Natale
+bundle_bank_xmas26_mutants_t2;Offerta Banca Veterano di Natale
+bundle_bank_xmas26_mutants_t3;Offerta Banca Veterano di Natale
+bundle_bank_xmas26_mutants_t4;Offerta Banca Principiante di Natale
+bundle_bank_xmas26_mutants_t5;Offerta Banca Principiante di Natale
+bundle_bank_xmas26_mutants_t1_payment_text;Questo pacchetto contiene: - 17.000 Oro - Gettone artico x1000 - Profeta del Crepuscolo
+bundle_bank_xmas26_mutants_t2_payment_text;Questo pacchetto contiene: - 7.000 Oro - Gettone artico x500 - Elicoide boreale
+bundle_bank_xmas26_mutants_t3_payment_text;Questo pacchetto contiene: - 3.400 Oro - Gettone artico x250 - Santagonista
+bundle_bank_xmas26_mutants_t4_payment_text;Questo pacchetto contiene: - 1.300 Oro - Gettone artico x100 - Schianta Claus
+bundle_bank_xmas26_mutants_t5_payment_text;Questo pacchetto contiene: - 600 Oro - Gettone artico x50 - Babbone Natale
+bundle_bank_xmas26_special_t1;Offerta speciale Prestige
+bundle_bank_xmas26_special_t2;Offerta speciale Veterano
+bundle_bank_xmas26_special_t3;Offerta speciale
+bundle_bank_xmas26_special_t4;Offerta speciale
+bundle_bank_xmas26_special_t5;Offerta speciale Principiante
+bundle_bank_xmas26_special_t1_payment_text;Questo pacchetto contiene: - 17.000 Oro - Nimrod
+bundle_bank_xmas26_special_t2_payment_text;Questo pacchetto contiene: - 7.500 Oro - Akai-Bot
+bundle_bank_xmas26_special_t3_payment_text;Questo pacchetto contiene: - 3.300 Oro - Esoceleste algido
+bundle_bank_xmas26_special_t4_payment_text;Questo pacchetto contiene: - 1.200 Oro - Octopia
+bundle_bank_xmas26_special_t5_payment_text;Questo pacchetto contiene: - 600 Oro - Imperatore congelato
+Mystery_Xmas26_1;Scatola misteriosa dell’Artico
+Mystery_Xmas26_2;Scatola misteriosa dell’Artico
+Mystery_Xmas26_1_description;Festeggia l'evento natalizio del 2026 con questa Arctic Mystery Box disponibile per un periodo limitato. Hai una probabilità su 6 di ottenere Ishi no Ōkami con la sua skin Arctic! (Inclusa nella griglia del Skin Bingo 2026. Un gettone misterioso bonus con tutti gli altri risultati)
+Mystery_Xmas26_2_description;Festeggia l'evento natalizio del 2026 con questa Arctic Mystery Box disponibile per un periodo limitato. Hai una probabilità su 6 di ottenere Capitan Gorn con la sua skin Arctic! (Incluso nella griglia del Skin Bingo 2026. Un Mystery Token bonus con tutti gli altri risultati.)
+adherent_neutral;Timothy
+adherent_happy;Timothy
+adherent_unhappy;Timothy
+adherent_exalted;Timothy
+Specimen_FD_12_Arctic;Simurgh Artico Oro
+title_mission_xmas26_1_C1;Studi zoologici
+title_mission_xmas26_1_C2;La Società per la Conservazione dell’Artico
+title_mission_xmas26_1_C3;Una fauna ostile
+title_mission_xmas26_1_C4;Moschettone luminoso
+title_mission_xmas26_1_1;Pericoli zoologici
+title_mission_xmas26_1_2;A rischio di estinzione
+title_mission_xmas26_1_3;Bracconieri!
+title_mission_xmas26_1_4;Lotta al bracconaggio
+title_mission_xmas26_1_5;Addestramento al freddo
+title_mission_xmas26_1_6;Esperimenti di criostasi
+title_mission_xmas26_1_7;Sviluppo criogenico
+title_mission_xmas26_1_8;Resistenza termica
+title_mission_xmas26_1_9;Riparare l’accampamento
+title_mission_xmas26_1_10;Ricerche biologiche
+title_mission_xmas26_1_11;Allestire il laboratorio
+title_mission_xmas26_1_12;Chimica organica
+caption_mission_xmas26_1_C1;Siamo appena arrivati nell’Artico e già si stanno scatenando delle battaglie!
+caption_mission_xmas26_1_C2;Un’associazione ambientalista vuole che li aiutiamo con i mutanti selvatici.
+caption_mission_xmas26_1_C3;I mutanti, proprio come gli animali, sono particolarmente aggressivi!
+caption_mission_xmas26_1_C4;Proviamo a scoprire di più e a recuperare uno di quei collegamenti luminosi.
+caption_mission_xmas26_1_1;Tenere sotto controllo le popolazioni che sfuggono al controllo fa parte del lavoro…
+caption_mission_xmas26_1_2;Pensavo che dovessimo preservare la fauna selvatica?
+caption_mission_xmas26_1_3;Anche fuori da Genetic City ci sono Psy-Capitani ostili!
+caption_mission_xmas26_1_4;Dobbiamo assolutamente impedire loro di causare danni mentre affrontiamo il problema dei mutanti aggressivi!
+caption_mission_xmas26_1_5;Un po’ di allenamento a -30 °C è rinvigorente!
+caption_mission_xmas26_1_6;Approfittiamo del freddo naturale del luogo per condurre alcuni esperimenti…
+caption_mission_xmas26_1_7;Molte manipolazioni genetiche avvengono in un ambiente criostatico.
+caption_mission_xmas26_1_8;Un’ondata di freddo! Perfetta per testare la resistenza termica dei mutanti!
+caption_mission_xmas26_1_9;Dopo l’attacco che abbiamo subito, riparare l’attrezzatura deve essere la nostra priorità assoluta.
+caption_mission_xmas26_1_10;Diamo loro una mano con la loro ricerca zoologica!
+caption_mission_xmas26_1_11;Darwin deve allestire la sua attrezzatura, ma ha lasciato alcune cose a Genetic City.
+caption_mission_xmas26_1_12;È tutto pronto: inneschiamo alcune reazioni chimiche complesse per produrre componenti medici.
+DialogPVE_Event_xmas26_1_1_1;Da qualche parte nel cuore dell’Artico…
+DialogPVE_Event_xmas26_1_1_2;Ehi, c’è qualcuno?
+DialogPVE_Event_xmas26_1_1_3;Siamo la squadra che collabora con il Psy-Capitano che avete contattato qualche settimana fa!
+DialogPVE_Event_xmas26_1_1_4;Ci avete contattato per una missione zoologica!
+DialogPVE_Event_xmas26_1_1_5;Ehi! Ciao a tutti! Avete fatto buon viaggio? Non fa troppo freddo?
+DialogPVE_Event_xmas26_1_1_6;Siete venuti per unirvi alla nostra organizzazione? Che figata!
+DialogPVE_Event_xmas26_1_1_7;Beh, non proprio. Siamo venuti su richiesta della Società per la Conservazione dell’Artico.
+DialogPVE_Event_xmas26_1_1_8;Abbiamo fatto tutto il viaggio da Genetic City dopo aver ricevuto la vostra lettera!
+DialogPVE_Event_xmas26_1_1_9;Spero che non ci abbiate fatto venire fin qui per niente!
+DialogPVE_Event_xmas26_1_1_10;Oh, ok, siete voi! Pensavo foste dei volontari. Ne abbiamo avuti tantissimi dall’inizio del mese!
+DialogPVE_Event_xmas26_1_1_11;Credo che avremo qualche problema: ci sono parecchi mutanti selvatici nella zona.
+DialogPVE_Event_xmas26_1_1_12;Se poteste darci una mano, sarebbe fantastico!
+DialogPVE_Event_xmas26_1_2_1;A proposito, non mi sono ancora presentato. Mi chiamo Timothy, ma puoi chiamarmi Tim, è più breve!
+DialogPVE_Event_xmas26_1_2_2;Non è che qui si muoia di freddo, ma mi piacerebbe davvero che sapessimo perché siamo venuti!
+DialogPVE_Event_xmas26_1_2_3;Sì, ci hanno solo detto che c’era bisogno di una squadra scientifica per assistere gli Psy-Capitani.
+DialogPVE_Event_xmas26_1_2_4;Oh sì, sì, te lo spiego subito!
+DialogPVE_Event_xmas26_1_2_5;Faresti meglio a farlo, altrimenti ce ne torniamo subito indietro!
+DialogPVE_Event_xmas26_1_2_6;L’hai notato? Ci sono parecchi animali aggressivi e mutanti da queste parti.
+DialogPVE_Event_xmas26_1_2_7;All’inizio pensavamo fossero solo normali animali selvatici…
+DialogPVE_Event_xmas26_1_2_8;E avete scoperto qualcos’altro?
+DialogPVE_Event_xmas26_1_2_9;Abbiamo effettuato alcuni confronti e analisi, e alla fine…
+DialogPVE_Event_xmas26_1_2_10;Alla fine, COSA? Non avete scoperto nulla?
+DialogPVE_Event_xmas26_1_2_11;Sì, in realtà abbiamo scoperto che erano anormalmente aggressivi. Compresi i mutanti.
+DialogPVE_Event_xmas26_1_2_12;Quindi vi abbiamo mandato un messaggio per chiedere degli specialisti in mutanti!
+DialogPVE_Event_xmas26_1_2_13;Abbiamo sentito dire che siete tra i migliori in questo campo, quindi abbiamo scelto voi!
+DialogPVE_Event_xmas26_1_2_14;È solo una mia impressione, o c’è ancora un po’ di trambusto là fuori?
+DialogPVE_Event_xmas26_1_2_15;No, combattere i mutanti è praticamente lo scopo principale del vostro lavoro, comunque!
+DialogPVE_Event_xmas26_1_2_16;Quindi forza! E sentitevi liberi di portare indietro osservazioni e campioni!
+DialogPVE_Event_xmas26_1_3_1;Ehi! Com’è andata la pesca?
+DialogPVE_Event_xmas26_1_3_2;Siamo stati attaccati da una specie di leone marino mutante, e qui fuori si gela…
+DialogPVE_Event_xmas26_1_3_3;E non eravamo nemmeno fuori a pescare!
+DialogPVE_Event_xmas26_1_3_4;Oh, non ti preoccupare, amico, stai calmo, non ti fa bene agitarti così!
+DialogPVE_Event_xmas26_1_3_5;RHAAAAA!
+DialogPVE_Event_xmas26_1_3_6;Va bene, ti sei sfogato, sei più calmo adesso?
+DialogPVE_Event_xmas26_1_3_7;…
+DialogPVE_Event_xmas26_1_3_8;Comunque, quel leone marino mutante era intrigante. Mi chiedo se ne incontreremo altri.
+DialogPVE_Event_xmas26_1_3_9;È probabile che li incontreremo: abbiamo visto diversi esemplari strani come quello.
+DialogPVE_Event_xmas26_1_3_10;Hai annotato i luoghi e le creature così possiamo andare a dare un’occhiata?
+DialogPVE_Event_xmas26_1_3_11;Ti consiglierei un posto a nord-est, a circa venti km di distanza: lì c’era uno stormo di sterne!
+DialogPVE_Event_xmas26_1_3_12;Non siamo qui per fare turismo, Tim.
+DialogPVE_Event_xmas26_1_3_13;Oh no, non parlavo di sterne normali, ma di sterne mutanti e gigantesche!
+DialogPVE_Event_xmas26_1_3_14;Mi scuso, ma questa è l’occasione perfetta per una piccola escursione!
+DialogPVE_Event_xmas26_1_4_1;Allora, le sterne?
+DialogPVE_Event_xmas26_1_4_2;Stesso comportamento, stessa aggressività.
+DialogPVE_Event_xmas26_1_4_3;Ma mi è sembrato di vedere qualcosa di colorato nel loro piumaggio.
+DialogPVE_Event_xmas26_1_4_4;Strano, di solito sono piuttosto bianche e nere.
+DialogPVE_Event_xmas26_1_4_5;E non era sulla zampa come un dispositivo di localizzazione.
+DialogPVE_Event_xmas26_1_4_6;Se volete, ho raccolto i file che abbiamo compilato durante la vostra escursione!
+DialogPVE_Event_xmas26_1_4_7;Mi piacerebbe darci un’occhiata per vedere se corrispondono a ciò che abbiamo visto.
+DialogPVE_Event_xmas26_1_4_8;Io no. E perché ci sono macchie di caffè sui documenti?
+DialogPVE_Event_xmas26_1_4_9;Abbiamo avuto un piccolo incidente con la macchina del caffè…
+DialogPVE_Event_xmas26_1_4_10;Fantastico… Quindi i file sono incompleti?
+DialogPVE_Event_xmas26_1_4_11;Non incompleti… ma non esaustivi.
+DialogPVE_Event_xmas26_1_4_12;In ogni caso, vi suggerisco di andare dove si trovano i caribù giganti!
+DialogPVE_Event_xmas26_1_4_13;Probabilmente è quello che faremo.
+DialogPVE_Event_xmas26_1_5_1;Com’è andata?
+DialogPVE_Event_xmas26_1_5_2;Era aggressivo, ma siamo riusciti a calmarlo
+DialogPVE_Event_xmas26_1_5_3;Era un po’ iridescente e si è rotto durante gli attacchi, ma siamo riusciti a recuperare alcuni frammenti.
+DialogPVE_Event_xmas26_1_5_4;Darwin potrà installare i suoi strumenti di analisi e vedremo cosa si nasconde al suo interno.
+DialogPVE_Event_xmas26_1_5_5;Posso vedere i frammenti? La descrizione assomiglia molto a uno dei nostri localizzatori.
+DialogPVE_Event_xmas26_1_5_6;Ecco, dai un’occhiata a questo. Sembra una specie di moschettone.
+DialogPVE_Event_xmas26_1_5_7;Mi piacerebbe mostrarti i nostri per fare un confronto…
+DialogPVE_Event_xmas26_1_5_8;Non ne avete più in magazzino?
+DialogPVE_Event_xmas26_1_5_9;No, li abbiamo già fissati tutti agli animali per monitorare le popolazioni.
+DialogPVE_Event_xmas26_1_5_10;Quindi dovremo affidarci all’attrezzatura di Darwin…
+DialogPVE_Event_xmas26_1_5_11;Meno male che ci siamo rivolti a te!
+Grid_54;Inverno 2026

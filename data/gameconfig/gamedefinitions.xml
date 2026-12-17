@@ -984,20 +984,20 @@
           <Filter>Building_Jackpot_2026_11</Filter>
         </InteractiveAction>
         <InteractiveAction x="1829" y="313" target="WORKING_10" id="CONTRACT_10">
-          <Cost amount="100" type="entity" id="Material_Halloween26_Token" />
-          <Filter>Building_Jackpot_Halloween26</Filter>
+          <Cost amount="150" type="entity" id="Material_Xmas26_Token" />
+          <Filter>Building_Jackpot_Xmas26_1</Filter>
         </InteractiveAction>
         <InteractiveAction x="2218" y="308" target="WORKING_11" id="CONTRACT_11">
-          <Cost amount="1000" type="entity" id="Material_Halloween26_Token" />
-          <Filter>Building_Jackpot_Halloween26</Filter>
+          <Cost amount="1200" type="entity" id="Material_Xmas26_Token" />
+          <Filter>Building_Jackpot_Xmas26_1</Filter>
         </InteractiveAction>
         <InteractiveAction x="2553" y="299" target="WORKING_12" id="CONTRACT_12">
-          <Cost amount="2200" type="entity" id="Material_Halloween26_Token" />
-          <Filter>Building_Jackpot_Halloween26</Filter>
+          <Cost amount="1200" type="entity" id="Material_Xmas26_Token" />
+          <Filter>Building_Jackpot_Xmas26_1</Filter>
         </InteractiveAction>
         <InteractiveAction x="2904" y="323" target="WORKING_13" id="CONTRACT_13">
-          <Cost amount="900" type="entity" id="Material_Halloween26_Token" />
-          <Filter>Building_Jackpot_Halloween26</Filter>
+          <Cost amount="1500" type="entity" id="Material_Xmas26_Token" />
+          <Filter>Building_Jackpot_Xmas26_1</Filter>
         </InteractiveAction>
         <InteractiveAction x="-405" y="1296" target="WORKING_14" id="CONTRACT_14">
           <Cost amount="1900" type="entity" id="Material_Halloween26_Token" />
@@ -1129,13 +1129,13 @@
         </InteractiveAction>
       </State>
       <State x="2235" y="186" id="WORKING_11" spriteId="building_jackpot_sink_running">
-        <TimeAction x="2368" y="187" target="READY_11" seconds="10800" />
+        <TimeAction x="2368" y="187" target="READY_11" seconds="21600" />
       </State>
       <State x="2377" y="290" id="READY_11" caption="$Ready" spriteId="building_jackpot_sink_ready">
         <InteractiveAction x="2224" y="378" target="InitialState" id="RECOLT" caption="collectsqd">
-          <Reward id="Specimen_CE_09" >
+          <Reward id="Specimen_BD_10" >
             <Tag key="stars" value="3" />
-            <Tag key="skin" value="halloween" />
+            <Tag key="skin" value="winter" />
           </Reward>
         </InteractiveAction>
       </State>
@@ -1144,7 +1144,10 @@
       </State>
       <State x="2717" y="287" id="READY_12" caption="$Ready" spriteId="building_jackpot_sink_ready">
         <InteractiveAction x="2556" y="357" target="InitialState" id="RECOLT" caption="collectsqd">
-          <Reward id="Specimen_EC_14" />
+          <Reward id="Specimen_DD_09">
+            <Tag key="stars" value="3" />
+            <Tag key="skin" value="xmas25" />
+          </Reward>
         </InteractiveAction>
       </State>
       <State x="2960" y="214" id="WORKING_13" spriteId="building_jackpot_sink_running">
@@ -1152,9 +1155,9 @@
       </State>
       <State x="3083" y="220" id="READY_13" caption="$Ready" spriteId="building_jackpot_sink_ready">
         <InteractiveAction x="2899" y="379" target="InitialState" id="RECOLT" caption="collectsqd">
-          <Reward id="Specimen_BA_04" >
+          <Reward id="Specimen_DA_06">
             <Tag key="stars" value="3" />
-            <Tag key="skin" value="halloween" />
+            <Tag key="skin" value="xmas26" />
           </Reward>
         </InteractiveAction>
       </State>
@@ -24546,7 +24549,7 @@
     <EntityDescriptor id="Specimen_FC_15" movable="true" storable="true" category="specimen" sizeX="0.01" sizeY="0.01">
       <State id="default" spriteId="specimen_FC_15_stand" sellPrice="20000" />
       <Tag key="spX100" value="200" />
-      <Tag key="odds" value="20" />
+      <Tag key="odds" value="0" />
       <Tag key="dna" value="FC" />
       <Tag key="lifePoint" value="1130" />
       <Tag key="incubMin" value="60" />
@@ -24557,17 +24560,16 @@
       <Tag key="atk2p" value="468" />
       <Tag key="bank" value="42" />
       <Tag key="unlockAttack" value="1:1:f;2:5:c;2p:15:c;1p:10:f" />
-      <Tag key="changePrice00" value="540" />
-      <Tag key="changePrice01" value="910" />
-      <Tag key="changePrice02" value="1580" />
-      <Tag key="changePrice03" value="2620" />
-      <Tag key="type" value="LEGEND" />
+      <Tag key="changePrice00" value="99999" />
+      <Tag key="changePrice01" value="99999" />
+      <Tag key="changePrice02" value="99999" />
+      <Tag key="changePrice03" value="99999" />
+      <Tag key="type" value="SEASONAL" />
       <Tag key="abilities" value="1:ability_weaken;2:ability_weaken_plus" />
       <Tag key="abilityPct1" value="-20" />
       <Tag key="abilityPct2" value="-30" />
       <Tag key="orbSlots" value="n;n;s" />
       <Tag key="PNJ" value="true" />
-      <Tag key="recipes" value="FC_15x[A-F][A-F]_*+FC_15x[A-F]_*" />
       <CustomScript name="onPlaceOver">
         <Script cmd="PlaceSpecimen">
           <Param>Specimen_F_C</Param>

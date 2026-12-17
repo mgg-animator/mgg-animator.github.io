@@ -21619,3 +21619,150 @@ pack_conversion_dec_2026_2;Big Gold Cauldron
 pack_conversion_dec_2026_2_payment_text;This unique offer contains :\n- 15 000 Gold
 Mystery_Winter_2026;Winter Mystery Box
 Mystery_Winter_2026_tooltip;Celebrate the Winter solstice with this time-limited mystery box. One chance in six to get Hippopotank with its Summer skin! (Present in the 2025 skins bingo grid. Bonus Mystery Token with all other results)
+title_renamePlayer;Choose your new name
+text_renamePlayer_nameTooShort;This name is too short (4-40 characters).
+text_renamePlayer_nameTooLong;This name is too long (4-40 characters).
+text_renamePlayer_nameLockout;You can change names only once every 90 days. 
+text_renamePlayer_nameInvalid;This name is invalid. 
+mobile_profile_title;Profile
+profile_change_avatar;Choose a profile picture. 
+profile_rename_button;Change names
+change_name_title;Name change
+change_name_popup_warning;Do not use personal information or inappropriate language. Be careful, name changes can only be performed once every 90 days.
+popup_change_username_button;Change names
+popup_warning_facebook_title;Beware!
+popup_warning_facebook_content;If you already have a MGG game account linked to your Facebook account, this guest account will be lost. 
+Pack_Xmas26_1;Holidays Special Pack
+Pack_Xmas26_2;Holidays Special Pack
+Pack_Xmas26_3;Holidays Special Pack
+Pack_Xmas26_1_description;This pack contains: \n - Cryonos \n - Gold Winter Shieldcalibur \n - Gold Winter Drusella
+Pack_Xmas26_2_description;This pack contains: \n - Santactopus \n - Gold Constellation High Gravelord \n - Gold Winter Sorceress
+Pack_Xmas26_3_description;This pack contains: \n - Snowmage \n - Gold Winter Cosmopandas \n - Gold Winter Kontiki
+bundle_bank_xmas26_mutants_t1;Holidays Prestige Bank offer
+bundle_bank_xmas26_mutants_t2;Holidays Veteran Bank offer
+bundle_bank_xmas26_mutants_t3;Holidays Veteran Bank offer
+bundle_bank_xmas26_mutants_t4;Holidays Rookie Bank offer
+bundle_bank_xmas26_mutants_t5;Holidays Rookie Bank offer
+bundle_bank_xmas26_mutants_t1_payment_text;This pack contains: - 17 000 Gold - Arctic Token x1000 - Twilight Prophet
+bundle_bank_xmas26_mutants_t2_payment_text;This pack contains: - 7 000 Gold - Arctic Token x500 - Boreal Helix
+bundle_bank_xmas26_mutants_t3_payment_text;This pack contains: - 3 400 Gold - Arctic Token x250 - Santagonist
+bundle_bank_xmas26_mutants_t4_payment_text;This pack contains: - 1 300 Gold - Arctic Token x100 - Grumpy Claus
+bundle_bank_xmas26_mutants_t5_payment_text;This pack contains: - 600 Gold - Arctic Token x50 - Big Santa
+bundle_bank_xmas26_special_t1;Prestige Special Bank offer
+bundle_bank_xmas26_special_t2;Veteran Special Bank offer
+bundle_bank_xmas26_special_t3;Special Bank offer
+bundle_bank_xmas26_special_t4;Special Bank offer
+bundle_bank_xmas26_special_t5;Rookie Special Bank offer
+bundle_bank_xmas26_special_t1_payment_text;This pack contains: - 17 000 Gold - Nimrod
+bundle_bank_xmas26_special_t2_payment_text;This pack contains: - 7 500 Gold - Akai-Bot
+bundle_bank_xmas26_special_t3_payment_text;This pack contains: - 3 300 Gold - Algid Exocelestial
+bundle_bank_xmas26_special_t4_payment_text;This pack contains: - 1 200 Gold - Ctopy
+bundle_bank_xmas26_special_t5_payment_text;This pack contains: - 600 Gold - Altesse Antarctique
+Mystery_Xmas26_1;Arctic Mystery Box
+Mystery_Xmas26_2;Arctic Mystery Box
+Mystery_Xmas26_1_description;Celebrate the 2026 Christmas event with this limited-time Arctic Mystery Box. A 1-in-6 chance to get Ishi no Ōkami with his Arctic skin! (Included in the 2026 Skin Bingo Grid. A bonus Mystery Token with all other results)
+Mystery_Xmas26_2_description;Celebrate the 2026 Christmas event with this limited-time Arctic Mystery Box. You have a 1 in 6 chance of getting Captain Gorn with his Arctic skin! (Included in the 2026 Skin Bingo Grid. A bonus Mystery Token with all other results.)
+adherent_neutral;Timothy
+adherent_happy;Timothy
+adherent_unhappy;Timothy
+adherent_exalted;Timothy
+Specimen_FD_12_Arctic;Gold Arctic Simurgh
+title_mission_xmas26_1_C1;Zoological Studies
+title_mission_xmas26_1_C2;Society for the Preservation and Conservation of the Arctic
+title_mission_xmas26_1_C3;Hostile Wildlife
+title_mission_xmas26_1_C4;Light-Up Carabiner
+title_mission_xmas26_1_1;Zoological Hazards
+title_mission_xmas26_1_2;Endangered Species
+title_mission_xmas26_1_3;Poachers!
+title_mission_xmas26_1_4;Fighting Poaching
+title_mission_xmas26_1_5;Training in the Cold
+title_mission_xmas26_1_6;Cryostasis Experiments
+title_mission_xmas26_1_7;Cryogenic Development
+title_mission_xmas26_1_8;Thermal Resistance
+title_mission_xmas26_1_9;Repairing the Camp
+title_mission_xmas26_1_10;Biological Research
+title_mission_xmas26_1_11;Setting Up the Lab
+title_mission_xmas26_1_12;Organic Chemistry
+caption_mission_xmas26_1_C1;We’ve barely arrived in the Arctic, and there’s already fighting!
+caption_mission_xmas26_1_C2;A nature conservation group wants us to help them with the wild mutants.
+caption_mission_xmas26_1_C3;The mutants, just like the animals, are particularly aggressive!
+caption_mission_xmas26_1_C4;Let’s try to find out more and retrieve one of those glowing links.
+caption_mission_xmas26_1_1;Controlling populations that get out of hand is also part of the job…
+caption_mission_xmas26_1_2;I thought we were supposed to preserve wildlife?
+caption_mission_xmas26_1_3;Even outside Genetic City, hostile Psy-Captains are present!
+caption_mission_xmas26_1_4;We absolutely must stop them from causing harm while we deal with the problem of the aggressive mutants!
+caption_mission_xmas26_1_5;A little training at -30°C is invigorating!
+caption_mission_xmas26_1_6;Let’s take advantage of the local natural cold to conduct a few experiments…
+caption_mission_xmas26_1_7;Many genetic manipulations take place in a cryostatic environment.
+caption_mission_xmas26_1_8;A cold snap! Perfect for testing the mutants’ thermal resistance!
+caption_mission_xmas26_1_9;After the attack we suffered, repairing the equipment must be our top priority.
+caption_mission_xmas26_1_10;Let’s give them a hand with their zoological research!
+caption_mission_xmas26_1_11;Darwin needs to set up his equipment, but he left some things behind in Genetic City.
+caption_mission_xmas26_1_12;Everything’s in place—let’s trigger some complex chemical reactions to produce medical components.
+DialogPVE_Event_xmas26_1_1_1;Somewhere in the middle of the Arctic…
+DialogPVE_Event_xmas26_1_1_2;Hello, is anyone there?
+DialogPVE_Event_xmas26_1_1_3;We’re the team working with the Psy-Captain you contacted a few weeks ago!
+DialogPVE_Event_xmas26_1_1_4;You reached out to us about a zoological mission!
+DialogPVE_Event_xmas26_1_1_5;Hey! Hi, everyone! Did you have a good trip? Not too cold?
+DialogPVE_Event_xmas26_1_1_6;Did you come to join our organization? That’s so cool!
+DialogPVE_Event_xmas26_1_1_7;Well, not exactly. We came at the request of the Arctic Preservation Society.
+DialogPVE_Event_xmas26_1_1_8;We made the whole trip all the way from Genetic City after receiving your letter!
+DialogPVE_Event_xmas26_1_1_9;I hope you didn’t make us come all this way for nothing!
+DialogPVE_Event_xmas26_1_1_10;Oh, okay, it’s you! I thought you were volunteers. We’ve had plenty of those since the beginning of the month!
+DialogPVE_Event_xmas26_1_1_11;I think we’re going to have some trouble, there are quite a few wild mutants in the area.
+DialogPVE_Event_xmas26_1_1_12;If you could give us a little help, that would be great!
+DialogPVE_Event_xmas26_1_2_1;By the way, I haven’t introduced myself yet. I’m Timothy, but you can call me Tim,  it’s shorter!
+DialogPVE_Event_xmas26_1_2_2;It’s not that we’re freezing here, but I’d really like us to know why we came!
+DialogPVE_Event_xmas26_1_2_3;Yeah, they just told us there was a need for a scientific team to assist the Psy-Captains.
+DialogPVE_Event_xmas26_1_2_4;Oh yeah, yeah, I’ll explain that right away!
+DialogPVE_Event_xmas26_1_2_5;You’d better, or we’re heading right back!
+DialogPVE_Event_xmas26_1_2_6;Did you notice? There are quite a few aggressive animals and mutants around here.
+DialogPVE_Event_xmas26_1_2_7;At first, we thought they were just normal wild animals…
+DialogPVE_Event_xmas26_1_2_8;And did you find anything else?
+DialogPVE_Event_xmas26_1_2_9;We ran some comparisons and analyses, and in the end…
+DialogPVE_Event_xmas26_1_2_10;In the end, WHAT? You didn’t find anything?
+DialogPVE_Event_xmas26_1_2_11;Yes, actually, we found that they were abnormally aggressive. Including the mutants.
+DialogPVE_Event_xmas26_1_2_12;So we sent you a message to get some mutant specialists!
+DialogPVE_Event_xmas26_1_2_13;We hear you’re among the best in this field, so we chose you!
+DialogPVE_Event_xmas26_1_2_14;Is it just me, or is there still some commotion out there?
+DialogPVE_Event_xmas26_1_2_15;Nah, fighting mutants is pretty much the whole point of your job anyway!
+DialogPVE_Event_xmas26_1_2_16;So go ahead! And feel free to bring back observations and samples!
+DialogPVE_Event_xmas26_1_3_1;Hey! How was the fishing?
+DialogPVE_Event_xmas26_1_3_2;We got attacked by some kind of mutant sea lion, and it’s freezing out here…
+DialogPVE_Event_xmas26_1_3_3;And we weren’t even out fishing!
+DialogPVE_Event_xmas26_1_3_4;Oh, don’t sweat it, man, stay calm, it’s not good for you to get all worked up like that!
+DialogPVE_Event_xmas26_1_3_5;RHAAAAA!
+DialogPVE_Event_xmas26_1_3_6;All right, you let that out, are you calmer now?
+DialogPVE_Event_xmas26_1_3_7;…
+DialogPVE_Event_xmas26_1_3_8;Anyway, that mutant sea lion was intriguing. I wonder if we’ll run into any others.
+DialogPVE_Event_xmas26_1_3_9;Chances are we will—we’ve seen several strange specimens like that.
+DialogPVE_Event_xmas26_1_3_10;Have you listed the locations and creatures so we can go check them out?
+DialogPVE_Event_xmas26_1_3_11;I’d recommend a spot to the northeast, about twenty km away, there was a flock of terns there!
+DialogPVE_Event_xmas26_1_3_12;We’re not here to sightsee, Tim.
+DialogPVE_Event_xmas26_1_3_13;Oh no, I wasn’t talking about normal terns, but mutant, gigantic terns!
+DialogPVE_Event_xmas26_1_3_14;My apologies, this is the perfect opportunity for a little excursion!
+DialogPVE_Event_xmas26_1_4_1;So, the terns?
+DialogPVE_Event_xmas26_1_4_2;Same behavior, same aggressiveness.
+DialogPVE_Event_xmas26_1_4_3;But I thought I saw something colorful in its plumage.
+DialogPVE_Event_xmas26_1_4_4;Weird, they’re usually pretty black and white.
+DialogPVE_Event_xmas26_1_4_5;And it wasn’t on its leg like a tracking device.
+DialogPVE_Event_xmas26_1_4_6;If you’d like, I’ve gathered the files we compiled during your field trip!
+DialogPVE_Event_xmas26_1_4_7;I’d love to take a look at them to see if they match what we saw.
+DialogPVE_Event_xmas26_1_4_8;Not me. And why are there coffee stains on the documents?
+DialogPVE_Event_xmas26_1_4_9;We had a little accident with the coffee maker…
+DialogPVE_Event_xmas26_1_4_10;Great… So the files are incomplete?
+DialogPVE_Event_xmas26_1_4_11;Not incomplete… but not exhaustive.
+DialogPVE_Event_xmas26_1_4_12;In any case, I suggest you head over to where the giant caribou are!
+DialogPVE_Event_xmas26_1_4_13;That’s probably what we’ll do.
+DialogPVE_Event_xmas26_1_5_1;How did it go?
+DialogPVE_Event_xmas26_1_5_2;He was aggressive, but we calmed him down, and he also had a kind of glowing ring, like a tern’s.
+DialogPVE_Event_xmas26_1_5_3;It was a bit iridescent, and it broke during the attacks, but we were able to bring back some fragments.
+DialogPVE_Event_xmas26_1_5_4;Darwin will be able to set up his analytical instruments, and we’ll see what’s hidden underneath.
+DialogPVE_Event_xmas26_1_5_5;Can I see the fragments? The description sounds a lot like one of our trackers.
+DialogPVE_Event_xmas26_1_5_6;Here, take a look at this one. It looks like some kind of carabiner.
+DialogPVE_Event_xmas26_1_5_7;I’d love to show you ours to compare…
+DialogPVE_Event_xmas26_1_5_8;You don’t have any left in stock?
+DialogPVE_Event_xmas26_1_5_9;No, we’ve already attached them all to animals to track the populations.
+DialogPVE_Event_xmas26_1_5_10;So we’ll have to rely on Darwin’s equipment…
+DialogPVE_Event_xmas26_1_5_11;Good thing we called on you!
+Grid_54;Winter 2026

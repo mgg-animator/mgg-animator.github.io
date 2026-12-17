@@ -20553,7 +20553,7 @@ Specimen_EA_15_attack_1p;Lançador de Bolhas
 Specimen_EA_15_attack_2;Minas Submarinas
 Specimen_EA_15_attack_2p;Minas Submarinas
 Specimen_BE_06_Silver_sc;Apep Prata
-mobile_connection_banned_description;A sua conta foi banida por utilizar cheats e/ou exploits. 
+mobile_connection_banned_description ;A sua conta foi banida por utilizar cheats e/ou exploits. 
 account_id_not_found;NOT FOUND
 Bundle_Casino_100jt_18;Pacote Casino 100
 Bundle_Casino_300jt_18;Pacote Casino 300
@@ -21569,3 +21569,150 @@ pack_conversion_dec_2026_2;Grande Caldeirão dourado
 pack_conversion_dec_2026_2_payment_text;Esta oferta única contém:\n- 15.000 de ouro
 Mystery_Winter_2026;Scatola del mistero invernale
 Mystery_Winter_2026_tooltip;Celebra o solstício de inverno com esta caixa mistério de duração limitada. Uma hipótese em seis de obteres o Hipopotanque com a sua skin de inverno! (Presente na grelha de bingo de 2025 skins. Token Mistério de bónus com todos os outros resultados)
+title_renamePlayer;Escolha o teu novo nome
+text_renamePlayer_nameTooShort;Este nome é demasiado curto (4-40 caracteres).
+text_renamePlayer_nameTooLong;Este nome é demasiado longo (4-40 caracteres).
+text_renamePlayer_nameLockout;Só podes alterar o nome uma vez a cada 90 dias.
+text_renamePlayer_nameInvalid;Este nome não é válido.
+mobile_profile_title;Perfil
+profile_change_avatar;Escolhe uma foto de perfil.
+profile_rename_button;Alterar nome
+change_name_title;Alteração de nome
+change_name_popup_warning;Não utilize informações pessoais nem linguagem inadequada. Tenha cuidado, as alterações de nome só podem ser efetuadas uma vez a cada 90 dias.
+popup_change_username_button;Alterar nome
+popup_warning_facebook_title;Atenção!
+popup_warning_facebook_content;Se já tiver uma conta de jogo MGG associada à sua conta do Facebook, esta conta de convidado será perdida.
+Pack_Xmas26_1;Pacote Especial de Natal
+Pack_Xmas26_2;Pacote Especial de Natal
+Pack_Xmas26_3;Pacote Especial de Natal
+Pack_Xmas26_1_description;Este pacote inclui: \n - Cryonos \n - Excaliscudo Inverno Ouro \n - Drusella Inverno Ouro
+Pack_Xmas26_2_description;Este pacote inclui: \n - Santactopus \n - Grão-senhor das tumbas Constelação Ouro \n - Feiticeira Inverno Ouro
+Pack_Xmas26_3_description;Este pacote inclui: \n - Snowmage \n - Cosmopandas Inverno Ouro \n - Kontiki Inverno Ouro
+bundle_bank_xmas26_mutants_t1;Oferta de Natal do Banco Prestige
+bundle_bank_xmas26_mutants_t2;Oferta de Natal do Banco Veterano
+bundle_bank_xmas26_mutants_t3;Oferta de Natal do Banco Veterano
+bundle_bank_xmas26_mutants_t4;Oferta de Natal do Banco Iniciante
+bundle_bank_xmas26_mutants_t5;Oferta de Natal do Banco Iniciante
+bundle_bank_xmas26_mutants_t1_payment_text;Este pacote inclui: - 17.000 de ouro - Ficha Ártica x1000 - Profeta do Crepúsculo
+bundle_bank_xmas26_mutants_t2_payment_text;Este pacote inclui: - 7.000 de ouro - Ficha Ártica x500 - Helicoide Boreal
+bundle_bank_xmas26_mutants_t3_payment_text;Este pacote inclui: - 3.400 de ouro - Ficha Ártica x250 - Santagonista
+bundle_bank_xmas26_mutants_t4_payment_text;Este pacote inclui: - 1.300 de ouro - Ficha Ártica x100 - Grumpy Claus
+bundle_bank_xmas26_mutants_t5_payment_text;Este pacote inclui: - 600 de ouro - Ficha Ártica x50 - Paizão Noel
+bundle_bank_xmas26_special_t1;Oferta Especial Prestige do Banco
+bundle_bank_xmas26_special_t2;Oferta Especial Veterano do Banco
+bundle_bank_xmas26_special_t3;Oferta Especial do Banco
+bundle_bank_xmas26_special_t4;Oferta Especial do Banco
+bundle_bank_xmas26_special_t5;Oferta Especial Iniciante do Banco
+bundle_bank_xmas26_special_t1_payment_text;Este pacote inclui: - 17.000 de ouro - Nimrod
+bundle_bank_xmas26_special_t2_payment_text;Este pacote inclui: - 7.500 de ouro - Akai-bot
+bundle_bank_xmas26_special_t3_payment_text;Este pacote inclui: - 3.300 de ouro - Exoceleste Álgido
+bundle_bank_xmas26_special_t4_payment_text;Este pacote inclui: - 1.200 de ouro - Octopia
+bundle_bank_xmas26_special_t5_payment_text;Este pacote inclui: - 600 de ouro - Imperador congelado
+Mystery_Xmas26_1;Caixa Misteriosa do Ártico
+Mystery_Xmas26_2;Caixa Misteriosa do Ártico
+Mystery_Xmas26_1_description;Comemora o evento de Natal de 2026 com esta Caixa Misteriosa do Ártico, disponível por tempo limitado. Tens 1 em 6 hipóteses de obter o Ishi no Ōkami com a sua skin do Ártico! (Incluído na grelha do Bingo de Skins de 2026. Recebes uma Ficha Misteriosa de bónus em todos os outros resultados)
+Mystery_Xmas26_2_description;Comemora o evento de Natal de 2026 com esta Caixa Misteriosa do Ártico, disponível por tempo limitado. Tens uma probabilidade de 1 em 6 de obter o Capitão Gorn com a sua skin do Ártico! (Incluído na Grelha de Bingo de Skins de 2026. Recebes um Ficha Misteriosa de bónus com todos os outros resultados.)
+adherent_neutral;Timothy
+adherent_happy;Timothy
+adherent_unhappy;Timothy
+adherent_exalted;Timothy
+Specimen_FD_12_Arctic;Simurgh Ártico Ouro
+title_mission_xmas26_1_C1;Estudos zoológicos
+title_mission_xmas26_1_C2;A Sociedade para a Preservação do Ártico
+title_mission_xmas26_1_C3;Uma fauna hostil
+title_mission_xmas26_1_C4;Mosquetão luminoso
+title_mission_xmas26_1_1;Perigos zoológicos
+title_mission_xmas26_1_2;Em vias de extinção
+title_mission_xmas26_1_3;Caçadores furtivos!
+title_mission_xmas26_1_4;Luta contra a caça furtiva
+title_mission_xmas26_1_5;Treino no frio
+title_mission_xmas26_1_6;Experiências de criostase
+title_mission_xmas26_1_7;Desenvolvimento criogénico
+title_mission_xmas26_1_8;Resistência térmica
+title_mission_xmas26_1_9;Reparar o acampamento
+title_mission_xmas26_1_10;Investigação biológica
+title_mission_xmas26_1_11;Montar o laboratório
+title_mission_xmas26_1_12;Química orgânica
+caption_mission_xmas26_1_C1;Mal chegámos ao Ártico e já há combates a decorrer!
+caption_mission_xmas26_1_C2;Um grupo de conservação da natureza quer que os ajudemos com os mutantes selvagens.
+caption_mission_xmas26_1_C3;Os mutantes, tal como os animais, são particularmente agressivos!
+caption_mission_xmas26_1_C4;Vamos tentar descobrir mais e recuperar um desses elos brilhantes.
+caption_mission_xmas26_1_1;Controlar populações que ficam fora de controlo também faz parte do trabalho…
+caption_mission_xmas26_1_2;Pensava que era suposto preservarmos a vida selvagem?
+caption_mission_xmas26_1_3;Mesmo fora de Genetic City, há Psy-Capitães hostis!
+caption_mission_xmas26_1_4;Temos absolutamente de os impedir de causar danos enquanto lidamos com o problema dos mutantes agressivos!
+caption_mission_xmas26_1_5;Um pouco de treino a -30 °C é revigorante!
+caption_mission_xmas26_1_6;Vamos aproveitar o frio natural local para realizar algumas experiências…
+caption_mission_xmas26_1_7;Muitas manipulações genéticas ocorrem num ambiente criostático.
+caption_mission_xmas26_1_8;Uma onda de frio! Perfeita para testar a resistência térmica dos mutantes!
+caption_mission_xmas26_1_9;Depois do ataque que sofremos, reparar o equipamento tem de ser a nossa principal prioridade.
+caption_mission_xmas26_1_10;Vamos dar-lhes uma ajuda com a sua investigação zoológica!
+caption_mission_xmas26_1_11;O Darwin precisa de montar o seu equipamento, mas deixou algumas coisas para trás na Cidade Genética.
+caption_mission_xmas26_1_12;Está tudo pronto — vamos desencadear algumas reações químicas complexas para produzir componentes médicos.
+DialogPVE_Event_xmas26_1_1_1;Algures no meio do Ártico…
+DialogPVE_Event_xmas26_1_1_2;Olá, está alguém aí?
+DialogPVE_Event_xmas26_1_1_3;Somos a equipa que trabalha com o Psy-Capitão com quem contactaram há algumas semanas!
+DialogPVE_Event_xmas26_1_1_4;Entraram em contacto connosco por causa de uma missão zoológica!
+DialogPVE_Event_xmas26_1_1_5;Ei! Olá a todos! Tiveram uma boa viagem? Não está muito frio?
+DialogPVE_Event_xmas26_1_1_6;Viêm para se juntarem à nossa organização? Isso é tão fixe!
+DialogPVE_Event_xmas26_1_1_7;Bem, não exatamente. Viemos a pedido da Sociedade de Preservação do Ártico.
+DialogPVE_Event_xmas26_1_1_8;Fizemos toda a viagem desde Genetic City depois de recebermos a vossa carta!
+DialogPVE_Event_xmas26_1_1_9;Espero que não nos tenham feito vir até aqui à toa!
+DialogPVE_Event_xmas26_1_1_10;Ah, está bem, são vocês! Pensei que fossem voluntários. Temos tido imensos desde o início do mês!
+DialogPVE_Event_xmas26_1_1_11;Acho que vamos ter alguns problemas, há bastantes mutantes selvagens na zona.
+DialogPVE_Event_xmas26_1_1_12;Se nos pudessem dar uma ajudinha, seria ótimo!
+DialogPVE_Event_xmas26_1_2_1;A propósito, ainda não me apresentei. Chamo-me Timothy, mas podem chamar-me Tim, é mais curto!
+DialogPVE_Event_xmas26_1_2_2;Não é que estejamos a congelar aqui, mas gostava mesmo que soubéssemos porque é que viemos!
+DialogPVE_Event_xmas26_1_2_3;Sim, só nos disseram que era necessária uma equipa científica para ajudar os Capitães Psy.
+DialogPVE_Event_xmas26_1_2_4;Ah, sim, sim, vou explicar isso já!
+DialogPVE_Event_xmas26_1_2_5;É melhor que o faças, ou voltamos já!
+DialogPVE_Event_xmas26_1_2_6;Reparaste? Há bastantes animais agressivos e mutantes por aqui.
+DialogPVE_Event_xmas26_1_2_7;No início, pensámos que eram apenas animais selvagens normais…
+DialogPVE_Event_xmas26_1_2_8;E descobriste mais alguma coisa?
+DialogPVE_Event_xmas26_1_2_9;Fizemos algumas comparações e análises e, no final…
+DialogPVE_Event_xmas26_1_2_10;No final, O QUÊ? Não descobriste nada?
+DialogPVE_Event_xmas26_1_2_11;Sim, na verdade, descobrimos que eram anormalmente agressivos. Incluindo os mutantes.
+DialogPVE_Event_xmas26_1_2_12;Por isso, enviámos-vos uma mensagem para que trouxessem alguns especialistas em mutantes!
+DialogPVE_Event_xmas26_1_2_13;Ouvimos dizer que estão entre os melhores nesta área, por isso escolhemos-vos!
+DialogPVE_Event_xmas26_1_2_14;É impressão minha, ou ainda há alguma agitação por aí?
+DialogPVE_Event_xmas26_1_2_15;Nah, lutar contra mutantes é basicamente o objetivo do vosso trabalho, de qualquer forma!
+DialogPVE_Event_xmas26_1_2_16;Então, vão em frente! E sintam-se à vontade para trazer observações e amostras!
+DialogPVE_Event_xmas26_1_3_1;Ei! Como foi a pescaria?
+DialogPVE_Event_xmas26_1_3_2;Fomos atacados por uma espécie de leão-marinho mutante e está um frio de rachar aqui fora…
+DialogPVE_Event_xmas26_1_3_3;E nem sequer estávamos a pescar!
+DialogPVE_Event_xmas26_1_3_4;Oh, não te preocupes com isso, meu, mantém a calma, não te faz bem ficares assim tão nervoso!
+DialogPVE_Event_xmas26_1_3_5;RHAAAAA!
+DialogPVE_Event_xmas26_1_3_6;Pronto, já desabafaste, estás mais calmo agora?
+DialogPVE_Event_xmas26_1_3_7;…
+DialogPVE_Event_xmas26_1_3_8;De qualquer forma, aquele leão-marinho mutante era intrigante. Será que vamos encontrar mais algum?
+DialogPVE_Event_xmas26_1_3_9;É provável que sim — já vimos vários espécimes estranhos como aquele.
+DialogPVE_Event_xmas26_1_3_10;Já anotaste os locais e as criaturas para podermos ir dar uma vista de olhos?
+DialogPVE_Event_xmas26_1_3_11;Recomendo um local a nordeste, a cerca de vinte km de distância
+DialogPVE_Event_xmas26_1_3_12;Não estamos aqui para fazer turismo, Tim.
+DialogPVE_Event_xmas26_1_3_13;Oh não, eu não estava a falar de andorinhas-do-mar normais, mas sim de andorinhas-do-mar mutantes e gigantescas!
+DialogPVE_Event_xmas26_1_3_14;Peço desculpa, esta é a oportunidade perfeita para uma pequena excursão!
+DialogPVE_Event_xmas26_1_4_1;Então, as andorinhas-do-mar?
+DialogPVE_Event_xmas26_1_4_2;O mesmo comportamento, a mesma agressividade.
+DialogPVE_Event_xmas26_1_4_3;Mas acho que vi algo colorido na plumagem delas.
+DialogPVE_Event_xmas26_1_4_4;Estranho, normalmente são bem pretas e brancas.
+DialogPVE_Event_xmas26_1_4_5;E não estava na pata, como um dispositivo de localização.
+DialogPVE_Event_xmas26_1_4_6;Se quiserem, reuni os ficheiros que compilámos durante a vossa visita de estudo!
+DialogPVE_Event_xmas26_1_4_7;Adoraria dar uma vista de olhos neles para ver se correspondem ao que vimos.
+DialogPVE_Event_xmas26_1_4_8;Eu não. E por que razão há manchas de café nos documentos?
+DialogPVE_Event_xmas26_1_4_9;Tivemos um pequeno acidente com a máquina de café…
+DialogPVE_Event_xmas26_1_4_10;Ótimo… Então, os ficheiros estão incompletos?
+DialogPVE_Event_xmas26_1_4_11;Não estão incompletos… mas também não são exaustivos.
+DialogPVE_Event_xmas26_1_4_12;Seja como for, sugiro que se dirijam para onde estão os caribus gigantes!
+DialogPVE_Event_xmas26_1_4_13;Provavelmente é isso que vamos fazer.
+DialogPVE_Event_xmas26_1_5_1;Como correu?
+DialogPVE_Event_xmas26_1_5_2;Ele estava agressivo, mas conseguimos acalmá-lo, e ele também tinha uma espécie de anel brilhante, como o de uma andorinha-do-mar.
+DialogPVE_Event_xmas26_1_5_3;Era um pouco iridescente e partiu-se durante os ataques, mas conseguimos trazer alguns fragmentos.
+DialogPVE_Event_xmas26_1_5_4;O Darwin vai poder montar os seus instrumentos analíticos e vamos ver o que se esconde por baixo.
+DialogPVE_Event_xmas26_1_5_5;Posso ver os fragmentos? A descrição parece-se muito com um dos nossos localizadores.
+DialogPVE_Event_xmas26_1_5_6;Toma, dá uma olhadela neste aqui. Parece uma espécie de mosquetão.
+DialogPVE_Event_xmas26_1_5_7;Adoraria mostrar-te os nossos para comparares…
+DialogPVE_Event_xmas26_1_5_8;Já não tens nenhum em stock?
+DialogPVE_Event_xmas26_1_5_9;Não, já os colocámos todos em animais para monitorizar as populações.
+DialogPVE_Event_xmas26_1_5_10;Então, vamos ter de contar com o equipamento do Darwin…
+DialogPVE_Event_xmas26_1_5_11;Ainda bem que te chamámos!
+Grid_54;Inverno 2026

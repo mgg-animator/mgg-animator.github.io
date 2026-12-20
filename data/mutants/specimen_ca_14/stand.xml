@@ -1491,20 +1491,14 @@
                 <Image srcX="454" srcY="530" dstX="-117" dstY="-10.5" width="126" height="22" />
               </Sprite>
               <Key frame="0" x="39" y="-57" angle="2.6823287" scaleX="-1" />
-              <Key frame="2" x="54" y="-283" angle="-77.68664" scaleX="-1" />
-              <Key frame="7" x="63.6923065" y="-301.846161" angle="-45.6593971" scaleX="-1" />
-              <Key frame="11" x="68.84615" y="-310.4231" angle="-61.67302" scaleX="-1" />
-              <Key frame="15" x="74" y="-319" angle="-41.282402" scaleX="-1" />
+
             </Composite>
             <Composite>
               <Sprite>
                 <Image srcX="454" srcY="530" dstX="-117" dstY="-10.5" width="126" height="22" />
               </Sprite>
               <Key frame="0" x="45" y="-74" angle="89.20981" />
-              <Key frame="2" x="36" y="-281" angle="99.211" />
-              <Key frame="7" x="45.6923065" y="-299.846161" angle="59.7248077" />
-              <Key frame="11" x="50.8461533" y="-308.4231" angle="79.4679" />
-              <Key frame="15" x="56" y="-317" angle="48.67275" />
+
             </Composite>
             <Composite>
               <Sprite cache="1">
@@ -2098,14 +2092,14 @@
                 <Image srcX="454" srcY="530" dstX="-117" dstY="-10.5" width="126" height="22" />
               </Sprite>
               <Key frame="0" x="21" y="-75" angle="2.6823287" scaleX="-1" />
-              <Key frame="4" x="28" y="-69" angle="2.6823287" scaleX="-1" />
+
             </Composite>
             <Composite>
               <Sprite>
                 <Image srcX="454" srcY="530" dstX="-117" dstY="-10.5" width="126" height="22" />
               </Sprite>
               <Key frame="0" x="58" y="-53" angle="89.20981" />
-              <Key frame="4" x="57" y="-61" angle="89.20981" />
+
             </Composite>
             <Composite>
               <Sprite cache="1">
@@ -2696,20 +2690,14 @@
                 <Image srcX="454" srcY="530" dstX="-117" dstY="-10.5" width="126" height="22" />
               </Sprite>
               <Key frame="0" x="39" y="-57" angle="2.6823287" scaleX="-1" />
-              <Key frame="2" x="54" y="-283" angle="-77.68664" scaleX="-1" />
-              <Key frame="7" x="63.6923065" y="-301.846161" angle="-45.6593971" scaleX="-1" />
-              <Key frame="11" x="68.84615" y="-310.4231" angle="-61.67302" scaleX="-1" />
-              <Key frame="15" x="74" y="-319" angle="-41.282402" scaleX="-1" />
+
             </Composite>
             <Composite>
               <Sprite>
                 <Image srcX="454" srcY="530" dstX="-117" dstY="-10.5" width="126" height="22" />
               </Sprite>
               <Key frame="0" x="45" y="-74" angle="89.20981" />
-              <Key frame="2" x="36" y="-281" angle="99.211" />
-              <Key frame="7" x="45.6923065" y="-299.846161" angle="59.7248077" />
-              <Key frame="11" x="50.8461533" y="-308.4231" angle="79.4679" />
-              <Key frame="15" x="56" y="-317" angle="48.67275" />
+
             </Composite>
             <Composite>
               <Sprite cache="1">

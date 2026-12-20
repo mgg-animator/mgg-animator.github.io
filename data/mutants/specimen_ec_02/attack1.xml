@@ -276,7 +276,7 @@
             <Image srcX="985" srcY="91" dstX="-80.70732" dstY="-4.195122" width="86" height="42" />
           </Sprite>
           <Key frame="0" x="-51" />
-          <Key frame="40" x="-115" y="-262" angle="11.341589" />
+
         </Composite>
         <Image srcX="995" srcY="3" dstX="-76.70732" dstY="-8.878048" width="80" height="48" />
       </Sprite>
@@ -483,7 +483,7 @@
                 <Image srcX="985" srcY="91" dstX="-80.70732" dstY="-4.195122" width="86" height="42" />
               </Sprite>
               <Key frame="0" x="-51" />
-              <Key frame="40" x="-115" y="-262" angle="11.341589" />
+
             </Composite>
             <Image srcX="995" srcY="3" dstX="-76.70732" dstY="-8.878048" width="80" height="48" />
           </Sprite>
@@ -1064,7 +1064,7 @@
                 <Image srcX="985" srcY="91" dstX="-80.70732" dstY="-4.195122" width="86" height="42" />
               </Sprite>
               <Key frame="0" x="-51" />
-              <Key frame="40" x="-115" y="-262" angle="11.341589" />
+
             </Composite>
             <Image srcX="995" srcY="3" dstX="-76.70732" dstY="-8.878048" width="80" height="48" />
           </Sprite>
